@@ -4,6 +4,9 @@ import BrLaw.Kernel.Basic
 
 namespace BrLaw.Code
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO V Dos Direitos de Vizinhança › Seção V Das Águas
+
+Art. 1.292. O proprietário tem direito de construir barragens, açudes, ou outras obras para represamento de água em seu prédio; se as águas represadas invadirem prédio alheio, será o seu proprietário indenizado pelo dano sofrido, deduzido o valor do benefício obtido. -/
 def art_1_292 : Art :=
   { label := "1.292", num := 1292, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO V Dos Direitos de Vizinhança", "Seção V Das Águas"],
@@ -13,6 +16,15 @@ def art_1_292 : Art :=
       words := "O proprietário tem direito de construir barragens, açudes, ou outras obras para represamento de água em seu prédio; se as águas represadas invadirem prédio alheio, será o seu proprietário indenizado pelo dano sofrido, deduzido o valor do benefício obtido.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO V Dos Direitos de Vizinhança › Seção V Das Águas
+
+Art. 1.293. É permitido a quem quer que seja, mediante prévia indenização aos proprietários prejudicados, construir canais, através de prédios alheios, para receber as águas a que tenha direito, indispensáveis às primeiras necessidades da vida, e, desde que não cause prejuízo considerável à agricultura e à indústria, bem como para o escoamento de águas supérfluas ou acumuladas, ou a drenagem de terrenos.
+
+§ 1 o Ao proprietário prejudicado, em tal caso, também assiste direito a ressarcimento pelos danos que de futuro lhe advenham da infiltração ou irrupção das águas, bem como da deterioração das obras destinadas a canalizá-las.
+
+§ 2 o O proprietário prejudicado poderá exigir que seja subterrânea a canalização que atravessa áreas edificadas, pátios, hortas, jardins ou quintais.
+
+§ 3 o O aqueduto será construído de maneira que cause o menor prejuízo aos proprietários dos imóveis vizinhos, e a expensas do seu dono, a quem incumbem também as despesas de conservação. -/
 def art_1_293 : Art :=
   { label := "1.293", num := 1293, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO V Dos Direitos de Vizinhança", "Seção V Das Águas"],
@@ -31,6 +43,9 @@ def art_1_293 : Art :=
       words := "O aqueduto será construído de maneira que cause o menor prejuízo aos proprietários dos imóveis vizinhos, e a expensas do seu dono, a quem incumbem também as despesas de conservação.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO V Dos Direitos de Vizinhança › Seção V Das Águas
+
+Art. 1.294. Aplica-se ao direito de aqueduto o disposto nos arts. 1.286 e 1.287. -/
 def art_1_294 : Art :=
   { label := "1.294", num := 1294, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO V Dos Direitos de Vizinhança", "Seção V Das Águas"],
@@ -40,6 +55,9 @@ def art_1_294 : Art :=
       words := "Aplica-se ao direito de aqueduto o disposto nos arts. 1.286 e 1.287.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO V Dos Direitos de Vizinhança › Seção V Das Águas
+
+Art. 1.295. O aqueduto não impedirá que os proprietários cerquem os imóveis e construam sobre ele, sem prejuízo para a sua segurança e conservação; os proprietários dos imóveis poderão usar das águas do aqueduto para as primeiras necessidades da vida. -/
 def art_1_295 : Art :=
   { label := "1.295", num := 1295, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO V Dos Direitos de Vizinhança", "Seção V Das Águas"],
@@ -49,6 +67,11 @@ def art_1_295 : Art :=
       words := "O aqueduto não impedirá que os proprietários cerquem os imóveis e construam sobre ele, sem prejuízo para a sua segurança e conservação; os proprietários dos imóveis poderão usar das águas do aqueduto para as primeiras necessidades da vida.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO V Dos Direitos de Vizinhança › Seção V Das Águas
+
+Art. 1.296. Havendo no aqueduto águas supérfluas, outros poderão canalizá-las, para os fins previstos no art. 1.293, mediante pagamento de indenização aos proprietários prejudicados e ao dono do aqueduto, de importância equivalente às despesas que então seriam necessárias para a condução das águas até o ponto de derivação.
+
+Parágrafo único Têm preferência os proprietários dos imóveis atravessados pelo aqueduto. -/
 def art_1_296 : Art :=
   { label := "1.296", num := 1296, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO V Dos Direitos de Vizinhança", "Seção V Das Águas"],
@@ -61,6 +84,15 @@ def art_1_296 : Art :=
       words := "Têm preferência os proprietários dos imóveis atravessados pelo aqueduto.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO V Dos Direitos de Vizinhança › Seção VI Dos Limites entre Prédios e do Direito de Tapagem
+
+Art. 1.297. O proprietário tem direito a cercar, murar, valar ou tapar de qualquer modo o seu prédio, urbano ou rural, e pode constranger o seu confinante a proceder com ele à demarcação entre os dois prédios, a aviventar rumos apagados e a renovar marcos destruídos ou arruinados, repartindo-se proporcionalmente entre os interessados as respectivas despesas.
+
+§ 1 o Os intervalos, muros, cercas e os tapumes divisórios, tais como sebes vivas, cercas de arame ou de madeira, valas ou banquetas, presumem-se, até prova em contrário, pertencer a ambos os proprietários confinantes, sendo estes obrigados, de conformidade com os costumes da localidade, a concorrer, em partes iguais, para as despesas de sua construção e conservação.
+
+§ 2 o As sebes vivas, as árvores, ou plantas quaisquer, que servem de marco divisório, só podem ser cortadas, ou arrancadas, de comum acordo entre proprietários.
+
+§ 3 o A construção de tapumes especiais para impedir a passagem de animais de pequeno porte, ou para outro fim, pode ser exigida de quem provocou a necessidade deles, pelo proprietário, que não está obrigado a concorrer para as despesas. -/
 def art_1_297 : Art :=
   { label := "1.297", num := 1297, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO V Dos Direitos de Vizinhança", "Seção VI Dos Limites entre Prédios e do Direito de Tapagem"],
@@ -79,6 +111,9 @@ def art_1_297 : Art :=
       words := "A construção de tapumes especiais para impedir a passagem de animais de pequeno porte, ou para outro fim, pode ser exigida de quem provocou a necessidade deles, pelo proprietário, que não está obrigado a concorrer para as despesas.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO V Dos Direitos de Vizinhança › Seção VI Dos Limites entre Prédios e do Direito de Tapagem
+
+Art. 1.298. Sendo confusos, os limites, em falta de outro meio, se determinarão de conformidade com a posse justa; e, não se achando ela provada, o terreno contestado se dividirá por partes iguais entre os prédios, ou, não sendo possível a divisão cômoda, se adjudicará a um deles, mediante indenização ao outro. -/
 def art_1_298 : Art :=
   { label := "1.298", num := 1298, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO V Dos Direitos de Vizinhança", "Seção VI Dos Limites entre Prédios e do Direito de Tapagem"],
@@ -88,6 +123,9 @@ def art_1_298 : Art :=
       words := "Sendo confusos, os limites, em falta de outro meio, se determinarão de conformidade com a posse justa; e, não se achando ela provada, o terreno contestado se dividirá por partes iguais entre os prédios, ou, não sendo possível a divisão cômoda, se adjudicará a um deles, mediante indenização ao outro.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO V Dos Direitos de Vizinhança › Seção VII Do Direito de Construir
+
+Art. 1.299. O proprietário pode levantar em seu terreno as construções que lhe aprouver, salvo o direito dos vizinhos e os regulamentos administrativos. -/
 def art_1_299 : Art :=
   { label := "1.299", num := 1299, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO V Dos Direitos de Vizinhança", "Seção VII Do Direito de Construir"],
@@ -97,6 +135,9 @@ def art_1_299 : Art :=
       words := "O proprietário pode levantar em seu terreno as construções que lhe aprouver, salvo o direito dos vizinhos e os regulamentos administrativos.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO V Dos Direitos de Vizinhança › Seção VII Do Direito de Construir
+
+Art. 1.300. O proprietário construirá de maneira que o seu prédio não despeje águas, diretamente, sobre o prédio vizinho. -/
 def art_1_300 : Art :=
   { label := "1.300", num := 1300, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO V Dos Direitos de Vizinhança", "Seção VII Do Direito de Construir"],
@@ -106,6 +147,13 @@ def art_1_300 : Art :=
       words := "O proprietário construirá de maneira que o seu prédio não despeje águas, diretamente, sobre o prédio vizinho.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO V Dos Direitos de Vizinhança › Seção VII Do Direito de Construir
+
+Art. 1.301. É defeso abrir janelas, ou fazer eirado, terraço ou varanda, a menos de metro e meio do terreno vizinho.
+
+§ 1 o As janelas cuja visão não incida sobre a linha divisória, bem como as perpendiculares, não poderão ser abertas a menos de setenta e cinco centímetros.
+
+§ 2 o As disposições deste artigo não abrangem as aberturas para luz ou ventilação, não maiores de dez centímetros de largura sobre vinte de comprimento e construídas a mais de dois metros de altura de cada piso. -/
 def art_1_301 : Art :=
   { label := "1.301", num := 1301, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO V Dos Direitos de Vizinhança", "Seção VII Do Direito de Construir"],
@@ -121,6 +169,11 @@ def art_1_301 : Art :=
       words := "As disposições deste artigo não abrangem as aberturas para luz ou ventilação, não maiores de dez centímetros de largura sobre vinte de comprimento e construídas a mais de dois metros de altura de cada piso.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO V Dos Direitos de Vizinhança › Seção VII Do Direito de Construir
+
+Art. 1.302. O proprietário pode, no lapso de ano e dia após a conclusão da obra, exigir que se desfaça janela, sacada, terraço ou goteira sobre o seu prédio; escoado o prazo, não poderá, por sua vez, edificar sem atender ao disposto no artigo antecedente, nem impedir, ou dificultar, o escoamento das águas da goteira, com prejuízo para o prédio vizinho.
+
+Parágrafo único Em se tratando de vãos, ou aberturas para luz, seja qual for a quantidade, altura e disposição, o vizinho poderá, a todo tempo, levantar a sua edificação, ou contramuro, ainda que lhes vede a claridade. -/
 def art_1_302 : Art :=
   { label := "1.302", num := 1302, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO V Dos Direitos de Vizinhança", "Seção VII Do Direito de Construir"],
@@ -133,6 +186,9 @@ def art_1_302 : Art :=
       words := "Em se tratando de vãos, ou aberturas para luz, seja qual for a quantidade, altura e disposição, o vizinho poderá, a todo tempo, levantar a sua edificação, ou contramuro, ainda que lhes vede a claridade.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO V Dos Direitos de Vizinhança › Seção VII Do Direito de Construir
+
+Art. 1.303. Na zona rural, não será permitido levantar edificações a menos de três metros do terreno vizinho. -/
 def art_1_303 : Art :=
   { label := "1.303", num := 1303, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO V Dos Direitos de Vizinhança", "Seção VII Do Direito de Construir"],
@@ -142,6 +198,9 @@ def art_1_303 : Art :=
       words := "Na zona rural, não será permitido levantar edificações a menos de três metros do terreno vizinho.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO V Dos Direitos de Vizinhança › Seção VII Do Direito de Construir
+
+Art. 1.304. Nas cidades, vilas e povoados cuja edificação estiver adstrita a alinhamento, o dono de um terreno pode nele edificar, madeirando na parede divisória do prédio contíguo, se ela suportar a nova construção; mas terá de embolsar ao vizinho metade do valor da parede e do chão correspondentes. -/
 def art_1_304 : Art :=
   { label := "1.304", num := 1304, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO V Dos Direitos de Vizinhança", "Seção VII Do Direito de Construir"],
@@ -151,6 +210,11 @@ def art_1_304 : Art :=
       words := "Nas cidades, vilas e povoados cuja edificação estiver adstrita a alinhamento, o dono de um terreno pode nele edificar, madeirando na parede divisória do prédio contíguo, se ela suportar a nova construção; mas terá de embolsar ao vizinho metade do valor da parede e do chão correspondentes.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO V Dos Direitos de Vizinhança › Seção VII Do Direito de Construir
+
+Art. 1.305. O confinante, que primeiro construir, pode assentar a parede divisória até meia espessura no terreno contíguo, sem perder por isso o direito a haver meio valor dela se o vizinho a travejar, caso em que o primeiro fixará a largura e a profundidade do alicerce.
+
+Parágrafo único Se a parede divisória pertencer a um dos vizinhos, e não tiver capacidade para ser travejada pelo outro, não poderá este fazer-lhe alicerce ao pé sem prestar caução àquele, pelo risco a que expõe a construção anterior. -/
 def art_1_305 : Art :=
   { label := "1.305", num := 1305, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO V Dos Direitos de Vizinhança", "Seção VII Do Direito de Construir"],
@@ -163,6 +227,9 @@ def art_1_305 : Art :=
       words := "Se a parede divisória pertencer a um dos vizinhos, e não tiver capacidade para ser travejada pelo outro, não poderá este fazer-lhe alicerce ao pé sem prestar caução àquele, pelo risco a que expõe a construção anterior.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO V Dos Direitos de Vizinhança › Seção VII Do Direito de Construir
+
+Art. 1.306. O condômino da parede-meia pode utilizá-la até ao meio da espessura, não pondo em risco a segurança ou a separação dos dois prédios, e avisando previamente o outro condômino das obras que ali tenciona fazer; não pode sem consentimento do outro, fazer, na parede-meia, armários, ou obras semelhantes, correspondendo a outras, da mesma natureza, já feitas do lado oposto. -/
 def art_1_306 : Art :=
   { label := "1.306", num := 1306, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO V Dos Direitos de Vizinhança", "Seção VII Do Direito de Construir"],
@@ -172,6 +239,9 @@ def art_1_306 : Art :=
       words := "O condômino da parede-meia pode utilizá-la até ao meio da espessura, não pondo em risco a segurança ou a separação dos dois prédios, e avisando previamente o outro condômino das obras que ali tenciona fazer; não pode sem consentimento do outro, fazer, na parede-meia, armários, ou obras semelhantes, correspondendo a outras, da mesma natureza, já feitas do lado oposto.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO V Dos Direitos de Vizinhança › Seção VII Do Direito de Construir
+
+Art. 1.307. Qualquer dos confinantes pode altear a parede divisória, se necessário reconstruindo-a, para suportar o alteamento; arcará com todas as despesas, inclusive de conservação, ou com metade, se o vizinho adquirir meação também na parte aumentada. -/
 def art_1_307 : Art :=
   { label := "1.307", num := 1307, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO V Dos Direitos de Vizinhança", "Seção VII Do Direito de Construir"],
@@ -181,6 +251,11 @@ def art_1_307 : Art :=
       words := "Qualquer dos confinantes pode altear a parede divisória, se necessário reconstruindo-a, para suportar o alteamento; arcará com todas as despesas, inclusive de conservação, ou com metade, se o vizinho adquirir meação também na parte aumentada.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO V Dos Direitos de Vizinhança › Seção VII Do Direito de Construir
+
+Art. 1.308. Não é lícito encostar à parede divisória chaminés, fogões, fornos ou quaisquer aparelhos ou depósitos suscetíveis de produzir infiltrações ou interferências prejudiciais ao vizinho.
+
+Parágrafo único A disposição anterior não abrange as chaminés ordinárias e os fogões de cozinha. -/
 def art_1_308 : Art :=
   { label := "1.308", num := 1308, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO V Dos Direitos de Vizinhança", "Seção VII Do Direito de Construir"],
@@ -193,6 +268,9 @@ def art_1_308 : Art :=
       words := "A disposição anterior não abrange as chaminés ordinárias e os fogões de cozinha.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO V Dos Direitos de Vizinhança › Seção VII Do Direito de Construir
+
+Art. 1.309. São proibidas construções capazes de poluir, ou inutilizar, para uso ordinário, a água do poço, ou nascente alheia, a elas preexistentes. -/
 def art_1_309 : Art :=
   { label := "1.309", num := 1309, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO V Dos Direitos de Vizinhança", "Seção VII Do Direito de Construir"],
@@ -202,6 +280,9 @@ def art_1_309 : Art :=
       words := "São proibidas construções capazes de poluir, ou inutilizar, para uso ordinário, a água do poço, ou nascente alheia, a elas preexistentes.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO V Dos Direitos de Vizinhança › Seção VII Do Direito de Construir
+
+Art. 1.310. Não é permitido fazer escavações ou quaisquer obras que tirem ao poço ou à nascente de outrem a água indispensável às suas necessidades normais. -/
 def art_1_310 : Art :=
   { label := "1.310", num := 1310, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO V Dos Direitos de Vizinhança", "Seção VII Do Direito de Construir"],
@@ -211,6 +292,11 @@ def art_1_310 : Art :=
       words := "Não é permitido fazer escavações ou quaisquer obras que tirem ao poço ou à nascente de outrem a água indispensável às suas necessidades normais.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO V Dos Direitos de Vizinhança › Seção VII Do Direito de Construir
+
+Art. 1.311. Não é permitida a execução de qualquer obra ou serviço suscetível de provocar desmoronamento ou deslocação de terra, ou que comprometa a segurança do prédio vizinho, senão após haverem sido feitas as obras acautelatórias.
+
+Parágrafo único O proprietário do prédio vizinho tem direito a ressarcimento pelos prejuízos que sofrer, não obstante haverem sido realizadas as obras acautelatórias. -/
 def art_1_311 : Art :=
   { label := "1.311", num := 1311, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO V Dos Direitos de Vizinhança", "Seção VII Do Direito de Construir"],
@@ -223,6 +309,9 @@ def art_1_311 : Art :=
       words := "O proprietário do prédio vizinho tem direito a ressarcimento pelos prejuízos que sofrer, não obstante haverem sido realizadas as obras acautelatórias.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO V Dos Direitos de Vizinhança › Seção VII Do Direito de Construir
+
+Art. 1.312. Todo aquele que violar as proibições estabelecidas nesta Seção é obrigado a demolir as construções feitas, respondendo por perdas e danos. -/
 def art_1_312 : Art :=
   { label := "1.312", num := 1312, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO V Dos Direitos de Vizinhança", "Seção VII Do Direito de Construir"],
@@ -232,6 +321,19 @@ def art_1_312 : Art :=
       words := "Todo aquele que violar as proibições estabelecidas nesta Seção é obrigado a demolir as construções feitas, respondendo por perdas e danos.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO V Dos Direitos de Vizinhança › Seção VII Do Direito de Construir
+
+Art. 1.313. O proprietário ou ocupante do imóvel é obrigado a tolerar que o vizinho entre no prédio, mediante prévio aviso, para:
+
+I - dele temporariamente usar, quando indispensável à reparação, construção, reconstrução ou limpeza de sua casa ou do muro divisório;
+
+II - apoderar-se de coisas suas, inclusive animais que aí se encontrem casualmente.
+
+§ 1 o O disposto neste artigo aplica-se aos casos de limpeza ou reparação de esgotos, goteiras, aparelhos higiênicos, poços e nascentes e ao aparo de cerca viva.
+
+§ 2 o Na hipótese do inciso II, uma vez entregues as coisas buscadas pelo vizinho, poderá ser impedida a sua entrada no imóvel.
+
+§ 3 o Se do exercício do direito assegurado neste artigo provier dano, terá o prejudicado direito a ressarcimento. -/
 def art_1_313 : Art :=
   { label := "1.313", num := 1313, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO V Dos Direitos de Vizinhança", "Seção VII Do Direito de Construir"],
@@ -256,6 +358,11 @@ def art_1_313 : Art :=
       words := "Se do exercício do direito assegurado neste artigo provier dano, terá o prejudicado direito a ressarcimento.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO VI Do Condomínio Geral › Seção I Do Condomínio Voluntário › Subseção I Dos Direitos e Deveres dos Condôminos
+
+Art. 1.314. Cada condômino pode usar da coisa conforme sua destinação, sobre ela exercer todos os direitos compatíveis com a indivisão, reivindicá-la de terceiro, defender a sua posse e alhear a respectiva parte ideal, ou gravá-la.
+
+Parágrafo único Nenhum dos condôminos pode alterar a destinação da coisa comum, nem dar posse, uso ou gozo dela a estranhos, sem o consenso dos outros. -/
 def art_1_314 : Art :=
   { label := "1.314", num := 1314, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO VI Do Condomínio Geral", "Seção I Do Condomínio Voluntário", "Subseção I Dos Direitos e Deveres dos Condôminos"],
@@ -268,6 +375,11 @@ def art_1_314 : Art :=
       words := "Nenhum dos condôminos pode alterar a destinação da coisa comum, nem dar posse, uso ou gozo dela a estranhos, sem o consenso dos outros.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO VI Do Condomínio Geral › Seção I Do Condomínio Voluntário › Subseção I Dos Direitos e Deveres dos Condôminos
+
+Art. 1.315. O condômino é obrigado, na proporção de sua parte, a concorrer para as despesas de conservação ou divisão da coisa, e a suportar os ônus a que estiver sujeita.
+
+Parágrafo único Presumem-se iguais as partes ideais dos condôminos. -/
 def art_1_315 : Art :=
   { label := "1.315", num := 1315, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO VI Do Condomínio Geral", "Seção I Do Condomínio Voluntário", "Subseção I Dos Direitos e Deveres dos Condôminos"],
@@ -280,6 +392,13 @@ def art_1_315 : Art :=
       words := "Presumem-se iguais as partes ideais dos condôminos.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO VI Do Condomínio Geral › Seção I Do Condomínio Voluntário › Subseção I Dos Direitos e Deveres dos Condôminos
+
+Art. 1.316. Pode o condômino eximir-se do pagamento das despesas e dívidas, renunciando à parte ideal.
+
+§ 1 o Se os demais condôminos assumem as despesas e as dívidas, a renúncia lhes aproveita, adquirindo a parte ideal de quem renunciou, na proporção dos pagamentos que fizerem.
+
+§ 2 o Se não há condômino que faça os pagamentos, a coisa comum será dividida. -/
 def art_1_316 : Art :=
   { label := "1.316", num := 1316, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO VI Do Condomínio Geral", "Seção I Do Condomínio Voluntário", "Subseção I Dos Direitos e Deveres dos Condôminos"],
@@ -295,6 +414,9 @@ def art_1_316 : Art :=
       words := "Se não há condômino que faça os pagamentos, a coisa comum será dividida.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO VI Do Condomínio Geral › Seção I Do Condomínio Voluntário › Subseção I Dos Direitos e Deveres dos Condôminos
+
+Art. 1.317. Quando a dívida houver sido contraída por todos os condôminos, sem se discriminar a parte de cada um na obrigação, nem se estipular solidariedade, entende-se que cada qual se obrigou proporcionalmente ao seu quinhão na coisa comum. -/
 def art_1_317 : Art :=
   { label := "1.317", num := 1317, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO VI Do Condomínio Geral", "Seção I Do Condomínio Voluntário", "Subseção I Dos Direitos e Deveres dos Condôminos"],
@@ -304,6 +426,9 @@ def art_1_317 : Art :=
       words := "Quando a dívida houver sido contraída por todos os condôminos, sem se discriminar a parte de cada um na obrigação, nem se estipular solidariedade, entende-se que cada qual se obrigou proporcionalmente ao seu quinhão na coisa comum.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO VI Do Condomínio Geral › Seção I Do Condomínio Voluntário › Subseção I Dos Direitos e Deveres dos Condôminos
+
+Art. 1.318. As dívidas contraídas por um dos condôminos em proveito da comunhão, e durante ela, obrigam o contratante; mas terá este ação regressiva contra os demais. -/
 def art_1_318 : Art :=
   { label := "1.318", num := 1318, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO VI Do Condomínio Geral", "Seção I Do Condomínio Voluntário", "Subseção I Dos Direitos e Deveres dos Condôminos"],
@@ -313,6 +438,9 @@ def art_1_318 : Art :=
       words := "As dívidas contraídas por um dos condôminos em proveito da comunhão, e durante ela, obrigam o contratante; mas terá este ação regressiva contra os demais.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO VI Do Condomínio Geral › Seção I Do Condomínio Voluntário › Subseção I Dos Direitos e Deveres dos Condôminos
+
+Art. 1.319. Cada condômino responde aos outros pelos frutos que percebeu da coisa e pelo dano que lhe causou. -/
 def art_1_319 : Art :=
   { label := "1.319", num := 1319, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO VI Do Condomínio Geral", "Seção I Do Condomínio Voluntário", "Subseção I Dos Direitos e Deveres dos Condôminos"],
@@ -322,6 +450,15 @@ def art_1_319 : Art :=
       words := "Cada condômino responde aos outros pelos frutos que percebeu da coisa e pelo dano que lhe causou.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO VI Do Condomínio Geral › Seção I Do Condomínio Voluntário › Subseção I Dos Direitos e Deveres dos Condôminos
+
+Art. 1.320. A todo tempo será lícito ao condômino exigir a divisão da coisa comum, respondendo o quinhão de cada um pela sua parte nas despesas da divisão.
+
+§ 1 o Podem os condôminos acordar que fique indivisa a coisa comum por prazo não maior de cinco anos, suscetível de prorrogação ulterior.
+
+§ 2 o Não poderá exceder de cinco anos a indivisão estabelecida pelo doador ou pelo testador.
+
+§ 3 o A requerimento de qualquer interessado e se graves razões o aconselharem, pode o juiz determinar a divisão da coisa comum antes do prazo. -/
 def art_1_320 : Art :=
   { label := "1.320", num := 1320, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO VI Do Condomínio Geral", "Seção I Do Condomínio Voluntário", "Subseção I Dos Direitos e Deveres dos Condôminos"],
@@ -340,6 +477,9 @@ def art_1_320 : Art :=
       words := "A requerimento de qualquer interessado e se graves razões o aconselharem, pode o juiz determinar a divisão da coisa comum antes do prazo.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO VI Do Condomínio Geral › Seção I Do Condomínio Voluntário › Subseção I Dos Direitos e Deveres dos Condôminos
+
+Art. 1.321. Aplicam-se à divisão do condomínio, no que couber, as regras de partilha de herança (arts. 2.013 a 2.022). -/
 def art_1_321 : Art :=
   { label := "1.321", num := 1321, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO VI Do Condomínio Geral", "Seção I Do Condomínio Voluntário", "Subseção I Dos Direitos e Deveres dos Condôminos"],
@@ -349,6 +489,11 @@ def art_1_321 : Art :=
       words := "Aplicam-se à divisão do condomínio, no que couber, as regras de partilha de herança (arts. 2.013 a 2.022).",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO VI Do Condomínio Geral › Seção I Do Condomínio Voluntário › Subseção I Dos Direitos e Deveres dos Condôminos
+
+Art. 1.322. Quando a coisa for indivisível, e os consortes não quiserem adjudicá-la a um só, indenizando os outros, será vendida e repartido o apurado, preferindo-se, na venda, em condições iguais de oferta, o condômino ao estranho, e entre os condôminos aquele que tiver na coisa benfeitorias mais valiosas, e, não as havendo, o de quinhão maior.
+
+Parágrafo único Se nenhum dos condôminos tem benfeitorias na coisa comum e participam todos do condomínio em partes iguais, realizar-se-á licitação entre estranhos e, antes de adjudicada a coisa àquele que ofereceu maior lanço, proceder-se-á à licitação entre os condôminos, a fim de que a coisa seja adjudicada a quem afinal oferecer melhor lanço, preferindo, em condições iguais, o condômino ao estranho. -/
 def art_1_322 : Art :=
   { label := "1.322", num := 1322, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO VI Do Condomínio Geral", "Seção I Do Condomínio Voluntário", "Subseção I Dos Direitos e Deveres dos Condôminos"],
@@ -361,6 +506,9 @@ def art_1_322 : Art :=
       words := "Se nenhum dos condôminos tem benfeitorias na coisa comum e participam todos do condomínio em partes iguais, realizar-se-á licitação entre estranhos e, antes de adjudicada a coisa àquele que ofereceu maior lanço, proceder-se-á à licitação entre os condôminos, a fim de que a coisa seja adjudicada a quem afinal oferecer melhor lanço, preferindo, em condições iguais, o condômino ao estranho.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO VI Do Condomínio Geral › Seção I Do Condomínio Voluntário › Subseção II Da Administração do Condomínio
+
+Art. 1.323. Deliberando a maioria sobre a administração da coisa comum, escolherá o administrador, que poderá ser estranho ao condomínio; resolvendo alugá-la, preferir-se-á, em condições iguais, o condômino ao que não o é. -/
 def art_1_323 : Art :=
   { label := "1.323", num := 1323, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO VI Do Condomínio Geral", "Seção I Do Condomínio Voluntário", "Subseção II Da Administração do Condomínio"],
@@ -370,6 +518,9 @@ def art_1_323 : Art :=
       words := "Deliberando a maioria sobre a administração da coisa comum, escolherá o administrador, que poderá ser estranho ao condomínio; resolvendo alugá-la, preferir-se-á, em condições iguais, o condômino ao que não o é.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO VI Do Condomínio Geral › Seção I Do Condomínio Voluntário › Subseção II Da Administração do Condomínio
+
+Art. 1.324. O condômino que administrar sem oposição dos outros presume-se representante comum. -/
 def art_1_324 : Art :=
   { label := "1.324", num := 1324, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO VI Do Condomínio Geral", "Seção I Do Condomínio Voluntário", "Subseção II Da Administração do Condomínio"],
@@ -379,6 +530,15 @@ def art_1_324 : Art :=
       words := "O condômino que administrar sem oposição dos outros presume-se representante comum.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO VI Do Condomínio Geral › Seção I Do Condomínio Voluntário › Subseção II Da Administração do Condomínio
+
+Art. 1.325. A maioria será calculada pelo valor dos quinhões.
+
+§ 1 o As deliberações serão obrigatórias, sendo tomadas por maioria absoluta.
+
+§ 2 o Não sendo possível alcançar maioria absoluta, decidirá o juiz, a requerimento de qualquer condômino, ouvidos os outros.
+
+§ 3 o Havendo dúvida quanto ao valor do quinhão, será este avaliado judicialmente. -/
 def art_1_325 : Art :=
   { label := "1.325", num := 1325, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO VI Do Condomínio Geral", "Seção I Do Condomínio Voluntário", "Subseção II Da Administração do Condomínio"],
@@ -397,6 +557,9 @@ def art_1_325 : Art :=
       words := "Havendo dúvida quanto ao valor do quinhão, será este avaliado judicialmente.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO VI Do Condomínio Geral › Seção I Do Condomínio Voluntário › Subseção II Da Administração do Condomínio
+
+Art. 1.326. Os frutos da coisa comum, não havendo em contrário estipulação ou disposição de última vontade, serão partilhados na proporção dos quinhões. -/
 def art_1_326 : Art :=
   { label := "1.326", num := 1326, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO VI Do Condomínio Geral", "Seção I Do Condomínio Voluntário", "Subseção II Da Administração do Condomínio"],
@@ -406,6 +569,9 @@ def art_1_326 : Art :=
       words := "Os frutos da coisa comum, não havendo em contrário estipulação ou disposição de última vontade, serão partilhados na proporção dos quinhões.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO VI Do Condomínio Geral › Seção II Do Condomínio Necessário
+
+Art. 1.327. O condomínio por meação de paredes, cercas, muros e valas regula-se pelo disposto neste Código (arts. 1.297 e 1.298; 1.304 a 1.307). -/
 def art_1_327 : Art :=
   { label := "1.327", num := 1327, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO VI Do Condomínio Geral", "Seção II Do Condomínio Necessário"],
@@ -415,6 +581,9 @@ def art_1_327 : Art :=
       words := "O condomínio por meação de paredes, cercas, muros e valas regula-se pelo disposto neste Código (arts. 1.297 e 1.298; 1.304 a 1.307).",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO VI Do Condomínio Geral › Seção II Do Condomínio Necessário
+
+Art. 1.328. O proprietário que tiver direito a estremar um imóvel com paredes, cercas, muros, valas ou valados, tê-lo-á igualmente a adquirir meação na parede, muro, valado ou cerca do vizinho, embolsando-lhe metade do que atualmente valer a obra e o terreno por ela ocupado (art. 1.297). -/
 def art_1_328 : Art :=
   { label := "1.328", num := 1328, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO VI Do Condomínio Geral", "Seção II Do Condomínio Necessário"],
@@ -424,6 +593,9 @@ def art_1_328 : Art :=
       words := "O proprietário que tiver direito a estremar um imóvel com paredes, cercas, muros, valas ou valados, tê-lo-á igualmente a adquirir meação na parede, muro, valado ou cerca do vizinho, embolsando-lhe metade do que atualmente valer a obra e o terreno por ela ocupado (art. 1.297).",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO VI Do Condomínio Geral › Seção II Do Condomínio Necessário
+
+Art. 1.329. Não convindo os dois no preço da obra, será este arbitrado por peritos, a expensas de ambos os confinantes. -/
 def art_1_329 : Art :=
   { label := "1.329", num := 1329, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO VI Do Condomínio Geral", "Seção II Do Condomínio Necessário"],
@@ -433,6 +605,9 @@ def art_1_329 : Art :=
       words := "Não convindo os dois no preço da obra, será este arbitrado por peritos, a expensas de ambos os confinantes.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO VI Do Condomínio Geral › Seção II Do Condomínio Necessário
+
+Art. 1.330. Qualquer que seja o valor da meação, enquanto aquele que pretender a divisão não o pagar ou depositar, nenhum uso poderá fazer na parede, muro, vala, cerca ou qualquer outra obra divisória. -/
 def art_1_330 : Art :=
   { label := "1.330", num := 1330, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO VI Do Condomínio Geral", "Seção II Do Condomínio Necessário"],
@@ -442,6 +617,19 @@ def art_1_330 : Art :=
       words := "Qualquer que seja o valor da meação, enquanto aquele que pretender a divisão não o pagar ou depositar, nenhum uso poderá fazer na parede, muro, vala, cerca ou qualquer outra obra divisória.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO VII Do Condomínio Edilício › Seção I Disposições Gerais
+
+Art. 1.331. Pode haver, em edificações, partes que são propriedade exclusiva, e partes que são propriedade comum dos condôminos.
+
+§ 1 o As partes suscetíveis de utilização independente, tais como apartamentos, escritórios, salas, lojas e sobrelojas, com as respectivas frações ideais no solo e nas outras partes comuns, sujeitam-se a propriedade exclusiva, podendo ser alienadas e gravadas livremente por seus proprietários, exceto os abrigos para veículos, que não poderão ser alienados ou alugados a pessoas estranhas ao condomínio, salvo autorização expressa na convenção de condomínio.
+
+§ 2 o O solo, a estrutura do prédio, o telhado, a rede geral de distribuição de água, esgoto, gás e eletricidade, a calefação e refrigeração centrais, e as demais partes comuns, inclusive o acesso ao logradouro público, são utilizados em comum pelos condôminos, não podendo ser alienados separadamente, ou divididos.
+
+§ 3 o A cada unidade imobiliária caberá, como parte inseparável, uma fração ideal no solo e nas outras partes comuns, que será identificada em forma decimal ou ordinária no instrumento de instituição do condomínio.
+
+§ 4 o Nenhuma unidade imobiliária pode ser privada do acesso ao logradouro público.
+
+§ 5 o O terraço de cobertura é parte comum, salvo disposição contrária da escritura de constituição do condomínio. -/
 def art_1_331 : Art :=
   { label := "1.331", num := 1331, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO VII Do Condomínio Edilício", "Seção I Disposições Gerais"],
@@ -466,6 +654,15 @@ def art_1_331 : Art :=
       words := "O terraço de cobertura é parte comum, salvo disposição contrária da escritura de constituição do condomínio.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO VII Do Condomínio Edilício › Seção I Disposições Gerais
+
+Art. 1.332. Institui-se o condomínio edilício por ato entre vivos ou testamento, registrado no Cartório de Registro de Imóveis, devendo constar daquele ato, além do disposto em lei especial:
+
+I - a discriminação e individualização das unidades de propriedade exclusiva, estremadas uma das outras e das partes comuns;
+
+II - a determinação da fração ideal atribuída a cada unidade, relativamente ao terreno e partes comuns;
+
+III - o fim a que as unidades se destinam. -/
 def art_1_332 : Art :=
   { label := "1.332", num := 1332, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO VII Do Condomínio Edilício", "Seção I Disposições Gerais"],
@@ -484,6 +681,11 @@ def art_1_332 : Art :=
       words := "o fim a que as unidades se destinam.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO VII Do Condomínio Edilício › Seção I Disposições Gerais
+
+Art. 1.333. A convenção que constitui o condomínio edilício deve ser subscrita pelos titulares de, no mínimo, dois terços das frações ideais e torna-se, desde logo, obrigatória para os titulares de direito sobre as unidades, ou para quantos sobre elas tenham posse ou detenção.
+
+Parágrafo único Para ser oponível contra terceiros, a convenção do condomínio deverá ser registrada no Cartório de Registro de Imóveis. -/
 def art_1_333 : Art :=
   { label := "1.333", num := 1333, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO VII Do Condomínio Edilício", "Seção I Disposições Gerais"],
@@ -496,6 +698,23 @@ def art_1_333 : Art :=
       words := "Para ser oponível contra terceiros, a convenção do condomínio deverá ser registrada no Cartório de Registro de Imóveis.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO VII Do Condomínio Edilício › Seção I Disposições Gerais
+
+Art. 1.334. Além das cláusulas referidas no art. 1.332 e das que os interessados houverem por bem estipular, a convenção determinará:
+
+I - a quota proporcional e o modo de pagamento das contribuições dos condôminos para atender às despesas ordinárias e extraordinárias do condomínio;
+
+II - sua forma de administração;
+
+III - a competência das assembléias, forma de sua convocação e quorum exigido para as deliberações;
+
+IV - as sanções a que estão sujeitos os condôminos, ou possuidores;
+
+V - o regimento interno.
+
+§ 1 o A convenção poderá ser feita por escritura pública ou por instrumento particular.
+
+§ 2 o São equiparados aos proprietários, para os fins deste artigo, salvo disposição em contrário, os promitentes compradores e os cessionários de direitos relativos às unidades autônomas. -/
 def art_1_334 : Art :=
   { label := "1.334", num := 1334, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO VII Do Condomínio Edilício", "Seção I Disposições Gerais"],
@@ -526,6 +745,15 @@ def art_1_334 : Art :=
       words := "São equiparados aos proprietários, para os fins deste artigo, salvo disposição em contrário, os promitentes compradores e os cessionários de direitos relativos às unidades autônomas.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO VII Do Condomínio Edilício › Seção I Disposições Gerais
+
+Art. 1.335. São direitos do condômino:
+
+I - usar, fruir e livremente dispor das suas unidades;
+
+II - usar das partes comuns, conforme a sua destinação, e contanto que não exclua a utilização dos demais compossuidores;
+
+III - votar nas deliberações da assembléia e delas participar, estando quite. -/
 def art_1_335 : Art :=
   { label := "1.335", num := 1335, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO VII Do Condomínio Edilício", "Seção I Disposições Gerais"],
@@ -544,6 +772,21 @@ def art_1_335 : Art :=
       words := "votar nas deliberações da assembléia e delas participar, estando quite.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO VII Do Condomínio Edilício › Seção I Disposições Gerais
+
+Art. 1.336. São deveres do condômino:
+
+I - contribuir para as despesas do condomínio na proporção das suas frações ideais, salvo disposição em contrário na convenção;
+
+II - não realizar obras que comprometam a segurança da edificação;
+
+III - não alterar a forma e a cor da fachada, das partes e esquadrias externas;
+
+IV - dar às suas partes a mesma destinação que tem a edificação, e não as utilizar de maneira prejudicial ao sossego, salubridade e segurança dos possuidores, ou aos bons costumes.
+
+§ 1º O condômino que não pagar a sua contribuição ficará sujeito à correção monetária e aos juros moratórios convencionados ou, não sendo previstos, aos juros estabelecidos no art. 406 deste Código, bem como à multa de até 2% (dois por cento) sobre o débito.
+
+§ 2 o O condômino, que não cumprir qualquer dos deveres estabelecidos nos incisos II a IV, pagará a multa prevista no ato constitutivo ou na convenção, não podendo ela ser superior a cinco vezes o valor de suas contribuições mensais, independentemente das perdas e danos que se apurarem; não havendo disposição expressa, caberá à assembléia geral, por dois terços no mínimo dos condôminos restantes, deliberar sobre a cobrança da multa. -/
 def art_1_336 : Art :=
   { label := "1.336", num := 1336, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO VII Do Condomínio Edilício", "Seção I Disposições Gerais"],
@@ -571,6 +814,11 @@ def art_1_336 : Art :=
       words := "O condômino, que não cumprir qualquer dos deveres estabelecidos nos incisos II a IV, pagará a multa prevista no ato constitutivo ou na convenção, não podendo ela ser superior a cinco vezes o valor de suas contribuições mensais, independentemente das perdas e danos que se apurarem; não havendo disposição expressa, caberá à assembléia geral, por dois terços no mínimo dos condôminos restantes, deliberar sobre a cobrança da multa.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO VII Do Condomínio Edilício › Seção I Disposições Gerais
+
+Art. 1337. O condômino, ou possuidor, que não cumpre reiteradamente com os seus deveres perante o condomínio poderá, por deliberação de três quartos dos condôminos restantes, ser constrangido a pagar multa correspondente até ao quíntuplo do valor atribuído à contribuição para as despesas condominiais, conforme a gravidade das faltas e a reiteração, independentemente das perdas e danos que se apurem.
+
+Parágrafo único O condômino ou possuidor que, por seu reiterado comportamento anti-social, gerar incompatibilidade de convivência com os demais condôminos ou possuidores, poderá ser constrangido a pagar multa correspondente ao décuplo do valor atribuído à contribuição para as despesas condominiais, até ulterior deliberação da assembléia. -/
 def art_1_337 : Art :=
   { label := "1.337", num := 1337, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO VII Do Condomínio Edilício", "Seção I Disposições Gerais"],
@@ -583,6 +831,9 @@ def art_1_337 : Art :=
       words := "O condômino ou possuidor que, por seu reiterado comportamento anti-social, gerar incompatibilidade de convivência com os demais condôminos ou possuidores, poderá ser constrangido a pagar multa correspondente ao décuplo do valor atribuído à contribuição para as despesas condominiais, até ulterior deliberação da assembléia.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO VII Do Condomínio Edilício › Seção I Disposições Gerais
+
+Art. 1.338. Resolvendo o condômino alugar área no abrigo para veículos, preferir-se-á, em condições iguais, qualquer dos condôminos a estranhos, e, entre todos, os possuidores. -/
 def art_1_338 : Art :=
   { label := "1.338", num := 1338, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO VII Do Condomínio Edilício", "Seção I Disposições Gerais"],
@@ -592,6 +843,13 @@ def art_1_338 : Art :=
       words := "Resolvendo o condômino alugar área no abrigo para veículos, preferir-se-á, em condições iguais, qualquer dos condôminos a estranhos, e, entre todos, os possuidores.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO VII Do Condomínio Edilício › Seção I Disposições Gerais
+
+Art. 1.339. Os direitos de cada condômino às partes comuns são inseparáveis de sua propriedade exclusiva; são também inseparáveis das frações ideais correspondentes as unidades imobiliárias, com as suas partes acessórias.
+
+§ 1 o Nos casos deste artigo é proibido alienar ou gravar os bens em separado.
+
+§ 2 o É permitido ao condômino alienar parte acessória de sua unidade imobiliária a outro condômino, só podendo fazê-lo a terceiro se essa faculdade constar do ato constitutivo do condomínio, e se a ela não se opuser a respectiva assembléia geral. -/
 def art_1_339 : Art :=
   { label := "1.339", num := 1339, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO VII Do Condomínio Edilício", "Seção I Disposições Gerais"],
@@ -607,6 +865,9 @@ def art_1_339 : Art :=
       words := "É permitido ao condômino alienar parte acessória de sua unidade imobiliária a outro condômino, só podendo fazê-lo a terceiro se essa faculdade constar do ato constitutivo do condomínio, e se a ela não se opuser a respectiva assembléia geral.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO VII Do Condomínio Edilício › Seção I Disposições Gerais
+
+Art. 1.340. As despesas relativas a partes comuns de uso exclusivo de um condômino, ou de alguns deles, incumbem a quem delas se serve. -/
 def art_1_340 : Art :=
   { label := "1.340", num := 1340, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO VII Do Condomínio Edilício", "Seção I Disposições Gerais"],
@@ -616,6 +877,21 @@ def art_1_340 : Art :=
       words := "As despesas relativas a partes comuns de uso exclusivo de um condômino, ou de alguns deles, incumbem a quem delas se serve.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO VII Do Condomínio Edilício › Seção I Disposições Gerais
+
+Art. 1.341. A realização de obras no condomínio depende:
+
+I - se voluptuárias, de voto de dois terços dos condôminos;
+
+II - se úteis, de voto da maioria dos condôminos.
+
+§ 1 o As obras ou reparações necessárias podem ser realizadas, independentemente de autorização, pelo síndico, ou, em caso de omissão ou impedimento deste, por qualquer condômino.
+
+§ 2 o Se as obras ou reparos necessários forem urgentes e importarem em despesas excessivas, determinada sua realização, o síndico ou o condômino que tomou a iniciativa delas dará ciência à assembléia, que deverá ser convocada imediatamente.
+
+§ 3 o Não sendo urgentes, as obras ou reparos necessários, que importarem em despesas excessivas, somente poderão ser efetuadas após autorização da assembléia, especialmente convocada pelo síndico, ou, em caso de omissão ou impedimento deste, por qualquer dos condôminos.
+
+§ 4 o O condômino que realizar obras ou reparos necessários será reembolsado das despesas que efetuar, não tendo direito à restituição das que fizer com obras ou reparos de outra natureza, embora de interesse comum. -/
 def art_1_341 : Art :=
   { label := "1.341", num := 1341, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO VII Do Condomínio Edilício", "Seção I Disposições Gerais"],
@@ -643,6 +919,9 @@ def art_1_341 : Art :=
       words := "O condômino que realizar obras ou reparos necessários será reembolsado das despesas que efetuar, não tendo direito à restituição das que fizer com obras ou reparos de outra natureza, embora de interesse comum.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO VII Do Condomínio Edilício › Seção I Disposições Gerais
+
+Art. 1.342. A realização de obras, em partes comuns, em acréscimo às já existentes, a fim de lhes facilitar ou aumentar a utilização, depende da aprovação de dois terços dos votos dos condôminos, não sendo permitidas construções, nas partes comuns, suscetíveis de prejudicar a utilização, por qualquer dos condôminos, das partes próprias, ou comuns. -/
 def art_1_342 : Art :=
   { label := "1.342", num := 1342, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO VII Do Condomínio Edilício", "Seção I Disposições Gerais"],
@@ -652,6 +931,9 @@ def art_1_342 : Art :=
       words := "A realização de obras, em partes comuns, em acréscimo às já existentes, a fim de lhes facilitar ou aumentar a utilização, depende da aprovação de dois terços dos votos dos condôminos, não sendo permitidas construções, nas partes comuns, suscetíveis de prejudicar a utilização, por qualquer dos condôminos, das partes próprias, ou comuns.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO VII Do Condomínio Edilício › Seção I Disposições Gerais
+
+Art. 1.343. A construção de outro pavimento, ou, no solo comum, de outro edifício, destinado a conter novas unidades imobiliárias, depende da aprovação da unanimidade dos condôminos. -/
 def art_1_343 : Art :=
   { label := "1.343", num := 1343, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO VII Do Condomínio Edilício", "Seção I Disposições Gerais"],
@@ -661,6 +943,9 @@ def art_1_343 : Art :=
       words := "A construção de outro pavimento, ou, no solo comum, de outro edifício, destinado a conter novas unidades imobiliárias, depende da aprovação da unanimidade dos condôminos.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO VII Do Condomínio Edilício › Seção I Disposições Gerais
+
+Art. 1.344. Ao proprietário do terraço de cobertura incumbem as despesas da sua conservação, de modo que não haja danos às unidades imobiliárias inferiores. -/
 def art_1_344 : Art :=
   { label := "1.344", num := 1344, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO VII Do Condomínio Edilício", "Seção I Disposições Gerais"],
@@ -670,6 +955,9 @@ def art_1_344 : Art :=
       words := "Ao proprietário do terraço de cobertura incumbem as despesas da sua conservação, de modo que não haja danos às unidades imobiliárias inferiores.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO VII Do Condomínio Edilício › Seção I Disposições Gerais
+
+Art. 1.345. O adquirente de unidade responde pelos débitos do alienante, em relação ao condomínio, inclusive multas e juros moratórios. -/
 def art_1_345 : Art :=
   { label := "1.345", num := 1345, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO VII Do Condomínio Edilício", "Seção I Disposições Gerais"],
@@ -679,6 +967,9 @@ def art_1_345 : Art :=
       words := "O adquirente de unidade responde pelos débitos do alienante, em relação ao condomínio, inclusive multas e juros moratórios.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO VII Do Condomínio Edilício › Seção I Disposições Gerais
+
+Art. 1.346. É obrigatório o seguro de toda a edificação contra o risco de incêndio ou destruição, total ou parcial. -/
 def art_1_346 : Art :=
   { label := "1.346", num := 1346, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO VII Do Condomínio Edilício", "Seção I Disposições Gerais"],
@@ -688,6 +979,9 @@ def art_1_346 : Art :=
       words := "É obrigatório o seguro de toda a edificação contra o risco de incêndio ou destruição, total ou parcial.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO VII Do Condomínio Edilício › Seção II Da Administração do Condomínio
+
+Art. 1.347. A assembléia escolherá um síndico, que poderá não ser condômino, para administrar o condomínio, por prazo não superior a dois anos, o qual poderá renovar-se. -/
 def art_1_347 : Art :=
   { label := "1.347", num := 1347, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO VII Do Condomínio Edilício", "Seção II Da Administração do Condomínio"],
@@ -697,6 +991,31 @@ def art_1_347 : Art :=
       words := "A assembléia escolherá um síndico, que poderá não ser condômino, para administrar o condomínio, por prazo não superior a dois anos, o qual poderá renovar-se.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO VII Do Condomínio Edilício › Seção II Da Administração do Condomínio
+
+Art. 1.348. Compete ao síndico:
+
+I - convocar a assembléia dos condôminos;
+
+II - representar, ativa e passivamente, o condomínio, praticando, em juízo ou fora dele, os atos necessários à defesa dos interesses comuns;
+
+III - dar imediato conhecimento à assembléia da existência de procedimento judicial ou administrativo, de interesse do condomínio;
+
+IV - cumprir e fazer cumprir a convenção, o regimento interno e as determinações da assembléia;
+
+V - diligenciar a conservação e a guarda das partes comuns e zelar pela prestação dos serviços que interessem aos possuidores;
+
+VI - elaborar o orçamento da receita e da despesa relativa a cada ano;
+
+VII - cobrar dos condôminos as suas contribuições, bem como impor e cobrar as multas devidas;
+
+VIII - prestar contas à assembléia, anualmente e quando exigidas;
+
+IX - realizar o seguro da edificação.
+
+§ 1 o Poderá a assembléia investir outra pessoa, em lugar do síndico, em poderes de representação.
+
+§ 2 o O síndico pode transferir a outrem, total ou parcialmente, os poderes de representação ou as funções administrativas, mediante aprovação da assembléia, salvo disposição em contrário da convenção. -/
 def art_1_348 : Art :=
   { label := "1.348", num := 1348, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO VII Do Condomínio Edilício", "Seção II Da Administração do Condomínio"],
@@ -739,6 +1058,9 @@ def art_1_348 : Art :=
       words := "O síndico pode transferir a outrem, total ou parcialmente, os poderes de representação ou as funções administrativas, mediante aprovação da assembléia, salvo disposição em contrário da convenção.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO VII Do Condomínio Edilício › Seção II Da Administração do Condomínio
+
+Art. 1.349. A assembléia, especialmente convocada para o fim estabelecido no § 2 o do artigo antecedente, poderá, pelo voto da maioria absoluta de seus membros, destituir o síndico que praticar irregularidades, não prestar contas, ou não administrar convenientemente o condomínio. -/
 def art_1_349 : Art :=
   { label := "1.349", num := 1349, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO VII Do Condomínio Edilício", "Seção II Da Administração do Condomínio"],
@@ -748,6 +1070,13 @@ def art_1_349 : Art :=
       words := "A assembléia, especialmente convocada para o fim estabelecido no § 2 o do artigo antecedente, poderá, pelo voto da maioria absoluta de seus membros, destituir o síndico que praticar irregularidades, não prestar contas, ou não administrar convenientemente o condomínio.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO VII Do Condomínio Edilício › Seção II Da Administração do Condomínio
+
+Art. 1.350. Convocará o síndico, anualmente, reunião da assembléia dos condôminos, na forma prevista na convenção, a fim de aprovar o orçamento das despesas, as contribuições dos condôminos e a prestação de contas, e eventualmente eleger-lhe o substituto e alterar o regimento interno.
+
+§ 1 o Se o síndico não convocar a assembléia, um quarto dos condôminos poderá fazê-lo.
+
+§ 2 o Se a assembléia não se reunir, o juiz decidirá, a requerimento de qualquer condômino. -/
 def art_1_350 : Art :=
   { label := "1.350", num := 1350, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO VII Do Condomínio Edilício", "Seção II Da Administração do Condomínio"],
@@ -763,6 +1092,9 @@ def art_1_350 : Art :=
       words := "Se a assembléia não se reunir, o juiz decidirá, a requerimento de qualquer condômino.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO VII Do Condomínio Edilício › Seção II Da Administração do Condomínio
+
+Art. 1.351. Depende da aprovação de 2/3 (dois terços) dos votos dos condôminos a alteração da convenção, bem como a mudança da destinação do edifício ou da unidade imobiliária. -/
 def art_1_351 : Art :=
   { label := "1.351", num := 1351, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO VII Do Condomínio Edilício", "Seção II Da Administração do Condomínio"],
@@ -772,6 +1104,11 @@ def art_1_351 : Art :=
       words := "Depende da aprovação de 2/3 (dois terços) dos votos dos condôminos a alteração da convenção, bem como a mudança da destinação do edifício ou da unidade imobiliária.",
       notes := ["Redação dada pela Lei nº 14.405, de 2022"] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO VII Do Condomínio Edilício › Seção II Da Administração do Condomínio
+
+Art. 1.352. Salvo quando exigido quorum especial, as deliberações da assembléia serão tomadas, em primeira convocação, por maioria de votos dos condôminos presentes que representem pelo menos metade das frações ideais.
+
+Parágrafo único Os votos serão proporcionais às frações ideais no solo e nas outras partes comuns pertencentes a cada condômino, salvo disposição diversa da convenção de constituição do condomínio. -/
 def art_1_352 : Art :=
   { label := "1.352", num := 1352, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO VII Do Condomínio Edilício", "Seção II Da Administração do Condomínio"],
@@ -784,6 +1121,23 @@ def art_1_352 : Art :=
       words := "Os votos serão proporcionais às frações ideais no solo e nas outras partes comuns pertencentes a cada condômino, salvo disposição diversa da convenção de constituição do condomínio.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO VII Do Condomínio Edilício › Seção II Da Administração do Condomínio
+
+Art. 1.353. Em segunda convocação, a assembléia poderá deliberar por maioria dos votos dos presentes, salvo quando exigido quorum especial.
+
+§ 1º Quando a deliberação exigir quórum especial previsto em lei ou em convenção e ele não for atingido, a assembleia poderá, por decisão da maioria dos presentes, autorizar o presidente a converter a reunião em sessão permanente, desde que cumulativamente:
+
+I - sejam indicadas a data e a hora da sessão em seguimento, que não poderá ultrapassar 60 (sessenta) dias, e identificadas as deliberações pretendidas, em razão do quórum especial não atingido;
+
+II - fiquem expressamente convocados os presentes e sejam obrigatoriamente convocadas as unidades ausentes, na forma prevista em convenção;
+
+III - seja lavrada ata parcial, relativa ao segmento presencial da reunião da assembleia, da qual deverão constar as transcrições circunstanciadas de todos os argumentos até então apresentados relativos à ordem do dia, que deverá ser remetida aos condôminos ausentes;
+
+IV - seja dada continuidade às deliberações no dia e na hora designados, e seja a ata correspondente lavrada em seguimento à que estava parcialmente redigida, com a consolidação de todas as deliberações.
+
+§ 2º Os votos consignados na primeira sessão ficarão registrados, sem que haja necessidade de comparecimento dos condôminos para sua confirmação, os quais poderão, se estiverem presentes no encontro seguinte, requerer a alteração do seu voto até o desfecho da deliberação pretendida.
+
+§ 3º A sessão permanente poderá ser prorrogada tantas vezes quantas necessárias, desde que a assembleia seja concluída no prazo total de 90 (noventa) dias, contado da data de sua abertura inicial. -/
 def art_1_353 : Art :=
   { label := "1.353", num := 1353, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO VII Do Condomínio Edilício", "Seção II Da Administração do Condomínio"],
@@ -814,6 +1168,9 @@ def art_1_353 : Art :=
       words := "A sessão permanente poderá ser prorrogada tantas vezes quantas necessárias, desde que a assembleia seja concluída no prazo total de 90 (noventa) dias, contado da data de sua abertura inicial.",
       notes := ["Incluído pela Lei nº 14.309, de 2022"] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO VII Do Condomínio Edilício › Seção II Da Administração do Condomínio
+
+Art. 1.354. A assembléia não poderá deliberar se todos os condôminos não forem convocados para a reunião. -/
 def art_1_354 : Art :=
   { label := "1.354", num := 1354, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO VII Do Condomínio Edilício", "Seção II Da Administração do Condomínio"],
@@ -823,6 +1180,25 @@ def art_1_354 : Art :=
       words := "A assembléia não poderá deliberar se todos os condôminos não forem convocados para a reunião.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO VII Do Condomínio Edilício › Seção II Da Administração do Condomínio
+
+Art. 1.354-A. A convocação, a realização e a deliberação de quaisquer modalidades de assembleia poderão dar-se de forma eletrônica, desde que:
+
+I - tal possibilidade não seja vedada na convenção de condomínio;
+
+II - sejam preservados aos condôminos os direitos de voz, de debate e de voto.
+
+§ 1º Do instrumento de convocação deverá constar que a assembleia será realizada por meio eletrônico, bem como as instruções sobre acesso, manifestação e forma de coleta de votos dos condôminos.
+
+§ 2º A administração do condomínio não poderá ser responsabilizada por problemas decorrentes dos equipamentos de informática ou da conexão à internet dos condôminos ou de seus representantes nem por quaisquer outras situações que não estejam sob o seu controle.
+
+§ 3º Somente após a somatória de todos os votos e a sua divulgação será lavrada a respectiva ata, também eletrônica, e encerrada a assembleia geral.
+
+§ 4º A assembleia eletrônica deverá obedecer aos preceitos de instalação, de funcionamento e de encerramento previstos no edital de convocação e poderá ser realizada de forma híbrida, com a presença física e virtual de condôminos concomitantemente no mesmo ato.
+
+§ 5º Normas complementares relativas às assembleias eletrônicas poderão ser previstas no regimento interno do condomínio e definidas mediante aprovação da maioria simples dos presentes em assembleia convocada para essa finalidade.
+
+§ 6º Os documentos pertinentes à ordem do dia poderão ser disponibilizados de forma física ou eletrônica aos participantes. -/
 def art_1_354_A : Art :=
   { label := "1.354-A", num := 1354, suffix := "A", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO VII Do Condomínio Edilício", "Seção II Da Administração do Condomínio"],
@@ -856,6 +1232,9 @@ def art_1_354_A : Art :=
       words := "Os documentos pertinentes à ordem do dia poderão ser disponibilizados de forma física ou eletrônica aos participantes.",
       notes := ["Incluído pela Lei nº 14.309, de 2022"] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO VII Do Condomínio Edilício › Seção II Da Administração do Condomínio
+
+Art. 1.355. Assembléias extraordinárias poderão ser convocadas pelo síndico ou por um quarto dos condôminos. -/
 def art_1_355 : Art :=
   { label := "1.355", num := 1355, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO VII Do Condomínio Edilício", "Seção II Da Administração do Condomínio"],
@@ -865,6 +1244,9 @@ def art_1_355 : Art :=
       words := "Assembléias extraordinárias poderão ser convocadas pelo síndico ou por um quarto dos condôminos.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO VII Do Condomínio Edilício › Seção II Da Administração do Condomínio
+
+Art. 1.356. Poderá haver no condomínio um conselho fiscal, composto de três membros, eleitos pela assembléia, por prazo não superior a dois anos, ao qual compete dar parecer sobre as contas do síndico. -/
 def art_1_356 : Art :=
   { label := "1.356", num := 1356, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO VII Do Condomínio Edilício", "Seção II Da Administração do Condomínio"],
@@ -874,6 +1256,13 @@ def art_1_356 : Art :=
       words := "Poderá haver no condomínio um conselho fiscal, composto de três membros, eleitos pela assembléia, por prazo não superior a dois anos, ao qual compete dar parecer sobre as contas do síndico.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO VII Do Condomínio Edilício › Seção III Da Extinção do Condomínio
+
+Art. 1.357. Se a edificação for total ou consideravelmente destruída, ou ameace ruína, os condôminos deliberarão em assembléia sobre a reconstrução, ou venda, por votos que representem metade mais uma das frações ideais.
+
+§ 1 o Deliberada a reconstrução, poderá o condômino eximir-se do pagamento das despesas respectivas, alienando os seus direitos a outros condôminos, mediante avaliação judicial.
+
+§ 2 o Realizada a venda, em que se preferirá, em condições iguais de oferta, o condômino ao estranho, será repartido o apurado entre os condôminos, proporcionalmente ao valor das suas unidades imobiliárias. -/
 def art_1_357 : Art :=
   { label := "1.357", num := 1357, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO VII Do Condomínio Edilício", "Seção III Da Extinção do Condomínio"],
@@ -889,6 +1278,9 @@ def art_1_357 : Art :=
       words := "Realizada a venda, em que se preferirá, em condições iguais de oferta, o condômino ao estranho, será repartido o apurado entre os condôminos, proporcionalmente ao valor das suas unidades imobiliárias.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO VII Do Condomínio Edilício › Seção III Da Extinção do Condomínio
+
+Art. 1.358. Se ocorrer desapropriação, a indenização será repartida na proporção a que se refere o § 2 o do artigo antecedente. -/
 def art_1_358 : Art :=
   { label := "1.358", num := 1358, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO VII Do Condomínio Edilício", "Seção III Da Extinção do Condomínio"],
@@ -898,6 +1290,19 @@ def art_1_358 : Art :=
       words := "Se ocorrer desapropriação, a indenização será repartida na proporção a que se refere o § 2 o do artigo antecedente.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO VII Do Condomínio Edilício › Seção IV Do Condomínio de Lotes
+
+Art. 1.358-A. Pode haver, em terrenos, partes designadas de lotes que são propriedade exclusiva e partes que são propriedade comum dos condôminos.
+
+§ 1º A fração ideal de cada condômino poderá ser proporcional à área do solo de cada unidade autônoma, ao respectivo potencial construtivo ou a outros critérios indicados no ato de instituição.
+
+§ 2º Aplica-se, no que couber, ao condomínio de lotes:
+
+I - o disposto sobre condomínio edilício neste Capítulo, respeitada a legislação urbanística; e
+
+II - o regime jurídico das incorporações imobiliárias de que trata o Capítulo I do Título II da Lei nº 4.591, de 16 de dezembro de 1964, equiparando-se o empreendedor ao incorporador quanto aos aspectos civis e registrários.
+
+§ 3º Para fins de incorporação imobiliária, a implantação de toda a infraestrutura ficará a cargo do empreendedor. -/
 def art_1_358_A : Art :=
   { label := "1.358-A", num := 1358, suffix := "A", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO VII Do Condomínio Edilício", "Seção IV Do Condomínio de Lotes"],
@@ -922,6 +1327,9 @@ def art_1_358_A : Art :=
       words := "Para fins de incorporação imobiliária, a implantação de toda a infraestrutura ficará a cargo do empreendedor.",
       notes := ["Incluído pela Lei nº 13.465, de 2017"] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO VII-A DO CONDOMÍNIO EM MULTIPROPRIEDADE › Seção I Disposições Gerais
+
+Art. 1.358-B. A multipropriedade reger-se-á pelo disposto neste Capítulo e, de forma supletiva e subsidiária, pelas demais disposições deste Código e pelas disposições das Leis nºs 4.591, de 16 de dezembro de 1964, e 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor). -/
 def art_1_358_B : Art :=
   { label := "1.358-B", num := 1358, suffix := "B", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO VII-A DO CONDOMÍNIO EM MULTIPROPRIEDADE", "Seção I Disposições Gerais"],
@@ -931,6 +1339,11 @@ def art_1_358_B : Art :=
       words := "A multipropriedade reger-se-á pelo disposto neste Capítulo e, de forma supletiva e subsidiária, pelas demais disposições deste Código e pelas disposições das Leis nºs 4.591, de 16 de dezembro de 1964, e 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor).",
       notes := ["Incluído pela Lei nº 13.777, de 2018", "Vigência"] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO VII-A DO CONDOMÍNIO EM MULTIPROPRIEDADE › Seção I Disposições Gerais
+
+Art. 1.358-C. Multipropriedade é o regime de condomínio em que cada um dos proprietários de um mesmo imóvel é titular de uma fração de tempo, à qual corresponde a faculdade de uso e gozo, com exclusividade, da totalidade do imóvel, a ser exercida pelos proprietários de forma alternada.
+
+Parágrafo único A multipropriedade não se extinguirá automaticamente se todas as frações de tempo forem do mesmo multiproprietário. -/
 def art_1_358_C : Art :=
   { label := "1.358-C", num := 1358, suffix := "C", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO VII-A DO CONDOMÍNIO EM MULTIPROPRIEDADE", "Seção I Disposições Gerais"],
@@ -943,6 +1356,13 @@ def art_1_358_C : Art :=
       words := "A multipropriedade não se extinguirá automaticamente se todas as frações de tempo forem do mesmo multiproprietário.",
       notes := ["Incluído pela Lei nº 13.777, de 2018", "Vigência"] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO VII-A DO CONDOMÍNIO EM MULTIPROPRIEDADE › Seção I Disposições Gerais
+
+Art. 1.358-D. O imóvel objeto da multipropriedade:
+
+I - é indivisível, não se sujeitando a ação de divisão ou de extinção de condomínio;
+
+II - inclui as instalações, os equipamentos e o mobiliário destinados a seu uso e gozo. -/
 def art_1_358_D : Art :=
   { label := "1.358-D", num := 1358, suffix := "D", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO VII-A DO CONDOMÍNIO EM MULTIPROPRIEDADE", "Seção I Disposições Gerais"],
@@ -958,6 +1378,19 @@ def art_1_358_D : Art :=
       words := "inclui as instalações, os equipamentos e o mobiliário destinados a seu uso e gozo.",
       notes := ["Incluído pela Lei nº 13.777, de 2018", "Vigência"] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO VII-A DO CONDOMÍNIO EM MULTIPROPRIEDADE › Seção I Disposições Gerais
+
+Art. 1.358-E. Cada fração de tempo é indivisível.
+
+§ 1º O período correspondente a cada fração de tempo será de, no mínimo, 7 (sete) dias, seguidos ou intercalados, e poderá ser:
+
+I - fixo e determinado, no mesmo período de cada ano;
+
+II - flutuante, caso em que a determinação do período será realizada de forma periódica, mediante procedimento objetivo que respeite, em relação a todos os multiproprietários, o princípio da isonomia, devendo ser previamente divulgado; ou
+
+III - misto, combinando os sistemas fixo e flutuante.
+
+§ 2º Todos os multiproprietários terão direito a uma mesma quantidade mínima de dias seguidos durante o ano, podendo haver a aquisição de frações maiores que a mínima, com o correspondente direito ao uso por períodos também maiores. -/
 def art_1_358_E : Art :=
   { label := "1.358-E", num := 1358, suffix := "E", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO VII-A DO CONDOMÍNIO EM MULTIPROPRIEDADE", "Seção I Disposições Gerais"],
@@ -982,6 +1415,9 @@ def art_1_358_E : Art :=
       words := "Todos os multiproprietários terão direito a uma mesma quantidade mínima de dias seguidos durante o ano, podendo haver a aquisição de frações maiores que a mínima, com o correspondente direito ao uso por períodos também maiores.",
       notes := ["Incluído pela Lei nº 13.777, de 2018", "Vigência"] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO VII-A DO CONDOMÍNIO EM MULTIPROPRIEDADE › Seção II Da Instituição da Multipropriedade
+
+Art. 1.358-F. Institui-se a multipropriedade por ato entre vivos ou testamento, registrado no competente cartório de registro de imóveis, devendo constar daquele ato a duração dos períodos correspondentes a cada fração de tempo. -/
 def art_1_358_F : Art :=
   { label := "1.358-F", num := 1358, suffix := "F", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO VII-A DO CONDOMÍNIO EM MULTIPROPRIEDADE", "Seção II Da Instituição da Multipropriedade"],
@@ -991,6 +1427,21 @@ def art_1_358_F : Art :=
       words := "Institui-se a multipropriedade por ato entre vivos ou testamento, registrado no competente cartório de registro de imóveis, devendo constar daquele ato a duração dos períodos correspondentes a cada fração de tempo.",
       notes := ["Incluído pela Lei nº 13.777, de 2018", "Vigência"] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO VII-A DO CONDOMÍNIO EM MULTIPROPRIEDADE › Seção II Da Instituição da Multipropriedade
+
+Art. 1.358-G. Além das cláusulas que os multiproprietários decidirem estipular, a convenção de condomínio em multipropriedade determinará:
+
+I - os poderes e deveres dos multiproprietários, especialmente em matéria de instalações, equipamentos e mobiliário do imóvel, de manutenção ordinária e extraordinária, de conservação e limpeza e de pagamento da contribuição condominial;
+
+II - o número máximo de pessoas que podem ocupar simultaneamente o imóvel no período correspondente a cada fração de tempo;
+
+III - as regras de acesso do administrador condominial ao imóvel para cumprimento do dever de manutenção, conservação e limpeza;
+
+IV - a criação de fundo de reserva para reposição e manutenção dos equipamentos, instalações e mobiliário;
+
+V - o regime aplicável em caso de perda ou destruição parcial ou total do imóvel, inclusive para efeitos de participação no risco ou no valor do seguro, da indenização ou da parte restante;
+
+VI - as multas aplicáveis ao multiproprietário nas hipóteses de descumprimento de deveres. -/
 def art_1_358_G : Art :=
   { label := "1.358-G", num := 1358, suffix := "G", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO VII-A DO CONDOMÍNIO EM MULTIPROPRIEDADE", "Seção II Da Instituição da Multipropriedade"],
@@ -1018,6 +1469,11 @@ def art_1_358_G : Art :=
       words := "as multas aplicáveis ao multiproprietário nas hipóteses de descumprimento de deveres.",
       notes := ["Incluído pela Lei nº 13.777, de 2018", "Vigência"] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO VII-A DO CONDOMÍNIO EM MULTIPROPRIEDADE › Seção II Da Instituição da Multipropriedade
+
+Art. 1.358-H. O instrumento de instituição da multipropriedade ou a convenção de condomínio em multipropriedade poderá estabelecer o limite máximo de frações de tempo no mesmo imóvel que poderão ser detidas pela mesma pessoa natural ou jurídica.
+
+Parágrafo único Em caso de instituição da multipropriedade para posterior venda das frações de tempo a terceiros, o atendimento a eventual limite de frações de tempo por titular estabelecido no instrumento de instituição será obrigatório somente após a venda das frações. -/
 def art_1_358_H : Art :=
   { label := "1.358-H", num := 1358, suffix := "H", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO VII-A DO CONDOMÍNIO EM MULTIPROPRIEDADE", "Seção II Da Instituição da Multipropriedade"],
@@ -1030,6 +1486,21 @@ def art_1_358_H : Art :=
       words := "Em caso de instituição da multipropriedade para posterior venda das frações de tempo a terceiros, o atendimento a eventual limite de frações de tempo por titular estabelecido no instrumento de instituição será obrigatório somente após a venda das frações.",
       notes := ["Incluído pela Lei nº 13.777, de 2018", "Vigência"] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO VII-A DO CONDOMÍNIO EM MULTIPROPRIEDADE › Seção III Dos Direitos e das Obrigações do Multiproprietário
+
+Art. 1.358-I. São direitos do multiproprietário, além daqueles previstos no instrumento de instituição e na convenção de condomínio em multipropriedade:
+
+I - usar e gozar, durante o período correspondente à sua fração de tempo, do imóvel e de suas instalações, equipamentos e mobiliário;
+
+II - ceder a fração de tempo em locação ou comodato;
+
+III - alienar a fração de tempo, por ato entre vivos ou por causa de morte, a título oneroso ou gratuito, ou onerá-la, devendo a alienação e a qualificação do sucessor, ou a oneração, ser informadas ao administrador;
+
+IV - participar e votar, pessoalmente ou por intermédio de representante ou procurador, desde que esteja quite com as obrigações condominiais, em:
+
+a) assembleia geral do condomínio em multipropriedade, e o voto do multiproprietário corresponderá à quota de sua fração de tempo no imóvel;
+
+b) assembleia geral do condomínio edilício, quando for o caso, e o voto do multiproprietário corresponderá à quota de sua fração de tempo em relação à quota de poder político atribuído à unidade autônoma na respectiva convenção de condomínio edilício. -/
 def art_1_358_I : Art :=
   { label := "1.358-I", num := 1358, suffix := "I", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO VII-A DO CONDOMÍNIO EM MULTIPROPRIEDADE", "Seção III Dos Direitos e das Obrigações do Multiproprietário"],
@@ -1057,6 +1528,45 @@ def art_1_358_I : Art :=
       words := "assembleia geral do condomínio edilício, quando for o caso, e o voto do multiproprietário corresponderá à quota de sua fração de tempo em relação à quota de poder político atribuído à unidade autônoma na respectiva convenção de condomínio edilício.",
       notes := ["Incluído pela Lei nº 13.777, de 2018", "Vigência"] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO VII-A DO CONDOMÍNIO EM MULTIPROPRIEDADE › Seção III Dos Direitos e das Obrigações do Multiproprietário
+
+Art. 1.358-J. São obrigações do multiproprietário, além daquelas previstas no instrumento de instituição e na convenção de condomínio em multipropriedade:
+
+I - pagar a contribuição condominial do condomínio em multipropriedade e, quando for o caso, do condomínio edilício, ainda que renuncie ao uso e gozo, total ou parcial, do imóvel, das áreas comuns ou das respectivas instalações, equipamentos e mobiliário;
+
+II - responder por danos causados ao imóvel, às instalações, aos equipamentos e ao mobiliário por si, por qualquer de seus acompanhantes, convidados ou prepostos ou por pessoas por ele autorizadas;
+
+III - comunicar imediatamente ao administrador os defeitos, avarias e vícios no imóvel dos quais tiver ciência durante a utilização;
+
+IV - não modificar, alterar ou substituir o mobiliário, os equipamentos e as instalações do imóvel;
+
+V - manter o imóvel em estado de conservação e limpeza condizente com os fins a que se destina e com a natureza da respectiva construção;
+
+VI - usar o imóvel, bem como suas instalações, equipamentos e mobiliário, conforme seu destino e natureza;
+
+VII - usar o imóvel exclusivamente durante o período correspondente à sua fração de tempo;
+
+VIII - desocupar o imóvel, impreterivelmente, até o dia e hora fixados no instrumento de instituição ou na convenção de condomínio em multipropriedade, sob pena de multa diária, conforme convencionado no instrumento pertinente;
+
+IX - permitir a realização de obras ou reparos urgentes.
+
+§ 1º Conforme previsão que deverá constar da respectiva convenção de condomínio em multipropriedade, o multiproprietário estará sujeito a:
+
+I - multa, no caso de descumprimento de qualquer de seus deveres;
+
+II - multa progressiva e perda temporária do direito de utilização do imóvel no período correspondente à sua fração de tempo, no caso de descumprimento reiterado de deveres.
+
+§ 2º A responsabilidade pelas despesas referentes a reparos no imóvel, bem como suas instalações, equipamentos e mobiliário, será:
+
+I - de todos os multiproprietários, quando decorrentes do uso normal e do desgaste natural do imóvel;
+
+II - exclusivamente do multiproprietário responsável pelo uso anormal, sem prejuízo de multa, quando decorrentes de uso anormal do imóvel.
+
+§ 3º. (VETADO)
+
+§ 4º. (VETADO)
+
+§ 5º. (VETADO) -/
 def art_1_358_J : Art :=
   { label := "1.358-J", num := 1358, suffix := "J", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO VII-A DO CONDOMÍNIO EM MULTIPROPRIEDADE", "Seção III Dos Direitos e das Obrigações do Multiproprietário"],
@@ -1120,6 +1630,9 @@ def art_1_358_J : Art :=
       words := "",
       notes := ["Incluído pela Lei nº 13.777, de 2018", "Vigência", "VETADO"] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO VII-A DO CONDOMÍNIO EM MULTIPROPRIEDADE › Seção III Dos Direitos e das Obrigações do Multiproprietário
+
+Art. 1.358-K. Para os efeitos do disposto nesta Seção, são equiparados aos multiproprietários os promitentes compradores e os cessionários de direitos relativos a cada fração de tempo. -/
 def art_1_358_K : Art :=
   { label := "1.358-K", num := 1358, suffix := "K", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO VII-A DO CONDOMÍNIO EM MULTIPROPRIEDADE", "Seção III Dos Direitos e das Obrigações do Multiproprietário"],
@@ -1129,6 +1642,13 @@ def art_1_358_K : Art :=
       words := "Para os efeitos do disposto nesta Seção, são equiparados aos multiproprietários os promitentes compradores e os cessionários de direitos relativos a cada fração de tempo.",
       notes := ["Incluído pela Lei nº 13.777, de 2018", "Vigência"] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO VII-A DO CONDOMÍNIO EM MULTIPROPRIEDADE › Seção IV Da Transferência da Multipropriedade
+
+Art. 1.358-L. A transferência do direito de multipropriedade e a sua produção de efeitos perante terceiros dar-se-ão na forma da lei civil e não dependerão da anuência ou cientificação dos demais multiproprietários.
+
+§ 1º Não haverá direito de preferência na alienação de fração de tempo, salvo se estabelecido no instrumento de instituição ou na convenção do condomínio em multipropriedade em favor dos demais multiproprietários ou do instituidor do condomínio em multipropriedade.
+
+§ 2º O adquirente será solidariamente responsável com o alienante pelas obrigações de que trata o § 5º do art. 1.358-J deste Código caso não obtenha a declaração de inexistência de débitos referente à fração de tempo no momento de sua aquisição. -/
 def art_1_358_L : Art :=
   { label := "1.358-L", num := 1358, suffix := "L", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO VII-A DO CONDOMÍNIO EM MULTIPROPRIEDADE", "Seção IV Da Transferência da Multipropriedade"],
@@ -1144,6 +1664,33 @@ def art_1_358_L : Art :=
       words := "O adquirente será solidariamente responsável com o alienante pelas obrigações de que trata o § 5º do art. 1.358-J deste Código caso não obtenha a declaração de inexistência de débitos referente à fração de tempo no momento de sua aquisição.",
       notes := ["Incluído pela Lei nº 13.777, de 2018", "Vigência"] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO VII-A DO CONDOMÍNIO EM MULTIPROPRIEDADE › Seção V Da Administração da Multipropriedade
+
+Art. 1.358-M. A administração do imóvel e de suas instalações, equipamentos e mobiliário será de responsabilidade da pessoa indicada no instrumento de instituição ou na convenção de condomínio em multipropriedade, ou, na falta de indicação, de pessoa escolhida em assembleia geral dos condôminos.
+
+§ 1º O administrador exercerá, além daquelas previstas no instrumento de instituição e na convenção de condomínio em multipropriedade, as seguintes atribuições:
+
+I - coordenação da utilização do imóvel pelos multiproprietários durante o período correspondente a suas respectivas frações de tempo;
+
+II - determinação, no caso dos sistemas flutuante ou misto, dos períodos concretos de uso e gozo exclusivos de cada multiproprietário em cada ano;
+
+III - manutenção, conservação e limpeza do imóvel;
+
+IV - troca ou substituição de instalações, equipamentos ou mobiliário, inclusive:
+
+a) determinar a necessidade da troca ou substituição;
+
+b) providenciar os orçamentos necessários para a troca ou substituição;
+
+c) submeter os orçamentos à aprovação pela maioria simples dos condôminos em assembleia;
+
+V - elaboração do orçamento anual, com previsão das receitas e despesas;
+
+VI - cobrança das quotas de custeio de responsabilidade dos multiproprietários;
+
+VII - pagamento, por conta do condomínio edilício ou voluntário, com os fundos comuns arrecadados, de todas as despesas comuns.
+
+§ 2º A convenção de condomínio em multipropriedade poderá regrar de forma diversa a atribuição prevista no inciso IV do § 1º deste artigo. -/
 def art_1_358_M : Art :=
   { label := "1.358-M", num := 1358, suffix := "M", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO VII-A DO CONDOMÍNIO EM MULTIPROPRIEDADE", "Seção V Da Administração da Multipropriedade"],
@@ -1189,6 +1736,17 @@ def art_1_358_M : Art :=
       words := "A convenção de condomínio em multipropriedade poderá regrar de forma diversa a atribuição prevista no inciso IV do § 1º deste artigo.",
       notes := ["Incluído pela Lei nº 13.777, de 2018", "Vigência"] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO VII-A DO CONDOMÍNIO EM MULTIPROPRIEDADE › Seção V Da Administração da Multipropriedade
+
+Art. 1.358-N. O instrumento de instituição poderá prever fração de tempo destinada à realização, no imóvel e em suas instalações, em seus equipamentos e em seu mobiliário, de reparos indispensáveis ao exercício normal do direito de multipropriedade.
+
+§ 1º A fração de tempo de que trata o caput deste artigo poderá ser atribuída:
+
+I - ao instituidor da multipropriedade; ou
+
+II - aos multiproprietários, proporcionalmente às respectivas frações.
+
+§ 2º Em caso de emergência, os reparos de que trata o caput deste artigo poderão ser feitos durante o período correspondente à fração de tempo de um dos multiproprietários. -/
 def art_1_358_N : Art :=
   { label := "1.358-N", num := 1358, suffix := "N", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO VII-A DO CONDOMÍNIO EM MULTIPROPRIEDADE", "Seção V Da Administração da Multipropriedade"],
@@ -1210,6 +1768,15 @@ def art_1_358_N : Art :=
       words := "Em caso de emergência, os reparos de que trata o caput deste artigo poderão ser feitos durante o período correspondente à fração de tempo de um dos multiproprietários.",
       notes := ["Incluído pela Lei nº 13.777, de 2018", "Vigência"] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO VII-A DO CONDOMÍNIO EM MULTIPROPRIEDADE › Seção VI Disposições Específicas Relativas às Unidades Autônomas de Condomínios Edilícios
+
+Art. 1.358-O. O condomínio edilício poderá adotar o regime de multipropriedade em parte ou na totalidade de suas unidades autônomas, mediante:
+
+I - previsão no instrumento de instituição; ou
+
+II - deliberação da maioria absoluta dos condôminos.
+
+Parágrafo único No caso previsto no inciso I do caput deste artigo, a iniciativa e a responsabilidade para a instituição do regime da multipropriedade serão atribuídas às mesmas pessoas e observarão os mesmos requisitos indicados nas alíneas a, b e c e no § 1º do art. 31 da Lei nº 4.591, de 16 de dezembro de 1964. -/
 def art_1_358_O : Art :=
   { label := "1.358-O", num := 1358, suffix := "O", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO VII-A DO CONDOMÍNIO EM MULTIPROPRIEDADE", "Seção VI Disposições Específicas Relativas às Unidades Autônomas de Condomínios Edilícios"],
@@ -1228,6 +1795,27 @@ def art_1_358_O : Art :=
       words := "No caso previsto no inciso I do caput deste artigo, a iniciativa e a responsabilidade para a instituição do regime da multipropriedade serão atribuídas às mesmas pessoas e observarão os mesmos requisitos indicados nas alíneas a, b e c e no § 1º do art. 31 da Lei nº 4.591, de 16 de dezembro de 1964.",
       notes := ["Incluído pela Lei nº 13.777, de 2018", "Vigência"] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO VII-A DO CONDOMÍNIO EM MULTIPROPRIEDADE › Seção VI Disposições Específicas Relativas às Unidades Autônomas de Condomínios Edilícios
+
+Art. 1.358-P. Na hipótese do art. 1.358-O, a convenção de condomínio edilício deve prever, além das matérias elencadas nos arts. 1.332, 1.334 e, se for o caso, 1.358-G deste Código:
+
+I - a identificação das unidades sujeitas ao regime da multipropriedade, no caso de empreendimentos mistos;
+
+II - a indicação da duração das frações de tempo de cada unidade autônoma sujeita ao regime da multipropriedade;
+
+III - a forma de rateio, entre os multiproprietários de uma mesma unidade autônoma, das contribuições condominiais relativas à unidade, que, salvo se disciplinada de forma diversa no instrumento de instituição ou na convenção de condomínio em multipropriedade, será proporcional à fração de tempo de cada multiproprietário;
+
+IV - a especificação das despesas ordinárias, cujo custeio será obrigatório, independentemente do uso e gozo do imóvel e das áreas comuns;
+
+V - os órgãos de administração da multipropriedade;
+
+VI - a indicação, se for o caso, de que o empreendimento conta com sistema de administração de intercâmbio, na forma prevista no § 2º do art. 23 da Lei nº 11.771, de 17 de setembro de 2008, seja do período de fruição da fração de tempo, seja do local de fruição, caso em que a responsabilidade e as obrigações da companhia de intercâmbio limitam-se ao contido na documentação de sua contratação;
+
+VII - a competência para a imposição de sanções e o respectivo procedimento, especialmente nos casos de mora no cumprimento das obrigações de custeio e nos casos de descumprimento da obrigação de desocupar o imóvel até o dia e hora previstos;
+
+VIII - o quórum exigido para a deliberação de adjudicação da fração de tempo na hipótese de inadimplemento do respectivo multiproprietário;
+
+IX - o quórum exigido para a deliberação de alienação, pelo condomínio edilício, da fração de tempo adjudicada em virtude do inadimplemento do respectivo multiproprietário. -/
 def art_1_358_P : Art :=
   { label := "1.358-P", num := 1358, suffix := "P", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO VII-A DO CONDOMÍNIO EM MULTIPROPRIEDADE", "Seção VI Disposições Específicas Relativas às Unidades Autônomas de Condomínios Edilícios"],
@@ -1264,6 +1852,33 @@ def art_1_358_P : Art :=
       words := "o quórum exigido para a deliberação de alienação, pelo condomínio edilício, da fração de tempo adjudicada em virtude do inadimplemento do respectivo multiproprietário.",
       notes := ["Incluído pela Lei nº 13.777, de 2018", "Vigência"] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO VII-A DO CONDOMÍNIO EM MULTIPROPRIEDADE › Seção VI Disposições Específicas Relativas às Unidades Autônomas de Condomínios Edilícios
+
+Art. 1.358-Q. Na hipótese do art. 1.358-O deste Código, o regimento interno do condomínio edilício deve prever:
+
+I - os direitos dos multiproprietários sobre as partes comuns do condomínio edilício;
+
+II - os direitos e obrigações do administrador, inclusive quanto ao acesso ao imóvel para cumprimento do dever de manutenção, conservação e limpeza;
+
+III - as condições e regras para uso das áreas comuns;
+
+IV - os procedimentos a serem observados para uso e gozo dos imóveis e das instalações, equipamentos e mobiliário destinados ao regime da multipropriedade;
+
+V - o número máximo de pessoas que podem ocupar simultaneamente o imóvel no período correspondente a cada fração de tempo;
+
+VI - as regras de convivência entre os multiproprietários e os ocupantes de unidades autônomas não sujeitas ao regime da multipropriedade, quando se tratar de empreendimentos mistos;
+
+VII - a forma de contribuição, destinação e gestão do fundo de reserva específico para cada imóvel, para reposição e manutenção dos equipamentos, instalações e mobiliário, sem prejuízo do fundo de reserva do condomínio edilício;
+
+VIII - a possibilidade de realização de assembleias não presenciais, inclusive por meio eletrônico;
+
+IX - os mecanismos de participação e representação dos titulares;
+
+X - o funcionamento do sistema de reserva, os meios de confirmação e os requisitos a serem cumpridos pelo multiproprietário quando não exercer diretamente sua faculdade de uso;
+
+XI - a descrição dos serviços adicionais, se existentes, e as regras para seu uso e custeio.
+
+Parágrafo único O regimento interno poderá ser instituído por escritura pública ou por instrumento particular. -/
 def art_1_358_Q : Art :=
   { label := "1.358-Q", num := 1358, suffix := "Q", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO VII-A DO CONDOMÍNIO EM MULTIPROPRIEDADE", "Seção VI Disposições Específicas Relativas às Unidades Autônomas de Condomínios Edilícios"],
@@ -1309,6 +1924,19 @@ def art_1_358_Q : Art :=
       words := "O regimento interno poderá ser instituído por escritura pública ou por instrumento particular.",
       notes := ["Incluído pela Lei nº 13.777, de 2018", "Vigência"] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO VII-A DO CONDOMÍNIO EM MULTIPROPRIEDADE › Seção VI Disposições Específicas Relativas às Unidades Autônomas de Condomínios Edilícios
+
+Art. 1.358-R. O condomínio edilício em que tenha sido instituído o regime de multipropriedade em parte ou na totalidade de suas unidades autônomas terá necessariamente um administrador profissional.
+
+§ 1º O prazo de duração do contrato de administração será livremente convencionado.
+
+§ 2º O administrador do condomínio referido no caput deste artigo será também o administrador de todos os condomínios em multipropriedade de suas unidades autônomas.
+
+§ 3º O administrador será mandatário legal de todos os multiproprietários, exclusivamente para a realização dos atos de gestão ordinária da multipropriedade, incluindo manutenção, conservação e limpeza do imóvel e de suas instalações, equipamentos e mobiliário.
+
+§ 4º O administrador poderá modificar o regimento interno quanto aos aspectos estritamente operacionais da gestão da multipropriedade no condomínio edilício.
+
+§ 5º O administrador pode ser ou não um prestador de serviços de hospedagem. -/
 def art_1_358_R : Art :=
   { label := "1.358-R", num := 1358, suffix := "R", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO VII-A DO CONDOMÍNIO EM MULTIPROPRIEDADE", "Seção VI Disposições Específicas Relativas às Unidades Autônomas de Condomínios Edilícios"],
@@ -1333,6 +1961,17 @@ def art_1_358_R : Art :=
       words := "O administrador pode ser ou não um prestador de serviços de hospedagem.",
       notes := ["Incluído pela Lei nº 13.777, de 2018", "Vigência"] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO VII-A DO CONDOMÍNIO EM MULTIPROPRIEDADE › Seção VI Disposições Específicas Relativas às Unidades Autônomas de Condomínios Edilícios
+
+Art. 1.358-S. Na hipótese de inadimplemento, por parte do multiproprietário, da obrigação de custeio das despesas ordinárias ou extraordinárias, é cabível, na forma da lei processual civil, a adjudicação ao condomínio edilício da fração de tempo correspondente.
+
+Parágrafo único Na hipótese de o imóvel objeto da multipropriedade ser parte integrante de empreendimento em que haja sistema de locação das frações de tempo no qual os titulares possam ou sejam obrigados a locar suas frações de tempo exclusivamente por meio de uma administração única, repartindo entre si as receitas das locações independentemente da efetiva ocupação de cada unidade autônoma, poderá a convenção do condomínio edilício regrar que em caso de inadimplência:
+
+I - o inadimplente fique proibido de utilizar o imóvel até a integral quitação da dívida;
+
+II - a fração de tempo do inadimplente passe a integrar o pool da administradora;
+
+III - a administradora do sistema de locação fique automaticamente munida de poderes e obrigada a, por conta e ordem do inadimplente, utilizar a integralidade dos valores líquidos a que o inadimplente tiver direito para amortizar suas dívidas condominiais, seja do condomínio edilício, seja do condomínio em multipropriedade, até sua integral quitação, devendo eventual saldo ser imediatamente repassado ao multiproprietário. -/
 def art_1_358_S : Art :=
   { label := "1.358-S", num := 1358, suffix := "S", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO VII-A DO CONDOMÍNIO EM MULTIPROPRIEDADE", "Seção VI Disposições Específicas Relativas às Unidades Autônomas de Condomínios Edilícios"],
@@ -1354,6 +1993,11 @@ def art_1_358_S : Art :=
       words := "a administradora do sistema de locação fique automaticamente munida de poderes e obrigada a, por conta e ordem do inadimplente, utilizar a integralidade dos valores líquidos a que o inadimplente tiver direito para amortizar suas dívidas condominiais, seja do condomínio edilício, seja do condomínio em multipropriedade, até sua integral quitação, devendo eventual saldo ser imediatamente repassado ao multiproprietário.",
       notes := ["Incluído pela Lei nº 13.777, de 2018", "Vigência"] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO VII-A DO CONDOMÍNIO EM MULTIPROPRIEDADE › Seção VI Disposições Específicas Relativas às Unidades Autônomas de Condomínios Edilícios
+
+Art. 1.358-T. O multiproprietário somente poderá renunciar de forma translativa a seu direito de multipropriedade em favor do condomínio edilício.
+
+Parágrafo único A renúncia de que trata o caput deste artigo só é admitida se o multiproprietário estiver em dia com as contribuições condominiais, com os tributos imobiliários e, se houver, com o foro ou a taxa de ocupação. -/
 def art_1_358_T : Art :=
   { label := "1.358-T", num := 1358, suffix := "T", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO VII-A DO CONDOMÍNIO EM MULTIPROPRIEDADE", "Seção VI Disposições Específicas Relativas às Unidades Autônomas de Condomínios Edilícios"],
@@ -1366,6 +2010,9 @@ def art_1_358_T : Art :=
       words := "A renúncia de que trata o caput deste artigo só é admitida se o multiproprietário estiver em dia com as contribuições condominiais, com os tributos imobiliários e, se houver, com o foro ou a taxa de ocupação.",
       notes := ["Incluído pela Lei nº 13.777, de 2018", "Vigência"] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO VII-A DO CONDOMÍNIO EM MULTIPROPRIEDADE › Seção VI Disposições Específicas Relativas às Unidades Autônomas de Condomínios Edilícios
+
+Art. 1.358-U. As convenções dos condomínios edilícios, os memoriais de loteamentos e os instrumentos de venda dos lotes em loteamentos urbanos poderão limitar ou impedir a instituição da multipropriedade nos respectivos imóveis, vedação que somente poderá ser alterada no mínimo pela maioria absoluta dos condôminos. -/
 def art_1_358_U : Art :=
   { label := "1.358-U", num := 1358, suffix := "U", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO VII-A DO CONDOMÍNIO EM MULTIPROPRIEDADE", "Seção VI Disposições Específicas Relativas às Unidades Autônomas de Condomínios Edilícios"],
@@ -1375,6 +2022,9 @@ def art_1_358_U : Art :=
       words := "As convenções dos condomínios edilícios, os memoriais de loteamentos e os instrumentos de venda dos lotes em loteamentos urbanos poderão limitar ou impedir a instituição da multipropriedade nos respectivos imóveis, vedação que somente poderá ser alterada no mínimo pela maioria absoluta dos condôminos.",
       notes := ["Incluído pela Lei nº 13.777, de 2018", "Vigência"] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO VIII Da Propriedade Resolúvel
+
+Art. 1.359. Resolvida a propriedade pelo implemento da condição ou pelo advento do termo, entendem-se também resolvidos os direitos reais concedidos na sua pendência, e o proprietário, em cujo favor se opera a resolução, pode reivindicar a coisa do poder de quem a possua ou detenha. -/
 def art_1_359 : Art :=
   { label := "1.359", num := 1359, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO VIII Da Propriedade Resolúvel"],
@@ -1384,6 +2034,9 @@ def art_1_359 : Art :=
       words := "Resolvida a propriedade pelo implemento da condição ou pelo advento do termo, entendem-se também resolvidos os direitos reais concedidos na sua pendência, e o proprietário, em cujo favor se opera a resolução, pode reivindicar a coisa do poder de quem a possua ou detenha.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO VIII Da Propriedade Resolúvel
+
+Art. 1.360. Se a propriedade se resolver por outra causa superveniente, o possuidor, que a tiver adquirido por título anterior à sua resolução, será considerado proprietário perfeito, restando à pessoa, em cujo benefício houve a resolução, ação contra aquele cuja propriedade se resolveu para haver a própria coisa ou o seu valor. -/
 def art_1_360 : Art :=
   { label := "1.360", num := 1360, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO VIII Da Propriedade Resolúvel"],
@@ -1393,6 +2046,15 @@ def art_1_360 : Art :=
       words := "Se a propriedade se resolver por outra causa superveniente, o possuidor, que a tiver adquirido por título anterior à sua resolução, será considerado proprietário perfeito, restando à pessoa, em cujo benefício houve a resolução, ação contra aquele cuja propriedade se resolveu para haver a própria coisa ou o seu valor.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO IX Da Propriedade Fiduciária
+
+Art. 1.361. Considera-se fiduciária a propriedade resolúvel de coisa móvel infungível que o devedor, com escopo de garantia, transfere ao credor.
+
+§ 1 o Constitui-se a propriedade fiduciária com o registro do contrato, celebrado por instrumento público ou particular, que lhe serve de título, no Registro de Títulos e Documentos do domicílio do devedor, ou, em se tratando de veículos, na repartição competente para o licenciamento, fazendo-se a anotação no certificado de registro.
+
+§ 2 o Com a constituição da propriedade fiduciária, dá-se o desdobramento da posse, tornando-se o devedor possuidor direto da coisa.
+
+§ 3 o A propriedade superveniente, adquirida pelo devedor, torna eficaz, desde o arquivamento, a transferência da propriedade fiduciária. -/
 def art_1_361 : Art :=
   { label := "1.361", num := 1361, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO IX Da Propriedade Fiduciária"],
@@ -1411,6 +2073,17 @@ def art_1_361 : Art :=
       words := "A propriedade superveniente, adquirida pelo devedor, torna eficaz, desde o arquivamento, a transferência da propriedade fiduciária.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO IX Da Propriedade Fiduciária
+
+Art. 1.362. O contrato, que serve de título à propriedade fiduciária, conterá:
+
+I - o total da dívida, ou sua estimativa;
+
+II - o prazo, ou a época do pagamento;
+
+III - a taxa de juros, se houver;
+
+IV - a descrição da coisa objeto da transferência, com os elementos indispensáveis à sua identificação. -/
 def art_1_362 : Art :=
   { label := "1.362", num := 1362, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO IX Da Propriedade Fiduciária"],
@@ -1432,6 +2105,13 @@ def art_1_362 : Art :=
       words := "a descrição da coisa objeto da transferência, com os elementos indispensáveis à sua identificação.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO IX Da Propriedade Fiduciária
+
+Art. 1.363. Antes de vencida a dívida, o devedor, a suas expensas e risco, pode usar a coisa segundo sua destinação, sendo obrigado, como depositário:
+
+I - a empregar na guarda da coisa a diligência exigida por sua natureza;
+
+II - a entregá-la ao credor, se a dívida não for paga no vencimento. -/
 def art_1_363 : Art :=
   { label := "1.363", num := 1363, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO IX Da Propriedade Fiduciária"],
@@ -1447,6 +2127,9 @@ def art_1_363 : Art :=
       words := "a entregá-la ao credor, se a dívida não for paga no vencimento.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO IX Da Propriedade Fiduciária
+
+Art. 1.364. Vencida a dívida, e não paga, fica o credor obrigado a vender, judicial ou extrajudicialmente, a coisa a terceiros, a aplicar o preço no pagamento de seu crédito e das despesas de cobrança, e a entregar o saldo, se houver, ao devedor. -/
 def art_1_364 : Art :=
   { label := "1.364", num := 1364, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO IX Da Propriedade Fiduciária"],
@@ -1456,6 +2139,11 @@ def art_1_364 : Art :=
       words := "Vencida a dívida, e não paga, fica o credor obrigado a vender, judicial ou extrajudicialmente, a coisa a terceiros, a aplicar o preço no pagamento de seu crédito e das despesas de cobrança, e a entregar o saldo, se houver, ao devedor.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO IX Da Propriedade Fiduciária
+
+Art. 1.365. É nula a cláusula que autoriza o proprietário fiduciário a ficar com a coisa alienada em garantia, se a dívida não for paga no vencimento.
+
+Parágrafo único O devedor pode, com a anuência do credor, dar seu direito eventual à coisa em pagamento da dívida, após o vencimento desta. -/
 def art_1_365 : Art :=
   { label := "1.365", num := 1365, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO IX Da Propriedade Fiduciária"],
@@ -1468,6 +2156,9 @@ def art_1_365 : Art :=
       words := "O devedor pode, com a anuência do credor, dar seu direito eventual à coisa em pagamento da dívida, após o vencimento desta.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO IX Da Propriedade Fiduciária
+
+Art. 1.366. Quando, vendida a coisa, o produto não bastar para o pagamento da dívida e das despesas de cobrança, continuará o devedor obrigado pelo restante. -/
 def art_1_366 : Art :=
   { label := "1.366", num := 1366, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO IX Da Propriedade Fiduciária"],
@@ -1477,6 +2168,9 @@ def art_1_366 : Art :=
       words := "Quando, vendida a coisa, o produto não bastar para o pagamento da dívida e das despesas de cobrança, continuará o devedor obrigado pelo restante.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO IX Da Propriedade Fiduciária
+
+Art. 1.367. A propriedade fiduciária em garantia de bens móveis ou imóveis sujeita-se às disposições do Capítulo I do Título X do Livro III da Parte Especial deste Código e, no que for específico, à legislação especial pertinente, não se equiparando, para quaisquer efeitos, à propriedade plena de que trata o art. 1.231. -/
 def art_1_367 : Art :=
   { label := "1.367", num := 1367, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO IX Da Propriedade Fiduciária"],
@@ -1486,6 +2180,9 @@ def art_1_367 : Art :=
       words := "A propriedade fiduciária em garantia de bens móveis ou imóveis sujeita-se às disposições do Capítulo I do Título X do Livro III da Parte Especial deste Código e, no que for específico, à legislação especial pertinente, não se equiparando, para quaisquer efeitos, à propriedade plena de que trata o art. 1.231.",
       notes := ["Redação dada pela Lei nº 13.043, de 2014"] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO IX Da Propriedade Fiduciária
+
+Art. 1.368. O terceiro, interessado ou não, que pagar a dívida, se sub-rogará de pleno direito no crédito e na propriedade fiduciária. -/
 def art_1_368 : Art :=
   { label := "1.368", num := 1368, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO IX Da Propriedade Fiduciária"],
@@ -1495,6 +2192,9 @@ def art_1_368 : Art :=
       words := "O terceiro, interessado ou não, que pagar a dívida, se sub-rogará de pleno direito no crédito e na propriedade fiduciária.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO III Da Propriedade › CAPÍTULO IX Da Propriedade Fiduciária
+
+Art. 1.368-A. As demais espécies de propriedade fiduciária ou de titularidade fiduciária submetem-se à disciplina específica das respectivas leis especiais, somente se aplicando as disposições deste Código naquilo que não for incompatível com a legislação especial. -/
 def art_1_368_A : Art :=
   { label := "1.368-A", num := 1368, suffix := "A", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO III Da Propriedade", "CAPÍTULO IX Da Propriedade Fiduciária"],

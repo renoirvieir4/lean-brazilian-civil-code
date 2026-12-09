@@ -4,6 +4,17 @@ import BrLaw.Kernel.Basic
 
 namespace BrLaw.Code
 
+/-- P A R T E G E R A L › LIVRO II DOS BENS › TÍTULO ÚNICO Das Diferentes Classes de Bens › CAPÍTULO III Dos Bens Públicos
+
+Art. 99. São bens públicos:
+
+I - os de uso comum do povo, tais como rios, mares, estradas, ruas e praças;
+
+II - os de uso especial, tais como edifícios ou terrenos destinados a serviço ou estabelecimento da administração federal, estadual, territorial ou municipal, inclusive os de suas autarquias;
+
+III - os dominicais, que constituem o patrimônio das pessoas jurídicas de direito público, como objeto de direito pessoal, ou real, de cada uma dessas entidades.
+
+Parágrafo único Não dispondo a lei em contrário, consideram-se dominicais os bens pertencentes às pessoas jurídicas de direito público a que se tenha dado estrutura de direito privado. -/
 def art_99 : Art :=
   { label := "99", num := 99, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO II DOS BENS", "TÍTULO ÚNICO Das Diferentes Classes de Bens", "CAPÍTULO III Dos Bens Públicos"],
@@ -25,6 +36,9 @@ def art_99 : Art :=
       words := "Não dispondo a lei em contrário, consideram-se dominicais os bens pertencentes às pessoas jurídicas de direito público a que se tenha dado estrutura de direito privado.",
       notes := [] }] }
 
+/-- P A R T E G E R A L › LIVRO II DOS BENS › TÍTULO ÚNICO Das Diferentes Classes de Bens › CAPÍTULO III Dos Bens Públicos
+
+Art. 100. Os bens públicos de uso comum do povo e os de uso especial são inalienáveis, enquanto conservarem a sua qualificação, na forma que a lei determinar. -/
 def art_100 : Art :=
   { label := "100", num := 100, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO II DOS BENS", "TÍTULO ÚNICO Das Diferentes Classes de Bens", "CAPÍTULO III Dos Bens Públicos"],
@@ -34,6 +48,9 @@ def art_100 : Art :=
       words := "Os bens públicos de uso comum do povo e os de uso especial são inalienáveis, enquanto conservarem a sua qualificação, na forma que a lei determinar.",
       notes := [] }] }
 
+/-- P A R T E G E R A L › LIVRO II DOS BENS › TÍTULO ÚNICO Das Diferentes Classes de Bens › CAPÍTULO III Dos Bens Públicos
+
+Art. 101. Os bens públicos dominicais podem ser alienados, observadas as exigências da lei. -/
 def art_101 : Art :=
   { label := "101", num := 101, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO II DOS BENS", "TÍTULO ÚNICO Das Diferentes Classes de Bens", "CAPÍTULO III Dos Bens Públicos"],
@@ -43,6 +60,9 @@ def art_101 : Art :=
       words := "Os bens públicos dominicais podem ser alienados, observadas as exigências da lei.",
       notes := [] }] }
 
+/-- P A R T E G E R A L › LIVRO II DOS BENS › TÍTULO ÚNICO Das Diferentes Classes de Bens › CAPÍTULO III Dos Bens Públicos
+
+Art. 102. Os bens públicos não estão sujeitos a usucapião. -/
 def art_102 : Art :=
   { label := "102", num := 102, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO II DOS BENS", "TÍTULO ÚNICO Das Diferentes Classes de Bens", "CAPÍTULO III Dos Bens Públicos"],
@@ -52,6 +72,9 @@ def art_102 : Art :=
       words := "Os bens públicos não estão sujeitos a usucapião.",
       notes := [] }] }
 
+/-- P A R T E G E R A L › LIVRO II DOS BENS › TÍTULO ÚNICO Das Diferentes Classes de Bens › CAPÍTULO III Dos Bens Públicos
+
+Art. 103. O uso comum dos bens públicos pode ser gratuito ou retribuído, conforme for estabelecido legalmente pela entidade a cuja administração pertencerem. -/
 def art_103 : Art :=
   { label := "103", num := 103, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO II DOS BENS", "TÍTULO ÚNICO Das Diferentes Classes de Bens", "CAPÍTULO III Dos Bens Públicos"],
@@ -61,6 +84,15 @@ def art_103 : Art :=
       words := "O uso comum dos bens públicos pode ser gratuito ou retribuído, conforme for estabelecido legalmente pela entidade a cuja administração pertencerem.",
       notes := [] }] }
 
+/-- P A R T E G E R A L › LIVRO III Dos Fatos Jurídicos › TÍTULO I Do Negócio Jurídico › CAPÍTULO I Disposições Gerais
+
+Art. 104. A validade do negócio jurídico requer:
+
+I - agente capaz;
+
+II - objeto lícito, possível, determinado ou determinável;
+
+III - forma prescrita ou não defesa em lei. -/
 def art_104 : Art :=
   { label := "104", num := 104, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO III Dos Fatos Jurídicos", "TÍTULO I Do Negócio Jurídico", "CAPÍTULO I Disposições Gerais"],
@@ -79,6 +111,9 @@ def art_104 : Art :=
       words := "forma prescrita ou não defesa em lei.",
       notes := [] }] }
 
+/-- P A R T E G E R A L › LIVRO III Dos Fatos Jurídicos › TÍTULO I Do Negócio Jurídico › CAPÍTULO I Disposições Gerais
+
+Art. 105. A incapacidade relativa de uma das partes não pode ser invocada pela outra em benefício próprio, nem aproveita aos co-interessados capazes, salvo se, neste caso, for indivisível o objeto do direito ou da obrigação comum. -/
 def art_105 : Art :=
   { label := "105", num := 105, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO III Dos Fatos Jurídicos", "TÍTULO I Do Negócio Jurídico", "CAPÍTULO I Disposições Gerais"],
@@ -88,6 +123,9 @@ def art_105 : Art :=
       words := "A incapacidade relativa de uma das partes não pode ser invocada pela outra em benefício próprio, nem aproveita aos co-interessados capazes, salvo se, neste caso, for indivisível o objeto do direito ou da obrigação comum.",
       notes := [] }] }
 
+/-- P A R T E G E R A L › LIVRO III Dos Fatos Jurídicos › TÍTULO I Do Negócio Jurídico › CAPÍTULO I Disposições Gerais
+
+Art. 106. A impossibilidade inicial do objeto não invalida o negócio jurídico se for relativa, ou se cessar antes de realizada a condição a que ele estiver subordinado. -/
 def art_106 : Art :=
   { label := "106", num := 106, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO III Dos Fatos Jurídicos", "TÍTULO I Do Negócio Jurídico", "CAPÍTULO I Disposições Gerais"],
@@ -97,6 +135,9 @@ def art_106 : Art :=
       words := "A impossibilidade inicial do objeto não invalida o negócio jurídico se for relativa, ou se cessar antes de realizada a condição a que ele estiver subordinado.",
       notes := [] }] }
 
+/-- P A R T E G E R A L › LIVRO III Dos Fatos Jurídicos › TÍTULO I Do Negócio Jurídico › CAPÍTULO I Disposições Gerais
+
+Art. 107. A validade da declaração de vontade não dependerá de forma especial, senão quando a lei expressamente a exigir. -/
 def art_107 : Art :=
   { label := "107", num := 107, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO III Dos Fatos Jurídicos", "TÍTULO I Do Negócio Jurídico", "CAPÍTULO I Disposições Gerais"],
@@ -106,6 +147,9 @@ def art_107 : Art :=
       words := "A validade da declaração de vontade não dependerá de forma especial, senão quando a lei expressamente a exigir.",
       notes := [] }] }
 
+/-- P A R T E G E R A L › LIVRO III Dos Fatos Jurídicos › TÍTULO I Do Negócio Jurídico › CAPÍTULO I Disposições Gerais
+
+Art. 108. Não dispondo a lei em contrário, a escritura pública é essencial à validade dos negócios jurídicos que visem à constituição, transferência, modificação ou renúncia de direitos reais sobre imóveis de valor superior a trinta vezes o maior salário mínimo vigente no País. -/
 def art_108 : Art :=
   { label := "108", num := 108, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO III Dos Fatos Jurídicos", "TÍTULO I Do Negócio Jurídico", "CAPÍTULO I Disposições Gerais"],
@@ -115,6 +159,9 @@ def art_108 : Art :=
       words := "Não dispondo a lei em contrário, a escritura pública é essencial à validade dos negócios jurídicos que visem à constituição, transferência, modificação ou renúncia de direitos reais sobre imóveis de valor superior a trinta vezes o maior salário mínimo vigente no País.",
       notes := [] }] }
 
+/-- P A R T E G E R A L › LIVRO III Dos Fatos Jurídicos › TÍTULO I Do Negócio Jurídico › CAPÍTULO I Disposições Gerais
+
+Art. 109. No negócio jurídico celebrado com a cláusula de não valer sem instrumento público, este é da substância do ato. -/
 def art_109 : Art :=
   { label := "109", num := 109, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO III Dos Fatos Jurídicos", "TÍTULO I Do Negócio Jurídico", "CAPÍTULO I Disposições Gerais"],
@@ -124,6 +171,9 @@ def art_109 : Art :=
       words := "No negócio jurídico celebrado com a cláusula de não valer sem instrumento público, este é da substância do ato.",
       notes := [] }] }
 
+/-- P A R T E G E R A L › LIVRO III Dos Fatos Jurídicos › TÍTULO I Do Negócio Jurídico › CAPÍTULO I Disposições Gerais
+
+Art. 110. A manifestação de vontade subsiste ainda que o seu autor haja feito a reserva mental de não querer o que manifestou, salvo se dela o destinatário tinha conhecimento. -/
 def art_110 : Art :=
   { label := "110", num := 110, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO III Dos Fatos Jurídicos", "TÍTULO I Do Negócio Jurídico", "CAPÍTULO I Disposições Gerais"],
@@ -133,6 +183,9 @@ def art_110 : Art :=
       words := "A manifestação de vontade subsiste ainda que o seu autor haja feito a reserva mental de não querer o que manifestou, salvo se dela o destinatário tinha conhecimento.",
       notes := [] }] }
 
+/-- P A R T E G E R A L › LIVRO III Dos Fatos Jurídicos › TÍTULO I Do Negócio Jurídico › CAPÍTULO I Disposições Gerais
+
+Art. 111. O silêncio importa anuência, quando as circunstâncias ou os usos o autorizarem, e não for necessária a declaração de vontade expressa. -/
 def art_111 : Art :=
   { label := "111", num := 111, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO III Dos Fatos Jurídicos", "TÍTULO I Do Negócio Jurídico", "CAPÍTULO I Disposições Gerais"],
@@ -142,6 +195,9 @@ def art_111 : Art :=
       words := "O silêncio importa anuência, quando as circunstâncias ou os usos o autorizarem, e não for necessária a declaração de vontade expressa.",
       notes := [] }] }
 
+/-- P A R T E G E R A L › LIVRO III Dos Fatos Jurídicos › TÍTULO I Do Negócio Jurídico › CAPÍTULO I Disposições Gerais
+
+Art. 112. Nas declarações de vontade se atenderá mais à intenção nelas consubstanciada do que ao sentido literal da linguagem. -/
 def art_112 : Art :=
   { label := "112", num := 112, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO III Dos Fatos Jurídicos", "TÍTULO I Do Negócio Jurídico", "CAPÍTULO I Disposições Gerais"],
@@ -151,6 +207,23 @@ def art_112 : Art :=
       words := "Nas declarações de vontade se atenderá mais à intenção nelas consubstanciada do que ao sentido literal da linguagem.",
       notes := [] }] }
 
+/-- P A R T E G E R A L › LIVRO III Dos Fatos Jurídicos › TÍTULO I Do Negócio Jurídico › CAPÍTULO I Disposições Gerais
+
+Art. 113. Os negócios jurídicos devem ser interpretados conforme a boa-fé e os usos do lugar de sua celebração.
+
+§ 1º A interpretação do negócio jurídico deve lhe atribuir o sentido que:
+
+I - for confirmado pelo comportamento das partes posterior à celebração do negócio;
+
+II - corresponder aos usos, costumes e práticas do mercado relativas ao tipo de negócio;
+
+III - corresponder à boa-fé;
+
+IV - for mais benéfico à parte que não redigiu o dispositivo, se identificável; e
+
+V - corresponder a qual seria a razoável negociação das partes sobre a questão discutida, inferida das demais disposições do negócio e da racionalidade econômica das partes, consideradas as informações disponíveis no momento de sua celebração.
+
+§ 2º As partes poderão livremente pactuar regras de interpretação, de preenchimento de lacunas e de integração dos negócios jurídicos diversas daquelas previstas em lei. -/
 def art_113 : Art :=
   { label := "113", num := 113, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO III Dos Fatos Jurídicos", "TÍTULO I Do Negócio Jurídico", "CAPÍTULO I Disposições Gerais"],
@@ -181,6 +254,9 @@ def art_113 : Art :=
       words := "As partes poderão livremente pactuar regras de interpretação, de preenchimento de lacunas e de integração dos negócios jurídicos diversas daquelas previstas em lei.",
       notes := ["Incluído pela Lei nº 13.874, de 2019"] }] }
 
+/-- P A R T E G E R A L › LIVRO III Dos Fatos Jurídicos › TÍTULO I Do Negócio Jurídico › CAPÍTULO I Disposições Gerais
+
+Art. 114. Os negócios jurídicos benéficos e a renúncia interpretam-se estritamente. -/
 def art_114 : Art :=
   { label := "114", num := 114, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO III Dos Fatos Jurídicos", "TÍTULO I Do Negócio Jurídico", "CAPÍTULO I Disposições Gerais"],
@@ -190,6 +266,9 @@ def art_114 : Art :=
       words := "Os negócios jurídicos benéficos e a renúncia interpretam-se estritamente.",
       notes := [] }] }
 
+/-- P A R T E G E R A L › LIVRO III Dos Fatos Jurídicos › TÍTULO I Do Negócio Jurídico › CAPÍTULO II Da Representação
+
+Art. 115. Os poderes de representação conferem-se por lei ou pelo interessado. -/
 def art_115 : Art :=
   { label := "115", num := 115, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO III Dos Fatos Jurídicos", "TÍTULO I Do Negócio Jurídico", "CAPÍTULO II Da Representação"],
@@ -199,6 +278,9 @@ def art_115 : Art :=
       words := "Os poderes de representação conferem-se por lei ou pelo interessado.",
       notes := [] }] }
 
+/-- P A R T E G E R A L › LIVRO III Dos Fatos Jurídicos › TÍTULO I Do Negócio Jurídico › CAPÍTULO II Da Representação
+
+Art. 116. A manifestação de vontade pelo representante, nos limites de seus poderes, produz efeitos em relação ao representado. -/
 def art_116 : Art :=
   { label := "116", num := 116, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO III Dos Fatos Jurídicos", "TÍTULO I Do Negócio Jurídico", "CAPÍTULO II Da Representação"],
@@ -208,6 +290,11 @@ def art_116 : Art :=
       words := "A manifestação de vontade pelo representante, nos limites de seus poderes, produz efeitos em relação ao representado.",
       notes := [] }] }
 
+/-- P A R T E G E R A L › LIVRO III Dos Fatos Jurídicos › TÍTULO I Do Negócio Jurídico › CAPÍTULO II Da Representação
+
+Art. 117. Salvo se o permitir a lei ou o representado, é anulável o negócio jurídico que o representante, no seu interesse ou por conta de outrem, celebrar consigo mesmo.
+
+Parágrafo único Para esse efeito, tem-se como celebrado pelo representante o negócio realizado por aquele em quem os poderes houverem sido subestabelecidos. -/
 def art_117 : Art :=
   { label := "117", num := 117, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO III Dos Fatos Jurídicos", "TÍTULO I Do Negócio Jurídico", "CAPÍTULO II Da Representação"],
@@ -220,6 +307,9 @@ def art_117 : Art :=
       words := "Para esse efeito, tem-se como celebrado pelo representante o negócio realizado por aquele em quem os poderes houverem sido subestabelecidos.",
       notes := [] }] }
 
+/-- P A R T E G E R A L › LIVRO III Dos Fatos Jurídicos › TÍTULO I Do Negócio Jurídico › CAPÍTULO II Da Representação
+
+Art. 118. O representante é obrigado a provar às pessoas, com quem tratar em nome do representado, a sua qualidade e a extensão de seus poderes, sob pena de, não o fazendo, responder pelos atos que a estes excederem. -/
 def art_118 : Art :=
   { label := "118", num := 118, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO III Dos Fatos Jurídicos", "TÍTULO I Do Negócio Jurídico", "CAPÍTULO II Da Representação"],
@@ -229,6 +319,11 @@ def art_118 : Art :=
       words := "O representante é obrigado a provar às pessoas, com quem tratar em nome do representado, a sua qualidade e a extensão de seus poderes, sob pena de, não o fazendo, responder pelos atos que a estes excederem.",
       notes := [] }] }
 
+/-- P A R T E G E R A L › LIVRO III Dos Fatos Jurídicos › TÍTULO I Do Negócio Jurídico › CAPÍTULO II Da Representação
+
+Art. 119. É anulável o negócio concluído pelo representante em conflito de interesses com o representado, se tal fato era ou devia ser do conhecimento de quem com aquele tratou.
+
+Parágrafo único É de cento e oitenta dias, a contar da conclusão do negócio ou da cessação da incapacidade, o prazo de decadência para pleitear-se a anulação prevista neste artigo. -/
 def art_119 : Art :=
   { label := "119", num := 119, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO III Dos Fatos Jurídicos", "TÍTULO I Do Negócio Jurídico", "CAPÍTULO II Da Representação"],
@@ -241,6 +336,9 @@ def art_119 : Art :=
       words := "É de cento e oitenta dias, a contar da conclusão do negócio ou da cessação da incapacidade, o prazo de decadência para pleitear-se a anulação prevista neste artigo.",
       notes := [] }] }
 
+/-- P A R T E G E R A L › LIVRO III Dos Fatos Jurídicos › TÍTULO I Do Negócio Jurídico › CAPÍTULO II Da Representação
+
+Art. 120. Os requisitos e os efeitos da representação legal são os estabelecidos nas normas respectivas; os da representação voluntária são os da Parte Especial deste Código. -/
 def art_120 : Art :=
   { label := "120", num := 120, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO III Dos Fatos Jurídicos", "TÍTULO I Do Negócio Jurídico", "CAPÍTULO II Da Representação"],
@@ -250,6 +348,9 @@ def art_120 : Art :=
       words := "Os requisitos e os efeitos da representação legal são os estabelecidos nas normas respectivas; os da representação voluntária são os da Parte Especial deste Código.",
       notes := [] }] }
 
+/-- P A R T E G E R A L › LIVRO III Dos Fatos Jurídicos › TÍTULO I Do Negócio Jurídico › CAPÍTULO III Da Condição, do Termo e do Encargo
+
+Art. 121. Considera-se condição a cláusula que, derivando exclusivamente da vontade das partes, subordina o efeito do negócio jurídico a evento futuro e incerto. -/
 def art_121 : Art :=
   { label := "121", num := 121, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO III Dos Fatos Jurídicos", "TÍTULO I Do Negócio Jurídico", "CAPÍTULO III Da Condição, do Termo e do Encargo"],
@@ -259,6 +360,9 @@ def art_121 : Art :=
       words := "Considera-se condição a cláusula que, derivando exclusivamente da vontade das partes, subordina o efeito do negócio jurídico a evento futuro e incerto.",
       notes := [] }] }
 
+/-- P A R T E G E R A L › LIVRO III Dos Fatos Jurídicos › TÍTULO I Do Negócio Jurídico › CAPÍTULO III Da Condição, do Termo e do Encargo
+
+Art. 122. São lícitas, em geral, todas as condições não contrárias à lei, à ordem pública ou aos bons costumes; entre as condições defesas se incluem as que privarem de todo efeito o negócio jurídico, ou o sujeitarem ao puro arbítrio de uma das partes. -/
 def art_122 : Art :=
   { label := "122", num := 122, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO III Dos Fatos Jurídicos", "TÍTULO I Do Negócio Jurídico", "CAPÍTULO III Da Condição, do Termo e do Encargo"],
@@ -268,6 +372,15 @@ def art_122 : Art :=
       words := "São lícitas, em geral, todas as condições não contrárias à lei, à ordem pública ou aos bons costumes; entre as condições defesas se incluem as que privarem de todo efeito o negócio jurídico, ou o sujeitarem ao puro arbítrio de uma das partes.",
       notes := [] }] }
 
+/-- P A R T E G E R A L › LIVRO III Dos Fatos Jurídicos › TÍTULO I Do Negócio Jurídico › CAPÍTULO III Da Condição, do Termo e do Encargo
+
+Art. 123. Invalidam os negócios jurídicos que lhes são subordinados:
+
+I - as condições física ou juridicamente impossíveis, quando suspensivas;
+
+II - as condições ilícitas, ou de fazer coisa ilícita;
+
+III - as condições incompreensíveis ou contraditórias. -/
 def art_123 : Art :=
   { label := "123", num := 123, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO III Dos Fatos Jurídicos", "TÍTULO I Do Negócio Jurídico", "CAPÍTULO III Da Condição, do Termo e do Encargo"],
@@ -286,6 +399,9 @@ def art_123 : Art :=
       words := "as condições incompreensíveis ou contraditórias.",
       notes := [] }] }
 
+/-- P A R T E G E R A L › LIVRO III Dos Fatos Jurídicos › TÍTULO I Do Negócio Jurídico › CAPÍTULO III Da Condição, do Termo e do Encargo
+
+Art. 124. Têm-se por inexistentes as condições impossíveis, quando resolutivas, e as de não fazer coisa impossível. -/
 def art_124 : Art :=
   { label := "124", num := 124, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO III Dos Fatos Jurídicos", "TÍTULO I Do Negócio Jurídico", "CAPÍTULO III Da Condição, do Termo e do Encargo"],
@@ -295,6 +411,9 @@ def art_124 : Art :=
       words := "Têm-se por inexistentes as condições impossíveis, quando resolutivas, e as de não fazer coisa impossível.",
       notes := [] }] }
 
+/-- P A R T E G E R A L › LIVRO III Dos Fatos Jurídicos › TÍTULO I Do Negócio Jurídico › CAPÍTULO III Da Condição, do Termo e do Encargo
+
+Art. 125. Subordinando-se a eficácia do negócio jurídico à condição suspensiva, enquanto esta se não verificar, não se terá adquirido o direito, a que ele visa. -/
 def art_125 : Art :=
   { label := "125", num := 125, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO III Dos Fatos Jurídicos", "TÍTULO I Do Negócio Jurídico", "CAPÍTULO III Da Condição, do Termo e do Encargo"],
@@ -304,6 +423,9 @@ def art_125 : Art :=
       words := "Subordinando-se a eficácia do negócio jurídico à condição suspensiva, enquanto esta se não verificar, não se terá adquirido o direito, a que ele visa.",
       notes := [] }] }
 
+/-- P A R T E G E R A L › LIVRO III Dos Fatos Jurídicos › TÍTULO I Do Negócio Jurídico › CAPÍTULO III Da Condição, do Termo e do Encargo
+
+Art. 126. Se alguém dispuser de uma coisa sob condição suspensiva, e, pendente esta, fizer quanto àquela novas disposições, estas não terão valor, realizada a condição, se com ela forem incompatíveis. -/
 def art_126 : Art :=
   { label := "126", num := 126, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO III Dos Fatos Jurídicos", "TÍTULO I Do Negócio Jurídico", "CAPÍTULO III Da Condição, do Termo e do Encargo"],
@@ -313,6 +435,9 @@ def art_126 : Art :=
       words := "Se alguém dispuser de uma coisa sob condição suspensiva, e, pendente esta, fizer quanto àquela novas disposições, estas não terão valor, realizada a condição, se com ela forem incompatíveis.",
       notes := [] }] }
 
+/-- P A R T E G E R A L › LIVRO III Dos Fatos Jurídicos › TÍTULO I Do Negócio Jurídico › CAPÍTULO III Da Condição, do Termo e do Encargo
+
+Art. 127. Se for resolutiva a condição, enquanto esta se não realizar, vigorará o negócio jurídico, podendo exercer-se desde a conclusão deste o direito por ele estabelecido. -/
 def art_127 : Art :=
   { label := "127", num := 127, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO III Dos Fatos Jurídicos", "TÍTULO I Do Negócio Jurídico", "CAPÍTULO III Da Condição, do Termo e do Encargo"],
@@ -322,6 +447,9 @@ def art_127 : Art :=
       words := "Se for resolutiva a condição, enquanto esta se não realizar, vigorará o negócio jurídico, podendo exercer-se desde a conclusão deste o direito por ele estabelecido.",
       notes := [] }] }
 
+/-- P A R T E G E R A L › LIVRO III Dos Fatos Jurídicos › TÍTULO I Do Negócio Jurídico › CAPÍTULO III Da Condição, do Termo e do Encargo
+
+Art. 128. Sobrevindo a condição resolutiva, extingue-se, para todos os efeitos, o direito a que ela se opõe; mas, se aposta a um negócio de execução continuada ou periódica, a sua realização, salvo disposição em contrário, não tem eficácia quanto aos atos já praticados, desde que compatíveis com a natureza da condição pendente e conforme aos ditames de boa-fé. -/
 def art_128 : Art :=
   { label := "128", num := 128, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO III Dos Fatos Jurídicos", "TÍTULO I Do Negócio Jurídico", "CAPÍTULO III Da Condição, do Termo e do Encargo"],
@@ -331,6 +459,9 @@ def art_128 : Art :=
       words := "Sobrevindo a condição resolutiva, extingue-se, para todos os efeitos, o direito a que ela se opõe; mas, se aposta a um negócio de execução continuada ou periódica, a sua realização, salvo disposição em contrário, não tem eficácia quanto aos atos já praticados, desde que compatíveis com a natureza da condição pendente e conforme aos ditames de boa-fé.",
       notes := [] }] }
 
+/-- P A R T E G E R A L › LIVRO III Dos Fatos Jurídicos › TÍTULO I Do Negócio Jurídico › CAPÍTULO III Da Condição, do Termo e do Encargo
+
+Art. 129. Reputa-se verificada, quanto aos efeitos jurídicos, a condição cujo implemento for maliciosamente obstado pela parte a quem desfavorecer, considerando-se, ao contrário, não verificada a condição maliciosamente levada a efeito por aquele a quem aproveita o seu implemento. -/
 def art_129 : Art :=
   { label := "129", num := 129, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO III Dos Fatos Jurídicos", "TÍTULO I Do Negócio Jurídico", "CAPÍTULO III Da Condição, do Termo e do Encargo"],
@@ -340,6 +471,9 @@ def art_129 : Art :=
       words := "Reputa-se verificada, quanto aos efeitos jurídicos, a condição cujo implemento for maliciosamente obstado pela parte a quem desfavorecer, considerando-se, ao contrário, não verificada a condição maliciosamente levada a efeito por aquele a quem aproveita o seu implemento.",
       notes := [] }] }
 
+/-- P A R T E G E R A L › LIVRO III Dos Fatos Jurídicos › TÍTULO I Do Negócio Jurídico › CAPÍTULO III Da Condição, do Termo e do Encargo
+
+Art. 130. Ao titular do direito eventual, nos casos de condição suspensiva ou resolutiva, é permitido praticar os atos destinados a conservá-lo. -/
 def art_130 : Art :=
   { label := "130", num := 130, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO III Dos Fatos Jurídicos", "TÍTULO I Do Negócio Jurídico", "CAPÍTULO III Da Condição, do Termo e do Encargo"],
@@ -349,6 +483,9 @@ def art_130 : Art :=
       words := "Ao titular do direito eventual, nos casos de condição suspensiva ou resolutiva, é permitido praticar os atos destinados a conservá-lo.",
       notes := [] }] }
 
+/-- P A R T E G E R A L › LIVRO III Dos Fatos Jurídicos › TÍTULO I Do Negócio Jurídico › CAPÍTULO III Da Condição, do Termo e do Encargo
+
+Art. 131. O termo inicial suspende o exercício, mas não a aquisição do direito. -/
 def art_131 : Art :=
   { label := "131", num := 131, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO III Dos Fatos Jurídicos", "TÍTULO I Do Negócio Jurídico", "CAPÍTULO III Da Condição, do Termo e do Encargo"],
@@ -358,6 +495,17 @@ def art_131 : Art :=
       words := "O termo inicial suspende o exercício, mas não a aquisição do direito.",
       notes := [] }] }
 
+/-- P A R T E G E R A L › LIVRO III Dos Fatos Jurídicos › TÍTULO I Do Negócio Jurídico › CAPÍTULO III Da Condição, do Termo e do Encargo
+
+Art. 132. Salvo disposição legal ou convencional em contrário, computam-se os prazos, excluído o dia do começo, e incluído o do vencimento.
+
+§ 1 o Se o dia do vencimento cair em feriado, considerar-se-á prorrogado o prazo até o seguinte dia útil.
+
+§ 2 o Meado considera-se, em qualquer mês, o seu décimo quinto dia.
+
+§ 3 o Os prazos de meses e anos expiram no dia de igual número do de início, ou no imediato, se faltar exata correspondência.
+
+§ 4 o Os prazos fixados por hora contar-se-ão de minuto a minuto. -/
 def art_132 : Art :=
   { label := "132", num := 132, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO III Dos Fatos Jurídicos", "TÍTULO I Do Negócio Jurídico", "CAPÍTULO III Da Condição, do Termo e do Encargo"],
@@ -379,6 +527,9 @@ def art_132 : Art :=
       words := "Os prazos fixados por hora contar-se-ão de minuto a minuto.",
       notes := [] }] }
 
+/-- P A R T E G E R A L › LIVRO III Dos Fatos Jurídicos › TÍTULO I Do Negócio Jurídico › CAPÍTULO III Da Condição, do Termo e do Encargo
+
+Art. 133. Nos testamentos, presume-se o prazo em favor do herdeiro, e, nos contratos, em proveito do devedor, salvo, quanto a esses, se do teor do instrumento, ou das circunstâncias, resultar que se estabeleceu a benefício do credor, ou de ambos os contratantes. -/
 def art_133 : Art :=
   { label := "133", num := 133, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO III Dos Fatos Jurídicos", "TÍTULO I Do Negócio Jurídico", "CAPÍTULO III Da Condição, do Termo e do Encargo"],
@@ -388,6 +539,9 @@ def art_133 : Art :=
       words := "Nos testamentos, presume-se o prazo em favor do herdeiro, e, nos contratos, em proveito do devedor, salvo, quanto a esses, se do teor do instrumento, ou das circunstâncias, resultar que se estabeleceu a benefício do credor, ou de ambos os contratantes.",
       notes := [] }] }
 
+/-- P A R T E G E R A L › LIVRO III Dos Fatos Jurídicos › TÍTULO I Do Negócio Jurídico › CAPÍTULO III Da Condição, do Termo e do Encargo
+
+Art. 134. Os negócios jurídicos entre vivos, sem prazo, são exeqüíveis desde logo, salvo se a execução tiver de ser feita em lugar diverso ou depender de tempo. -/
 def art_134 : Art :=
   { label := "134", num := 134, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO III Dos Fatos Jurídicos", "TÍTULO I Do Negócio Jurídico", "CAPÍTULO III Da Condição, do Termo e do Encargo"],
@@ -397,6 +551,9 @@ def art_134 : Art :=
       words := "Os negócios jurídicos entre vivos, sem prazo, são exeqüíveis desde logo, salvo se a execução tiver de ser feita em lugar diverso ou depender de tempo.",
       notes := [] }] }
 
+/-- P A R T E G E R A L › LIVRO III Dos Fatos Jurídicos › TÍTULO I Do Negócio Jurídico › CAPÍTULO III Da Condição, do Termo e do Encargo
+
+Art. 135. Ao termo inicial e final aplicam-se, no que couber, as disposições relativas à condição suspensiva e resolutiva. -/
 def art_135 : Art :=
   { label := "135", num := 135, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO III Dos Fatos Jurídicos", "TÍTULO I Do Negócio Jurídico", "CAPÍTULO III Da Condição, do Termo e do Encargo"],
@@ -406,6 +563,9 @@ def art_135 : Art :=
       words := "Ao termo inicial e final aplicam-se, no que couber, as disposições relativas à condição suspensiva e resolutiva.",
       notes := [] }] }
 
+/-- P A R T E G E R A L › LIVRO III Dos Fatos Jurídicos › TÍTULO I Do Negócio Jurídico › CAPÍTULO III Da Condição, do Termo e do Encargo
+
+Art. 136. O encargo não suspende a aquisição nem o exercício do direito, salvo quando expressamente imposto no negócio jurídico, pelo disponente, como condição suspensiva. -/
 def art_136 : Art :=
   { label := "136", num := 136, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO III Dos Fatos Jurídicos", "TÍTULO I Do Negócio Jurídico", "CAPÍTULO III Da Condição, do Termo e do Encargo"],
@@ -415,6 +575,9 @@ def art_136 : Art :=
       words := "O encargo não suspende a aquisição nem o exercício do direito, salvo quando expressamente imposto no negócio jurídico, pelo disponente, como condição suspensiva.",
       notes := [] }] }
 
+/-- P A R T E G E R A L › LIVRO III Dos Fatos Jurídicos › TÍTULO I Do Negócio Jurídico › CAPÍTULO III Da Condição, do Termo e do Encargo
+
+Art. 137. Considera-se não escrito o encargo ilícito ou impossível, salvo se constituir o motivo determinante da liberalidade, caso em que se invalida o negócio jurídico. -/
 def art_137 : Art :=
   { label := "137", num := 137, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO III Dos Fatos Jurídicos", "TÍTULO I Do Negócio Jurídico", "CAPÍTULO III Da Condição, do Termo e do Encargo"],
@@ -424,6 +587,9 @@ def art_137 : Art :=
       words := "Considera-se não escrito o encargo ilícito ou impossível, salvo se constituir o motivo determinante da liberalidade, caso em que se invalida o negócio jurídico.",
       notes := [] }] }
 
+/-- P A R T E G E R A L › LIVRO III Dos Fatos Jurídicos › TÍTULO I Do Negócio Jurídico › CAPÍTULO IV Dos Defeitos do Negócio Jurídico › Seção I Do Erro ou Ignorância
+
+Art. 138. São anuláveis os negócios jurídicos, quando as declarações de vontade emanarem de erro substancial que poderia ser percebido por pessoa de diligência normal, em face das circunstâncias do negócio. -/
 def art_138 : Art :=
   { label := "138", num := 138, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO III Dos Fatos Jurídicos", "TÍTULO I Do Negócio Jurídico", "CAPÍTULO IV Dos Defeitos do Negócio Jurídico", "Seção I Do Erro ou Ignorância"],
@@ -433,6 +599,15 @@ def art_138 : Art :=
       words := "São anuláveis os negócios jurídicos, quando as declarações de vontade emanarem de erro substancial que poderia ser percebido por pessoa de diligência normal, em face das circunstâncias do negócio.",
       notes := [] }] }
 
+/-- P A R T E G E R A L › LIVRO III Dos Fatos Jurídicos › TÍTULO I Do Negócio Jurídico › CAPÍTULO IV Dos Defeitos do Negócio Jurídico › Seção I Do Erro ou Ignorância
+
+Art. 139. O erro é substancial quando:
+
+I - interessa à natureza do negócio, ao objeto principal da declaração, ou a alguma das qualidades a ele essenciais;
+
+II - concerne à identidade ou à qualidade essencial da pessoa a quem se refira a declaração de vontade, desde que tenha influído nesta de modo relevante;
+
+III - sendo de direito e não implicando recusa à aplicação da lei, for o motivo único ou principal do negócio jurídico. -/
 def art_139 : Art :=
   { label := "139", num := 139, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO III Dos Fatos Jurídicos", "TÍTULO I Do Negócio Jurídico", "CAPÍTULO IV Dos Defeitos do Negócio Jurídico", "Seção I Do Erro ou Ignorância"],
@@ -451,6 +626,9 @@ def art_139 : Art :=
       words := "sendo de direito e não implicando recusa à aplicação da lei, for o motivo único ou principal do negócio jurídico.",
       notes := [] }] }
 
+/-- P A R T E G E R A L › LIVRO III Dos Fatos Jurídicos › TÍTULO I Do Negócio Jurídico › CAPÍTULO IV Dos Defeitos do Negócio Jurídico › Seção I Do Erro ou Ignorância
+
+Art. 140. O falso motivo só vicia a declaração de vontade quando expresso como razão determinante. -/
 def art_140 : Art :=
   { label := "140", num := 140, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO III Dos Fatos Jurídicos", "TÍTULO I Do Negócio Jurídico", "CAPÍTULO IV Dos Defeitos do Negócio Jurídico", "Seção I Do Erro ou Ignorância"],
@@ -460,6 +638,9 @@ def art_140 : Art :=
       words := "O falso motivo só vicia a declaração de vontade quando expresso como razão determinante.",
       notes := [] }] }
 
+/-- P A R T E G E R A L › LIVRO III Dos Fatos Jurídicos › TÍTULO I Do Negócio Jurídico › CAPÍTULO IV Dos Defeitos do Negócio Jurídico › Seção I Do Erro ou Ignorância
+
+Art. 141. A transmissão errônea da vontade por meios interpostos é anulável nos mesmos casos em que o é a declaração direta. -/
 def art_141 : Art :=
   { label := "141", num := 141, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO III Dos Fatos Jurídicos", "TÍTULO I Do Negócio Jurídico", "CAPÍTULO IV Dos Defeitos do Negócio Jurídico", "Seção I Do Erro ou Ignorância"],
@@ -469,6 +650,9 @@ def art_141 : Art :=
       words := "A transmissão errônea da vontade por meios interpostos é anulável nos mesmos casos em que o é a declaração direta.",
       notes := [] }] }
 
+/-- P A R T E G E R A L › LIVRO III Dos Fatos Jurídicos › TÍTULO I Do Negócio Jurídico › CAPÍTULO IV Dos Defeitos do Negócio Jurídico › Seção I Do Erro ou Ignorância
+
+Art. 142. O erro de indicação da pessoa ou da coisa, a que se referir a declaração de vontade, não viciará o negócio quando, por seu contexto e pelas circunstâncias, se puder identificar a coisa ou pessoa cogitada. -/
 def art_142 : Art :=
   { label := "142", num := 142, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO III Dos Fatos Jurídicos", "TÍTULO I Do Negócio Jurídico", "CAPÍTULO IV Dos Defeitos do Negócio Jurídico", "Seção I Do Erro ou Ignorância"],
@@ -478,6 +662,9 @@ def art_142 : Art :=
       words := "O erro de indicação da pessoa ou da coisa, a que se referir a declaração de vontade, não viciará o negócio quando, por seu contexto e pelas circunstâncias, se puder identificar a coisa ou pessoa cogitada.",
       notes := [] }] }
 
+/-- P A R T E G E R A L › LIVRO III Dos Fatos Jurídicos › TÍTULO I Do Negócio Jurídico › CAPÍTULO IV Dos Defeitos do Negócio Jurídico › Seção I Do Erro ou Ignorância
+
+Art. 143. O erro de cálculo apenas autoriza a retificação da declaração de vontade. -/
 def art_143 : Art :=
   { label := "143", num := 143, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO III Dos Fatos Jurídicos", "TÍTULO I Do Negócio Jurídico", "CAPÍTULO IV Dos Defeitos do Negócio Jurídico", "Seção I Do Erro ou Ignorância"],
@@ -487,6 +674,9 @@ def art_143 : Art :=
       words := "O erro de cálculo apenas autoriza a retificação da declaração de vontade.",
       notes := [] }] }
 
+/-- P A R T E G E R A L › LIVRO III Dos Fatos Jurídicos › TÍTULO I Do Negócio Jurídico › CAPÍTULO IV Dos Defeitos do Negócio Jurídico › Seção I Do Erro ou Ignorância
+
+Art. 144. O erro não prejudica a validade do negócio jurídico quando a pessoa, a quem a manifestação de vontade se dirige, se oferecer para executá-la na conformidade da vontade real do manifestante. -/
 def art_144 : Art :=
   { label := "144", num := 144, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO III Dos Fatos Jurídicos", "TÍTULO I Do Negócio Jurídico", "CAPÍTULO IV Dos Defeitos do Negócio Jurídico", "Seção I Do Erro ou Ignorância"],
@@ -496,6 +686,9 @@ def art_144 : Art :=
       words := "O erro não prejudica a validade do negócio jurídico quando a pessoa, a quem a manifestação de vontade se dirige, se oferecer para executá-la na conformidade da vontade real do manifestante.",
       notes := [] }] }
 
+/-- P A R T E G E R A L › LIVRO III Dos Fatos Jurídicos › TÍTULO I Do Negócio Jurídico › CAPÍTULO IV Dos Defeitos do Negócio Jurídico › Seção II Do Dolo
+
+Art. 145. São os negócios jurídicos anuláveis por dolo, quando este for a sua causa. -/
 def art_145 : Art :=
   { label := "145", num := 145, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO III Dos Fatos Jurídicos", "TÍTULO I Do Negócio Jurídico", "CAPÍTULO IV Dos Defeitos do Negócio Jurídico", "Seção II Do Dolo"],
@@ -505,6 +698,9 @@ def art_145 : Art :=
       words := "São os negócios jurídicos anuláveis por dolo, quando este for a sua causa.",
       notes := [] }] }
 
+/-- P A R T E G E R A L › LIVRO III Dos Fatos Jurídicos › TÍTULO I Do Negócio Jurídico › CAPÍTULO IV Dos Defeitos do Negócio Jurídico › Seção II Do Dolo
+
+Art. 146. O dolo acidental só obriga à satisfação das perdas e danos, e é acidental quando, a seu despeito, o negócio seria realizado, embora por outro modo. -/
 def art_146 : Art :=
   { label := "146", num := 146, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO III Dos Fatos Jurídicos", "TÍTULO I Do Negócio Jurídico", "CAPÍTULO IV Dos Defeitos do Negócio Jurídico", "Seção II Do Dolo"],
@@ -514,6 +710,9 @@ def art_146 : Art :=
       words := "O dolo acidental só obriga à satisfação das perdas e danos, e é acidental quando, a seu despeito, o negócio seria realizado, embora por outro modo.",
       notes := [] }] }
 
+/-- P A R T E G E R A L › LIVRO III Dos Fatos Jurídicos › TÍTULO I Do Negócio Jurídico › CAPÍTULO IV Dos Defeitos do Negócio Jurídico › Seção II Do Dolo
+
+Art. 147. Nos negócios jurídicos bilaterais, o silêncio intencional de uma das partes a respeito de fato ou qualidade que a outra parte haja ignorado, constitui omissão dolosa, provando-se que sem ela o negócio não se teria celebrado. -/
 def art_147 : Art :=
   { label := "147", num := 147, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO III Dos Fatos Jurídicos", "TÍTULO I Do Negócio Jurídico", "CAPÍTULO IV Dos Defeitos do Negócio Jurídico", "Seção II Do Dolo"],
@@ -523,6 +722,9 @@ def art_147 : Art :=
       words := "Nos negócios jurídicos bilaterais, o silêncio intencional de uma das partes a respeito de fato ou qualidade que a outra parte haja ignorado, constitui omissão dolosa, provando-se que sem ela o negócio não se teria celebrado.",
       notes := [] }] }
 
+/-- P A R T E G E R A L › LIVRO III Dos Fatos Jurídicos › TÍTULO I Do Negócio Jurídico › CAPÍTULO IV Dos Defeitos do Negócio Jurídico › Seção II Do Dolo
+
+Art. 148. Pode também ser anulado o negócio jurídico por dolo de terceiro, se a parte a quem aproveite dele tivesse ou devesse ter conhecimento; em caso contrário, ainda que subsista o negócio jurídico, o terceiro responderá por todas as perdas e danos da parte a quem ludibriou. -/
 def art_148 : Art :=
   { label := "148", num := 148, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO III Dos Fatos Jurídicos", "TÍTULO I Do Negócio Jurídico", "CAPÍTULO IV Dos Defeitos do Negócio Jurídico", "Seção II Do Dolo"],
@@ -532,6 +734,9 @@ def art_148 : Art :=
       words := "Pode também ser anulado o negócio jurídico por dolo de terceiro, se a parte a quem aproveite dele tivesse ou devesse ter conhecimento; em caso contrário, ainda que subsista o negócio jurídico, o terceiro responderá por todas as perdas e danos da parte a quem ludibriou.",
       notes := [] }] }
 
+/-- P A R T E G E R A L › LIVRO III Dos Fatos Jurídicos › TÍTULO I Do Negócio Jurídico › CAPÍTULO IV Dos Defeitos do Negócio Jurídico › Seção II Do Dolo
+
+Art. 149. O dolo do representante legal de uma das partes só obriga o representado a responder civilmente até a importância do proveito que teve; se, porém, o dolo for do representante convencional, o representado responderá solidariamente com ele por perdas e danos. -/
 def art_149 : Art :=
   { label := "149", num := 149, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO III Dos Fatos Jurídicos", "TÍTULO I Do Negócio Jurídico", "CAPÍTULO IV Dos Defeitos do Negócio Jurídico", "Seção II Do Dolo"],
@@ -541,6 +746,9 @@ def art_149 : Art :=
       words := "O dolo do representante legal de uma das partes só obriga o representado a responder civilmente até a importância do proveito que teve; se, porém, o dolo for do representante convencional, o representado responderá solidariamente com ele por perdas e danos.",
       notes := [] }] }
 
+/-- P A R T E G E R A L › LIVRO III Dos Fatos Jurídicos › TÍTULO I Do Negócio Jurídico › CAPÍTULO IV Dos Defeitos do Negócio Jurídico › Seção II Do Dolo
+
+Art. 150. Se ambas as partes procederem com dolo, nenhuma pode alegá-lo para anular o negócio, ou reclamar indenização. -/
 def art_150 : Art :=
   { label := "150", num := 150, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO III Dos Fatos Jurídicos", "TÍTULO I Do Negócio Jurídico", "CAPÍTULO IV Dos Defeitos do Negócio Jurídico", "Seção II Do Dolo"],
@@ -550,6 +758,11 @@ def art_150 : Art :=
       words := "Se ambas as partes procederem com dolo, nenhuma pode alegá-lo para anular o negócio, ou reclamar indenização.",
       notes := [] }] }
 
+/-- P A R T E G E R A L › LIVRO III Dos Fatos Jurídicos › TÍTULO I Do Negócio Jurídico › CAPÍTULO IV Dos Defeitos do Negócio Jurídico › Seção III Da Coação
+
+Art. 151. A coação, para viciar a declaração da vontade, há de ser tal que incuta ao paciente fundado temor de dano iminente e considerável à sua pessoa, à sua família, ou aos seus bens.
+
+Parágrafo único Se disser respeito a pessoa não pertencente à família do paciente, o juiz, com base nas circunstâncias, decidirá se houve coação. -/
 def art_151 : Art :=
   { label := "151", num := 151, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO III Dos Fatos Jurídicos", "TÍTULO I Do Negócio Jurídico", "CAPÍTULO IV Dos Defeitos do Negócio Jurídico", "Seção III Da Coação"],
@@ -562,6 +775,9 @@ def art_151 : Art :=
       words := "Se disser respeito a pessoa não pertencente à família do paciente, o juiz, com base nas circunstâncias, decidirá se houve coação.",
       notes := [] }] }
 
+/-- P A R T E G E R A L › LIVRO III Dos Fatos Jurídicos › TÍTULO I Do Negócio Jurídico › CAPÍTULO IV Dos Defeitos do Negócio Jurídico › Seção III Da Coação
+
+Art. 152. No apreciar a coação, ter-se-ão em conta o sexo, a idade, a condição, a saúde, o temperamento do paciente e todas as demais circunstâncias que possam influir na gravidade dela. -/
 def art_152 : Art :=
   { label := "152", num := 152, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO III Dos Fatos Jurídicos", "TÍTULO I Do Negócio Jurídico", "CAPÍTULO IV Dos Defeitos do Negócio Jurídico", "Seção III Da Coação"],
@@ -571,6 +787,9 @@ def art_152 : Art :=
       words := "No apreciar a coação, ter-se-ão em conta o sexo, a idade, a condição, a saúde, o temperamento do paciente e todas as demais circunstâncias que possam influir na gravidade dela.",
       notes := [] }] }
 
+/-- P A R T E G E R A L › LIVRO III Dos Fatos Jurídicos › TÍTULO I Do Negócio Jurídico › CAPÍTULO IV Dos Defeitos do Negócio Jurídico › Seção III Da Coação
+
+Art. 153. Não se considera coação a ameaça do exercício normal de um direito, nem o simples temor reverencial. -/
 def art_153 : Art :=
   { label := "153", num := 153, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO III Dos Fatos Jurídicos", "TÍTULO I Do Negócio Jurídico", "CAPÍTULO IV Dos Defeitos do Negócio Jurídico", "Seção III Da Coação"],
@@ -580,6 +799,9 @@ def art_153 : Art :=
       words := "Não se considera coação a ameaça do exercício normal de um direito, nem o simples temor reverencial.",
       notes := [] }] }
 
+/-- P A R T E G E R A L › LIVRO III Dos Fatos Jurídicos › TÍTULO I Do Negócio Jurídico › CAPÍTULO IV Dos Defeitos do Negócio Jurídico › Seção III Da Coação
+
+Art. 154. Vicia o negócio jurídico a coação exercida por terceiro, se dela tivesse ou devesse ter conhecimento a parte a que aproveite, e esta responderá solidariamente com aquele por perdas e danos. -/
 def art_154 : Art :=
   { label := "154", num := 154, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO III Dos Fatos Jurídicos", "TÍTULO I Do Negócio Jurídico", "CAPÍTULO IV Dos Defeitos do Negócio Jurídico", "Seção III Da Coação"],
@@ -589,6 +811,9 @@ def art_154 : Art :=
       words := "Vicia o negócio jurídico a coação exercida por terceiro, se dela tivesse ou devesse ter conhecimento a parte a que aproveite, e esta responderá solidariamente com aquele por perdas e danos.",
       notes := [] }] }
 
+/-- P A R T E G E R A L › LIVRO III Dos Fatos Jurídicos › TÍTULO I Do Negócio Jurídico › CAPÍTULO IV Dos Defeitos do Negócio Jurídico › Seção III Da Coação
+
+Art. 155. Subsistirá o negócio jurídico, se a coação decorrer de terceiro, sem que a parte a que aproveite dela tivesse ou devesse ter conhecimento; mas o autor da coação responderá por todas as perdas e danos que houver causado ao coacto. -/
 def art_155 : Art :=
   { label := "155", num := 155, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO III Dos Fatos Jurídicos", "TÍTULO I Do Negócio Jurídico", "CAPÍTULO IV Dos Defeitos do Negócio Jurídico", "Seção III Da Coação"],
@@ -598,6 +823,11 @@ def art_155 : Art :=
       words := "Subsistirá o negócio jurídico, se a coação decorrer de terceiro, sem que a parte a que aproveite dela tivesse ou devesse ter conhecimento; mas o autor da coação responderá por todas as perdas e danos que houver causado ao coacto.",
       notes := [] }] }
 
+/-- P A R T E G E R A L › LIVRO III Dos Fatos Jurídicos › TÍTULO I Do Negócio Jurídico › CAPÍTULO IV Dos Defeitos do Negócio Jurídico › Seção IV Do Estado de Perigo
+
+Art. 156. Configura-se o estado de perigo quando alguém, premido da necessidade de salvar-se, ou a pessoa de sua família, de grave dano conhecido pela outra parte, assume obrigação excessivamente onerosa.
+
+Parágrafo único Tratando-se de pessoa não pertencente à família do declarante, o juiz decidirá segundo as circunstâncias. -/
 def art_156 : Art :=
   { label := "156", num := 156, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO III Dos Fatos Jurídicos", "TÍTULO I Do Negócio Jurídico", "CAPÍTULO IV Dos Defeitos do Negócio Jurídico", "Seção IV Do Estado de Perigo"],
@@ -610,6 +840,13 @@ def art_156 : Art :=
       words := "Tratando-se de pessoa não pertencente à família do declarante, o juiz decidirá segundo as circunstâncias.",
       notes := [] }] }
 
+/-- P A R T E G E R A L › LIVRO III Dos Fatos Jurídicos › TÍTULO I Do Negócio Jurídico › CAPÍTULO IV Dos Defeitos do Negócio Jurídico › Seção V Da Lesão
+
+Art. 157. Ocorre a lesão quando uma pessoa, sob premente necessidade, ou por inexperiência, se obriga a prestação manifestamente desproporcional ao valor da prestação oposta.
+
+§ 1 o Aprecia-se a desproporção das prestações segundo os valores vigentes ao tempo em que foi celebrado o negócio jurídico.
+
+§ 2 o Não se decretará a anulação do negócio, se for oferecido suplemento suficiente, ou se a parte favorecida concordar com a redução do proveito. -/
 def art_157 : Art :=
   { label := "157", num := 157, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO III Dos Fatos Jurídicos", "TÍTULO I Do Negócio Jurídico", "CAPÍTULO IV Dos Defeitos do Negócio Jurídico", "Seção V Da Lesão"],
@@ -625,6 +862,13 @@ def art_157 : Art :=
       words := "Não se decretará a anulação do negócio, se for oferecido suplemento suficiente, ou se a parte favorecida concordar com a redução do proveito.",
       notes := [] }] }
 
+/-- P A R T E G E R A L › LIVRO III Dos Fatos Jurídicos › TÍTULO I Do Negócio Jurídico › CAPÍTULO IV Dos Defeitos do Negócio Jurídico › Seção VI Da Fraude Contra Credores
+
+Art. 158. Os negócios de transmissão gratuita de bens ou remissão de dívida, se os praticar o devedor já insolvente, ou por eles reduzido à insolvência, ainda quando o ignore, poderão ser anulados pelos credores quirografários, como lesivos dos seus direitos.
+
+§ 1 o Igual direito assiste aos credores cuja garantia se tornar insuficiente.
+
+§ 2 o Só os credores que já o eram ao tempo daqueles atos podem pleitear a anulação deles. -/
 def art_158 : Art :=
   { label := "158", num := 158, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO III Dos Fatos Jurídicos", "TÍTULO I Do Negócio Jurídico", "CAPÍTULO IV Dos Defeitos do Negócio Jurídico", "Seção VI Da Fraude Contra Credores"],
@@ -640,6 +884,9 @@ def art_158 : Art :=
       words := "Só os credores que já o eram ao tempo daqueles atos podem pleitear a anulação deles.",
       notes := [] }] }
 
+/-- P A R T E G E R A L › LIVRO III Dos Fatos Jurídicos › TÍTULO I Do Negócio Jurídico › CAPÍTULO IV Dos Defeitos do Negócio Jurídico › Seção VI Da Fraude Contra Credores
+
+Art. 159. Serão igualmente anuláveis os contratos onerosos do devedor insolvente, quando a insolvência for notória, ou houver motivo para ser conhecida do outro contratante. -/
 def art_159 : Art :=
   { label := "159", num := 159, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO III Dos Fatos Jurídicos", "TÍTULO I Do Negócio Jurídico", "CAPÍTULO IV Dos Defeitos do Negócio Jurídico", "Seção VI Da Fraude Contra Credores"],
@@ -649,6 +896,11 @@ def art_159 : Art :=
       words := "Serão igualmente anuláveis os contratos onerosos do devedor insolvente, quando a insolvência for notória, ou houver motivo para ser conhecida do outro contratante.",
       notes := [] }] }
 
+/-- P A R T E G E R A L › LIVRO III Dos Fatos Jurídicos › TÍTULO I Do Negócio Jurídico › CAPÍTULO IV Dos Defeitos do Negócio Jurídico › Seção VI Da Fraude Contra Credores
+
+Art. 160. Se o adquirente dos bens do devedor insolvente ainda não tiver pago o preço e este for, aproximadamente, o corrente, desobrigar-se-á depositando-o em juízo, com a citação de todos os interessados.
+
+Parágrafo único Se inferior, o adquirente, para conservar os bens, poderá depositar o preço que lhes corresponda ao valor real. -/
 def art_160 : Art :=
   { label := "160", num := 160, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO III Dos Fatos Jurídicos", "TÍTULO I Do Negócio Jurídico", "CAPÍTULO IV Dos Defeitos do Negócio Jurídico", "Seção VI Da Fraude Contra Credores"],
@@ -661,6 +913,9 @@ def art_160 : Art :=
       words := "Se inferior, o adquirente, para conservar os bens, poderá depositar o preço que lhes corresponda ao valor real.",
       notes := [] }] }
 
+/-- P A R T E G E R A L › LIVRO III Dos Fatos Jurídicos › TÍTULO I Do Negócio Jurídico › CAPÍTULO IV Dos Defeitos do Negócio Jurídico › Seção VI Da Fraude Contra Credores
+
+Art. 161. A ação, nos casos dos arts. 158 e 159, poderá ser intentada contra o devedor insolvente, a pessoa que com ele celebrou a estipulação considerada fraudulenta, ou terceiros adquirentes que hajam procedido de má-fé. -/
 def art_161 : Art :=
   { label := "161", num := 161, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO III Dos Fatos Jurídicos", "TÍTULO I Do Negócio Jurídico", "CAPÍTULO IV Dos Defeitos do Negócio Jurídico", "Seção VI Da Fraude Contra Credores"],
@@ -670,6 +925,9 @@ def art_161 : Art :=
       words := "A ação, nos casos dos arts. 158 e 159, poderá ser intentada contra o devedor insolvente, a pessoa que com ele celebrou a estipulação considerada fraudulenta, ou terceiros adquirentes que hajam procedido de má-fé.",
       notes := [] }] }
 
+/-- P A R T E G E R A L › LIVRO III Dos Fatos Jurídicos › TÍTULO I Do Negócio Jurídico › CAPÍTULO IV Dos Defeitos do Negócio Jurídico › Seção VI Da Fraude Contra Credores
+
+Art. 162. O credor quirografário, que receber do devedor insolvente o pagamento da dívida ainda não vencida, ficará obrigado a repor, em proveito do acervo sobre que se tenha de efetuar o concurso de credores, aquilo que recebeu. -/
 def art_162 : Art :=
   { label := "162", num := 162, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO III Dos Fatos Jurídicos", "TÍTULO I Do Negócio Jurídico", "CAPÍTULO IV Dos Defeitos do Negócio Jurídico", "Seção VI Da Fraude Contra Credores"],
@@ -679,6 +937,9 @@ def art_162 : Art :=
       words := "O credor quirografário, que receber do devedor insolvente o pagamento da dívida ainda não vencida, ficará obrigado a repor, em proveito do acervo sobre que se tenha de efetuar o concurso de credores, aquilo que recebeu.",
       notes := [] }] }
 
+/-- P A R T E G E R A L › LIVRO III Dos Fatos Jurídicos › TÍTULO I Do Negócio Jurídico › CAPÍTULO IV Dos Defeitos do Negócio Jurídico › Seção VI Da Fraude Contra Credores
+
+Art. 163. Presumem-se fraudatórias dos direitos dos outros credores as garantias de dívidas que o devedor insolvente tiver dado a algum credor. -/
 def art_163 : Art :=
   { label := "163", num := 163, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO III Dos Fatos Jurídicos", "TÍTULO I Do Negócio Jurídico", "CAPÍTULO IV Dos Defeitos do Negócio Jurídico", "Seção VI Da Fraude Contra Credores"],
@@ -688,6 +949,9 @@ def art_163 : Art :=
       words := "Presumem-se fraudatórias dos direitos dos outros credores as garantias de dívidas que o devedor insolvente tiver dado a algum credor.",
       notes := [] }] }
 
+/-- P A R T E G E R A L › LIVRO III Dos Fatos Jurídicos › TÍTULO I Do Negócio Jurídico › CAPÍTULO IV Dos Defeitos do Negócio Jurídico › Seção VI Da Fraude Contra Credores
+
+Art. 164. Presumem-se, porém, de boa-fé e valem os negócios ordinários indispensáveis à manutenção de estabelecimento mercantil, rural, ou industrial, ou à subsistência do devedor e de sua família. -/
 def art_164 : Art :=
   { label := "164", num := 164, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO III Dos Fatos Jurídicos", "TÍTULO I Do Negócio Jurídico", "CAPÍTULO IV Dos Defeitos do Negócio Jurídico", "Seção VI Da Fraude Contra Credores"],
@@ -697,6 +961,11 @@ def art_164 : Art :=
       words := "Presumem-se, porém, de boa-fé e valem os negócios ordinários indispensáveis à manutenção de estabelecimento mercantil, rural, ou industrial, ou à subsistência do devedor e de sua família.",
       notes := [] }] }
 
+/-- P A R T E G E R A L › LIVRO III Dos Fatos Jurídicos › TÍTULO I Do Negócio Jurídico › CAPÍTULO IV Dos Defeitos do Negócio Jurídico › Seção VI Da Fraude Contra Credores
+
+Art. 165. Anulados os negócios fraudulentos, a vantagem resultante reverterá em proveito do acervo sobre que se tenha de efetuar o concurso de credores.
+
+Parágrafo único Se esses negócios tinham por único objeto atribuir direitos preferenciais, mediante hipoteca, penhor ou anticrese, sua invalidade importará somente na anulação da preferência ajustada. -/
 def art_165 : Art :=
   { label := "165", num := 165, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO III Dos Fatos Jurídicos", "TÍTULO I Do Negócio Jurídico", "CAPÍTULO IV Dos Defeitos do Negócio Jurídico", "Seção VI Da Fraude Contra Credores"],
@@ -709,6 +978,23 @@ def art_165 : Art :=
       words := "Se esses negócios tinham por único objeto atribuir direitos preferenciais, mediante hipoteca, penhor ou anticrese, sua invalidade importará somente na anulação da preferência ajustada.",
       notes := [] }] }
 
+/-- P A R T E G E R A L › LIVRO III Dos Fatos Jurídicos › TÍTULO I Do Negócio Jurídico › CAPÍTULO V Da Invalidade do Negócio Jurídico
+
+Art. 166. É nulo o negócio jurídico quando:
+
+I - celebrado por pessoa absolutamente incapaz;
+
+II - for ilícito, impossível ou indeterminável o seu objeto;
+
+III - o motivo determinante, comum a ambas as partes, for ilícito;
+
+IV - não revestir a forma prescrita em lei;
+
+V - for preterida alguma solenidade que a lei considere essencial para a sua validade;
+
+VI - tiver por objetivo fraudar lei imperativa;
+
+VII - a lei taxativamente o declarar nulo, ou proibir-lhe a prática, sem cominar sanção. -/
 def art_166 : Art :=
   { label := "166", num := 166, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO III Dos Fatos Jurídicos", "TÍTULO I Do Negócio Jurídico", "CAPÍTULO V Da Invalidade do Negócio Jurídico"],
@@ -739,6 +1025,19 @@ def art_166 : Art :=
       words := "a lei taxativamente o declarar nulo, ou proibir-lhe a prática, sem cominar sanção.",
       notes := [] }] }
 
+/-- P A R T E G E R A L › LIVRO III Dos Fatos Jurídicos › TÍTULO I Do Negócio Jurídico › CAPÍTULO V Da Invalidade do Negócio Jurídico
+
+Art. 167. É nulo o negócio jurídico simulado, mas subsistirá o que se dissimulou, se válido for na substância e na forma.
+
+§ 1 o Haverá simulação nos negócios jurídicos quando:
+
+I - aparentarem conferir ou transmitir direitos a pessoas diversas daquelas às quais realmente se conferem, ou transmitem;
+
+II - contiverem declaração, confissão, condição ou cláusula não verdadeira;
+
+III - os instrumentos particulares forem antedatados, ou pós-datados.
+
+§ 2 o Ressalvam-se os direitos de terceiros de boa-fé em face dos contraentes do negócio jurídico simulado. -/
 def art_167 : Art :=
   { label := "167", num := 167, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO III Dos Fatos Jurídicos", "TÍTULO I Do Negócio Jurídico", "CAPÍTULO V Da Invalidade do Negócio Jurídico"],
@@ -763,6 +1062,11 @@ def art_167 : Art :=
       words := "Ressalvam-se os direitos de terceiros de boa-fé em face dos contraentes do negócio jurídico simulado.",
       notes := [] }] }
 
+/-- P A R T E G E R A L › LIVRO III Dos Fatos Jurídicos › TÍTULO I Do Negócio Jurídico › CAPÍTULO V Da Invalidade do Negócio Jurídico
+
+Art. 168. As nulidades dos artigos antecedentes podem ser alegadas por qualquer interessado, ou pelo Ministério Público, quando lhe couber intervir.
+
+Parágrafo único As nulidades devem ser pronunciadas pelo juiz, quando conhecer do negócio jurídico ou dos seus efeitos e as encontrar provadas, não lhe sendo permitido supri-las, ainda que a requerimento das partes. -/
 def art_168 : Art :=
   { label := "168", num := 168, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO III Dos Fatos Jurídicos", "TÍTULO I Do Negócio Jurídico", "CAPÍTULO V Da Invalidade do Negócio Jurídico"],
@@ -775,6 +1079,9 @@ def art_168 : Art :=
       words := "As nulidades devem ser pronunciadas pelo juiz, quando conhecer do negócio jurídico ou dos seus efeitos e as encontrar provadas, não lhe sendo permitido supri-las, ainda que a requerimento das partes.",
       notes := [] }] }
 
+/-- P A R T E G E R A L › LIVRO III Dos Fatos Jurídicos › TÍTULO I Do Negócio Jurídico › CAPÍTULO V Da Invalidade do Negócio Jurídico
+
+Art. 169. O negócio jurídico nulo não é suscetível de confirmação, nem convalesce pelo decurso do tempo. -/
 def art_169 : Art :=
   { label := "169", num := 169, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO III Dos Fatos Jurídicos", "TÍTULO I Do Negócio Jurídico", "CAPÍTULO V Da Invalidade do Negócio Jurídico"],
@@ -784,6 +1091,9 @@ def art_169 : Art :=
       words := "O negócio jurídico nulo não é suscetível de confirmação, nem convalesce pelo decurso do tempo.",
       notes := [] }] }
 
+/-- P A R T E G E R A L › LIVRO III Dos Fatos Jurídicos › TÍTULO I Do Negócio Jurídico › CAPÍTULO V Da Invalidade do Negócio Jurídico
+
+Art. 170. Se, porém, o negócio jurídico nulo contiver os requisitos de outro, subsistirá este quando o fim a que visavam as partes permitir supor que o teriam querido, se houvessem previsto a nulidade. -/
 def art_170 : Art :=
   { label := "170", num := 170, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO III Dos Fatos Jurídicos", "TÍTULO I Do Negócio Jurídico", "CAPÍTULO V Da Invalidade do Negócio Jurídico"],
@@ -793,6 +1103,13 @@ def art_170 : Art :=
       words := "Se, porém, o negócio jurídico nulo contiver os requisitos de outro, subsistirá este quando o fim a que visavam as partes permitir supor que o teriam querido, se houvessem previsto a nulidade.",
       notes := [] }] }
 
+/-- P A R T E G E R A L › LIVRO III Dos Fatos Jurídicos › TÍTULO I Do Negócio Jurídico › CAPÍTULO V Da Invalidade do Negócio Jurídico
+
+Art. 171. Além dos casos expressamente declarados na lei, é anulável o negócio jurídico:
+
+I - por incapacidade relativa do agente;
+
+II - por vício resultante de erro, dolo, coação, estado de perigo, lesão ou fraude contra credores. -/
 def art_171 : Art :=
   { label := "171", num := 171, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO III Dos Fatos Jurídicos", "TÍTULO I Do Negócio Jurídico", "CAPÍTULO V Da Invalidade do Negócio Jurídico"],
@@ -808,6 +1125,9 @@ def art_171 : Art :=
       words := "por vício resultante de erro, dolo, coação, estado de perigo, lesão ou fraude contra credores.",
       notes := [] }] }
 
+/-- P A R T E G E R A L › LIVRO III Dos Fatos Jurídicos › TÍTULO I Do Negócio Jurídico › CAPÍTULO V Da Invalidade do Negócio Jurídico
+
+Art. 172. O negócio anulável pode ser confirmado pelas partes, salvo direito de terceiro. -/
 def art_172 : Art :=
   { label := "172", num := 172, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO III Dos Fatos Jurídicos", "TÍTULO I Do Negócio Jurídico", "CAPÍTULO V Da Invalidade do Negócio Jurídico"],
@@ -817,6 +1137,9 @@ def art_172 : Art :=
       words := "O negócio anulável pode ser confirmado pelas partes, salvo direito de terceiro.",
       notes := [] }] }
 
+/-- P A R T E G E R A L › LIVRO III Dos Fatos Jurídicos › TÍTULO I Do Negócio Jurídico › CAPÍTULO V Da Invalidade do Negócio Jurídico
+
+Art. 173. O ato de confirmação deve conter a substância do negócio celebrado e a vontade expressa de mantê-lo. -/
 def art_173 : Art :=
   { label := "173", num := 173, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO III Dos Fatos Jurídicos", "TÍTULO I Do Negócio Jurídico", "CAPÍTULO V Da Invalidade do Negócio Jurídico"],
@@ -826,6 +1149,9 @@ def art_173 : Art :=
       words := "O ato de confirmação deve conter a substância do negócio celebrado e a vontade expressa de mantê-lo.",
       notes := [] }] }
 
+/-- P A R T E G E R A L › LIVRO III Dos Fatos Jurídicos › TÍTULO I Do Negócio Jurídico › CAPÍTULO V Da Invalidade do Negócio Jurídico
+
+Art. 174. É escusada a confirmação expressa, quando o negócio já foi cumprido em parte pelo devedor, ciente do vício que o inquinava. -/
 def art_174 : Art :=
   { label := "174", num := 174, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO III Dos Fatos Jurídicos", "TÍTULO I Do Negócio Jurídico", "CAPÍTULO V Da Invalidade do Negócio Jurídico"],
@@ -835,6 +1161,9 @@ def art_174 : Art :=
       words := "É escusada a confirmação expressa, quando o negócio já foi cumprido em parte pelo devedor, ciente do vício que o inquinava.",
       notes := [] }] }
 
+/-- P A R T E G E R A L › LIVRO III Dos Fatos Jurídicos › TÍTULO I Do Negócio Jurídico › CAPÍTULO V Da Invalidade do Negócio Jurídico
+
+Art. 175. A confirmação expressa, ou a execução voluntária de negócio anulável, nos termos dos arts. 172 a 174, importa a extinção de todas as ações, ou exceções, de que contra ele dispusesse o devedor. -/
 def art_175 : Art :=
   { label := "175", num := 175, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO III Dos Fatos Jurídicos", "TÍTULO I Do Negócio Jurídico", "CAPÍTULO V Da Invalidade do Negócio Jurídico"],
@@ -844,6 +1173,9 @@ def art_175 : Art :=
       words := "A confirmação expressa, ou a execução voluntária de negócio anulável, nos termos dos arts. 172 a 174, importa a extinção de todas as ações, ou exceções, de que contra ele dispusesse o devedor.",
       notes := [] }] }
 
+/-- P A R T E G E R A L › LIVRO III Dos Fatos Jurídicos › TÍTULO I Do Negócio Jurídico › CAPÍTULO V Da Invalidade do Negócio Jurídico
+
+Art. 176. Quando a anulabilidade do ato resultar da falta de autorização de terceiro, será validado se este a der posteriormente. -/
 def art_176 : Art :=
   { label := "176", num := 176, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO III Dos Fatos Jurídicos", "TÍTULO I Do Negócio Jurídico", "CAPÍTULO V Da Invalidade do Negócio Jurídico"],
@@ -853,6 +1185,9 @@ def art_176 : Art :=
       words := "Quando a anulabilidade do ato resultar da falta de autorização de terceiro, será validado se este a der posteriormente.",
       notes := [] }] }
 
+/-- P A R T E G E R A L › LIVRO III Dos Fatos Jurídicos › TÍTULO I Do Negócio Jurídico › CAPÍTULO V Da Invalidade do Negócio Jurídico
+
+Art. 177. A anulabilidade não tem efeito antes de julgada por sentença, nem se pronuncia de ofício; só os interessados a podem alegar, e aproveita exclusivamente aos que a alegarem, salvo o caso de solidariedade ou indivisibilidade. -/
 def art_177 : Art :=
   { label := "177", num := 177, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO III Dos Fatos Jurídicos", "TÍTULO I Do Negócio Jurídico", "CAPÍTULO V Da Invalidade do Negócio Jurídico"],
@@ -862,6 +1197,15 @@ def art_177 : Art :=
       words := "A anulabilidade não tem efeito antes de julgada por sentença, nem se pronuncia de ofício; só os interessados a podem alegar, e aproveita exclusivamente aos que a alegarem, salvo o caso de solidariedade ou indivisibilidade.",
       notes := [] }] }
 
+/-- P A R T E G E R A L › LIVRO III Dos Fatos Jurídicos › TÍTULO I Do Negócio Jurídico › CAPÍTULO V Da Invalidade do Negócio Jurídico
+
+Art. 178. É de quatro anos o prazo de decadência para pleitear-se a anulação do negócio jurídico, contado:
+
+I - no caso de coação, do dia em que ela cessar;
+
+II - no de erro, dolo, fraude contra credores, estado de perigo ou lesão, do dia em que se realizou o negócio jurídico;
+
+III - no de atos de incapazes, do dia em que cessar a incapacidade. -/
 def art_178 : Art :=
   { label := "178", num := 178, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO III Dos Fatos Jurídicos", "TÍTULO I Do Negócio Jurídico", "CAPÍTULO V Da Invalidade do Negócio Jurídico"],
@@ -880,6 +1224,9 @@ def art_178 : Art :=
       words := "no de atos de incapazes, do dia em que cessar a incapacidade.",
       notes := [] }] }
 
+/-- P A R T E G E R A L › LIVRO III Dos Fatos Jurídicos › TÍTULO I Do Negócio Jurídico › CAPÍTULO V Da Invalidade do Negócio Jurídico
+
+Art. 179. Quando a lei dispuser que determinado ato é anulável, sem estabelecer prazo para pleitear-se a anulação, será este de dois anos, a contar da data da conclusão do ato. -/
 def art_179 : Art :=
   { label := "179", num := 179, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO III Dos Fatos Jurídicos", "TÍTULO I Do Negócio Jurídico", "CAPÍTULO V Da Invalidade do Negócio Jurídico"],
@@ -889,6 +1236,9 @@ def art_179 : Art :=
       words := "Quando a lei dispuser que determinado ato é anulável, sem estabelecer prazo para pleitear-se a anulação, será este de dois anos, a contar da data da conclusão do ato.",
       notes := [] }] }
 
+/-- P A R T E G E R A L › LIVRO III Dos Fatos Jurídicos › TÍTULO I Do Negócio Jurídico › CAPÍTULO V Da Invalidade do Negócio Jurídico
+
+Art. 180. O menor, entre dezesseis e dezoito anos, não pode, para eximir-se de uma obrigação, invocar a sua idade se dolosamente a ocultou quando inquirido pela outra parte, ou se, no ato de obrigar-se, declarou-se maior. -/
 def art_180 : Art :=
   { label := "180", num := 180, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO III Dos Fatos Jurídicos", "TÍTULO I Do Negócio Jurídico", "CAPÍTULO V Da Invalidade do Negócio Jurídico"],
@@ -898,6 +1248,9 @@ def art_180 : Art :=
       words := "O menor, entre dezesseis e dezoito anos, não pode, para eximir-se de uma obrigação, invocar a sua idade se dolosamente a ocultou quando inquirido pela outra parte, ou se, no ato de obrigar-se, declarou-se maior.",
       notes := [] }] }
 
+/-- P A R T E G E R A L › LIVRO III Dos Fatos Jurídicos › TÍTULO I Do Negócio Jurídico › CAPÍTULO V Da Invalidade do Negócio Jurídico
+
+Art. 181. Ninguém pode reclamar o que, por uma obrigação anulada, pagou a um incapaz, se não provar que reverteu em proveito dele a importância paga. -/
 def art_181 : Art :=
   { label := "181", num := 181, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO III Dos Fatos Jurídicos", "TÍTULO I Do Negócio Jurídico", "CAPÍTULO V Da Invalidade do Negócio Jurídico"],
@@ -907,6 +1260,9 @@ def art_181 : Art :=
       words := "Ninguém pode reclamar o que, por uma obrigação anulada, pagou a um incapaz, se não provar que reverteu em proveito dele a importância paga.",
       notes := [] }] }
 
+/-- P A R T E G E R A L › LIVRO III Dos Fatos Jurídicos › TÍTULO I Do Negócio Jurídico › CAPÍTULO V Da Invalidade do Negócio Jurídico
+
+Art. 182. Anulado o negócio jurídico, restituir-se-ão as partes ao estado em que antes dele se achavam, e, não sendo possível restituí-las, serão indenizadas com o equivalente. -/
 def art_182 : Art :=
   { label := "182", num := 182, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO III Dos Fatos Jurídicos", "TÍTULO I Do Negócio Jurídico", "CAPÍTULO V Da Invalidade do Negócio Jurídico"],
@@ -916,6 +1272,9 @@ def art_182 : Art :=
       words := "Anulado o negócio jurídico, restituir-se-ão as partes ao estado em que antes dele se achavam, e, não sendo possível restituí-las, serão indenizadas com o equivalente.",
       notes := [] }] }
 
+/-- P A R T E G E R A L › LIVRO III Dos Fatos Jurídicos › TÍTULO I Do Negócio Jurídico › CAPÍTULO V Da Invalidade do Negócio Jurídico
+
+Art. 183. A invalidade do instrumento não induz a do negócio jurídico sempre que este puder provar-se por outro meio. -/
 def art_183 : Art :=
   { label := "183", num := 183, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO III Dos Fatos Jurídicos", "TÍTULO I Do Negócio Jurídico", "CAPÍTULO V Da Invalidade do Negócio Jurídico"],
@@ -925,6 +1284,9 @@ def art_183 : Art :=
       words := "A invalidade do instrumento não induz a do negócio jurídico sempre que este puder provar-se por outro meio.",
       notes := [] }] }
 
+/-- P A R T E G E R A L › LIVRO III Dos Fatos Jurídicos › TÍTULO I Do Negócio Jurídico › CAPÍTULO V Da Invalidade do Negócio Jurídico
+
+Art. 184. Respeitada a intenção das partes, a invalidade parcial de um negócio jurídico não o prejudicará na parte válida, se esta for separável; a invalidade da obrigação principal implica a das obrigações acessórias, mas a destas não induz a da obrigação principal. -/
 def art_184 : Art :=
   { label := "184", num := 184, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO III Dos Fatos Jurídicos", "TÍTULO I Do Negócio Jurídico", "CAPÍTULO V Da Invalidade do Negócio Jurídico"],
@@ -934,6 +1296,9 @@ def art_184 : Art :=
       words := "Respeitada a intenção das partes, a invalidade parcial de um negócio jurídico não o prejudicará na parte válida, se esta for separável; a invalidade da obrigação principal implica a das obrigações acessórias, mas a destas não induz a da obrigação principal.",
       notes := [] }] }
 
+/-- P A R T E G E R A L › LIVRO III Dos Fatos Jurídicos › TÍTULO II Dos Atos Jurídicos Lícitos
+
+Art. 185. Aos atos jurídicos lícitos, que não sejam negócios jurídicos, aplicam-se, no que couber, as disposições do Título anterior. -/
 def art_185 : Art :=
   { label := "185", num := 185, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO III Dos Fatos Jurídicos", "TÍTULO II Dos Atos Jurídicos Lícitos"],
@@ -943,6 +1308,9 @@ def art_185 : Art :=
       words := "Aos atos jurídicos lícitos, que não sejam negócios jurídicos, aplicam-se, no que couber, as disposições do Título anterior.",
       notes := [] }] }
 
+/-- P A R T E G E R A L › LIVRO III Dos Fatos Jurídicos › TÍTULO III Dos Atos Ilícitos
+
+Art. 186. Aquele que, por ação ou omissão voluntária, negligência ou imprudência, violar direito e causar dano a outrem, ainda que exclusivamente moral, comete ato ilícito. -/
 def art_186 : Art :=
   { label := "186", num := 186, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO III Dos Fatos Jurídicos", "TÍTULO III Dos Atos Ilícitos"],
@@ -952,6 +1320,9 @@ def art_186 : Art :=
       words := "Aquele que, por ação ou omissão voluntária, negligência ou imprudência, violar direito e causar dano a outrem, ainda que exclusivamente moral, comete ato ilícito.",
       notes := ["Vide ADI nº 7055", "Vide ADI nº 6792"] }] }
 
+/-- P A R T E G E R A L › LIVRO III Dos Fatos Jurídicos › TÍTULO III Dos Atos Ilícitos
+
+Art. 187. Também comete ato ilícito o titular de um direito que, ao exercê-lo, excede manifestamente os limites impostos pelo seu fim econômico ou social, pela boa-fé ou pelos bons costumes. -/
 def art_187 : Art :=
   { label := "187", num := 187, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO III Dos Fatos Jurídicos", "TÍTULO III Dos Atos Ilícitos"],
@@ -961,6 +1332,15 @@ def art_187 : Art :=
       words := "Também comete ato ilícito o titular de um direito que, ao exercê-lo, excede manifestamente os limites impostos pelo seu fim econômico ou social, pela boa-fé ou pelos bons costumes.",
       notes := [] }] }
 
+/-- P A R T E G E R A L › LIVRO III Dos Fatos Jurídicos › TÍTULO III Dos Atos Ilícitos
+
+Art. 188. Não constituem atos ilícitos:
+
+I - os praticados em legítima defesa ou no exercício regular de um direito reconhecido;
+
+II - a deterioração ou destruição da coisa alheia, ou a lesão a pessoa, a fim de remover perigo iminente.
+
+Parágrafo único No caso do inciso II, o ato será legítimo somente quando as circunstâncias o tornarem absolutamente necessário, não excedendo os limites do indispensável para a remoção do perigo. -/
 def art_188 : Art :=
   { label := "188", num := 188, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO III Dos Fatos Jurídicos", "TÍTULO III Dos Atos Ilícitos"],
@@ -979,6 +1359,9 @@ def art_188 : Art :=
       words := "No caso do inciso II, o ato será legítimo somente quando as circunstâncias o tornarem absolutamente necessário, não excedendo os limites do indispensável para a remoção do perigo.",
       notes := [] }] }
 
+/-- P A R T E G E R A L › LIVRO III Dos Fatos Jurídicos › TÍTULO IV Da Prescrição e da Decadência › CAPÍTULO I Da Prescrição › Seção I Disposições Gerais
+
+Art. 189. Violado o direito, nasce para o titular a pretensão, a qual se extingue, pela prescrição, nos prazos a que aludem os arts. 205 e 206. -/
 def art_189 : Art :=
   { label := "189", num := 189, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO III Dos Fatos Jurídicos", "TÍTULO IV Da Prescrição e da Decadência", "CAPÍTULO I Da Prescrição", "Seção I Disposições Gerais"],
@@ -988,6 +1371,9 @@ def art_189 : Art :=
       words := "Violado o direito, nasce para o titular a pretensão, a qual se extingue, pela prescrição, nos prazos a que aludem os arts. 205 e 206.",
       notes := [] }] }
 
+/-- P A R T E G E R A L › LIVRO III Dos Fatos Jurídicos › TÍTULO IV Da Prescrição e da Decadência › CAPÍTULO I Da Prescrição › Seção I Disposições Gerais
+
+Art. 190. A exceção prescreve no mesmo prazo em que a pretensão. -/
 def art_190 : Art :=
   { label := "190", num := 190, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO III Dos Fatos Jurídicos", "TÍTULO IV Da Prescrição e da Decadência", "CAPÍTULO I Da Prescrição", "Seção I Disposições Gerais"],
@@ -997,6 +1383,9 @@ def art_190 : Art :=
       words := "A exceção prescreve no mesmo prazo em que a pretensão.",
       notes := [] }] }
 
+/-- P A R T E G E R A L › LIVRO III Dos Fatos Jurídicos › TÍTULO IV Da Prescrição e da Decadência › CAPÍTULO I Da Prescrição › Seção I Disposições Gerais
+
+Art. 191. A renúncia da prescrição pode ser expressa ou tácita, e só valerá, sendo feita, sem prejuízo de terceiro, depois que a prescrição se consumar; tácita é a renúncia quando se presume de fatos do interessado, incompatíveis com a prescrição. -/
 def art_191 : Art :=
   { label := "191", num := 191, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO III Dos Fatos Jurídicos", "TÍTULO IV Da Prescrição e da Decadência", "CAPÍTULO I Da Prescrição", "Seção I Disposições Gerais"],
@@ -1006,6 +1395,9 @@ def art_191 : Art :=
       words := "A renúncia da prescrição pode ser expressa ou tácita, e só valerá, sendo feita, sem prejuízo de terceiro, depois que a prescrição se consumar; tácita é a renúncia quando se presume de fatos do interessado, incompatíveis com a prescrição.",
       notes := [] }] }
 
+/-- P A R T E G E R A L › LIVRO III Dos Fatos Jurídicos › TÍTULO IV Da Prescrição e da Decadência › CAPÍTULO I Da Prescrição › Seção I Disposições Gerais
+
+Art. 192. Os prazos de prescrição não podem ser alterados por acordo das partes. -/
 def art_192 : Art :=
   { label := "192", num := 192, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO III Dos Fatos Jurídicos", "TÍTULO IV Da Prescrição e da Decadência", "CAPÍTULO I Da Prescrição", "Seção I Disposições Gerais"],
@@ -1015,6 +1407,9 @@ def art_192 : Art :=
       words := "Os prazos de prescrição não podem ser alterados por acordo das partes.",
       notes := [] }] }
 
+/-- P A R T E G E R A L › LIVRO III Dos Fatos Jurídicos › TÍTULO IV Da Prescrição e da Decadência › CAPÍTULO I Da Prescrição › Seção I Disposições Gerais
+
+Art. 193. A prescrição pode ser alegada em qualquer grau de jurisdição, pela parte a quem aproveita. -/
 def art_193 : Art :=
   { label := "193", num := 193, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO III Dos Fatos Jurídicos", "TÍTULO IV Da Prescrição e da Decadência", "CAPÍTULO I Da Prescrição", "Seção I Disposições Gerais"],
@@ -1024,6 +1419,9 @@ def art_193 : Art :=
       words := "A prescrição pode ser alegada em qualquer grau de jurisdição, pela parte a quem aproveita.",
       notes := [] }] }
 
+/-- P A R T E G E R A L › LIVRO III Dos Fatos Jurídicos › TÍTULO IV Da Prescrição e da Decadência › CAPÍTULO I Da Prescrição › Seção I Disposições Gerais
+
+Art. 194. (Revogado) -/
 def art_194 : Art :=
   { label := "194", num := 194, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO III Dos Fatos Jurídicos", "TÍTULO IV Da Prescrição e da Decadência", "CAPÍTULO I Da Prescrição", "Seção I Disposições Gerais"],
@@ -1033,6 +1431,9 @@ def art_194 : Art :=
       words := "",
       notes := ["Revogado pela Lei nº 11.280, de 2006"] }] }
 
+/-- P A R T E G E R A L › LIVRO III Dos Fatos Jurídicos › TÍTULO IV Da Prescrição e da Decadência › CAPÍTULO I Da Prescrição › Seção I Disposições Gerais
+
+Art. 195. Os relativamente incapazes e as pessoas jurídicas têm ação contra os seus assistentes ou representantes legais, que derem causa à prescrição, ou não a alegarem oportunamente. -/
 def art_195 : Art :=
   { label := "195", num := 195, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO III Dos Fatos Jurídicos", "TÍTULO IV Da Prescrição e da Decadência", "CAPÍTULO I Da Prescrição", "Seção I Disposições Gerais"],
@@ -1042,6 +1443,9 @@ def art_195 : Art :=
       words := "Os relativamente incapazes e as pessoas jurídicas têm ação contra os seus assistentes ou representantes legais, que derem causa à prescrição, ou não a alegarem oportunamente.",
       notes := [] }] }
 
+/-- P A R T E G E R A L › LIVRO III Dos Fatos Jurídicos › TÍTULO IV Da Prescrição e da Decadência › CAPÍTULO I Da Prescrição › Seção I Disposições Gerais
+
+Art. 196. A prescrição iniciada contra uma pessoa continua a correr contra o seu sucessor. -/
 def art_196 : Art :=
   { label := "196", num := 196, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO III Dos Fatos Jurídicos", "TÍTULO IV Da Prescrição e da Decadência", "CAPÍTULO I Da Prescrição", "Seção I Disposições Gerais"],
@@ -1051,6 +1455,15 @@ def art_196 : Art :=
       words := "A prescrição iniciada contra uma pessoa continua a correr contra o seu sucessor.",
       notes := [] }] }
 
+/-- P A R T E G E R A L › LIVRO III Dos Fatos Jurídicos › TÍTULO IV Da Prescrição e da Decadência › CAPÍTULO I Da Prescrição › Seção II Das Causas que Impedem ou Suspendem a Prescrição
+
+Art. 197. Não corre a prescrição:
+
+I - entre os cônjuges, na constância da sociedade conjugal;
+
+II - entre ascendentes e descendentes, durante o poder familiar;
+
+III - entre tutelados ou curatelados e seus tutores ou curadores, durante a tutela ou curatela. -/
 def art_197 : Art :=
   { label := "197", num := 197, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO III Dos Fatos Jurídicos", "TÍTULO IV Da Prescrição e da Decadência", "CAPÍTULO I Da Prescrição", "Seção II Das Causas que Impedem ou Suspendem a Prescrição"],
@@ -1069,6 +1482,15 @@ def art_197 : Art :=
       words := "entre tutelados ou curatelados e seus tutores ou curadores, durante a tutela ou curatela.",
       notes := [] }] }
 
+/-- P A R T E G E R A L › LIVRO III Dos Fatos Jurídicos › TÍTULO IV Da Prescrição e da Decadência › CAPÍTULO I Da Prescrição › Seção II Das Causas que Impedem ou Suspendem a Prescrição
+
+Art. 198. Também não corre a prescrição:
+
+I - contra os incapazes de que trata o art. 3 o;
+
+II - contra os ausentes do País em serviço público da União, dos Estados ou dos Municípios;
+
+III - contra os que se acharem servindo nas Forças Armadas, em tempo de guerra. -/
 def art_198 : Art :=
   { label := "198", num := 198, suffix := "", ordinal := false, artDot := true,
     ctx := ["P A R T E G E R A L", "LIVRO III Dos Fatos Jurídicos", "TÍTULO IV Da Prescrição e da Decadência", "CAPÍTULO I Da Prescrição", "Seção II Das Causas que Impedem ou Suspendem a Prescrição"],

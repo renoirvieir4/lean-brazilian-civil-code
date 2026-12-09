@@ -86,7 +86,10 @@ def main(only=None):
                 "end BrLaw.Rules.B%s\n" % nn]
         (ROOT / f"BrLaw/Rules/B{nn}.lean").write_text("\n".join(body), encoding="utf-8")
         mods.append(nn)
-    (ROOT / "BrLaw/Rules.lean").write_text(G.HEADER + "\n".join(f"import BrLaw.Rules.B{n}" for n in sorted(set(mods))) + "\n", encoding="utf-8")
+    ms = sorted(set(mods))
+    (ROOT / "BrLaw/Rules.lean").write_text(G.HEADER + "\n".join(f"import BrLaw.Rules.B{n}" for n in ms) + "\n\nnamespace BrLaw.Rules\nopen BrLaw\n\n"
+                                           "/-- Every item of the rules layer, in the Code's order. -/\ndef allItems : List Item := "
+                                           + " ++ ".join(f"B{n}.items" for n in ms) + "\n\nend BrLaw.Rules\n", encoding="utf-8")
     if not only:
         with open(ROOT / "results/rules.jsonl", "w", encoding="utf-8") as fh:
             for r in rows:

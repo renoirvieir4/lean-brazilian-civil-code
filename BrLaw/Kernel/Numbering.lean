@@ -23,11 +23,13 @@ namespace BrLaw
 
 /-! ## Article sequence -/
 
-/-- The letter after a suffix: "" ↦ "A", "A" ↦ "B", ..., "Y" ↦ "Z". -/
+/-- The letter after a suffix, as LC 95/1998, art. 12, III, b counts them: "" ↦ "A", "A" ↦ "B", ..., "Z" ↦ "AA",
+"AZ" ↦ "BA". -/
 def nextSuffix (s : String) : String :=
   match s.data with
   | [] => "A"
-  | [c] => String.mk [Char.ofNat (c.toNat + 1)]
+  | [c] => if c == 'Z' then "AA" else String.mk [Char.ofNat (c.toNat + 1)]
+  | [a, b] => if b == 'Z' then String.mk [Char.ofNat (a.toNat + 1), 'A'] else String.mk [a, Char.ofNat (b.toNat + 1)]
   | _ => ""
 
 /-- `b` may follow `a`: the next number with no suffix, or the same number with the next letter. -/
@@ -57,9 +59,18 @@ def parNum (s : String) : Option Nat :=
 /-- The kind and value of a designation segment: paragraph, inciso (Roman), alínea (letter), item (digits). -/
 inductive Seg where
   | par (n : Nat) | unique | inciso (n : Nat) | alinea (n : Nat) | item (n : Nat) | bad
+  /-- a unit added between two others, lettered after the one before it ("IV-A", "p2-A"): its base's value and the
+  letter's place (A = 1) -/
+  | lettered (base : Nat) (k : Nat)
   deriving DecidableEq, Repr
 
-def segOf (s : String) : Seg :=
+/-- A designation split at its letter: "IV-A" ↦ ("IV", "A"); one with no letter ↦ itself and "". -/
+def splitLetter (s : String) : String × String :=
+  match (splitChars '-' s.data) with
+  | [b, [l]] => if l.isUpper then (String.mk b, String.mk [l]) else (s, "")
+  | _ => (s, "")
+
+def segBase (s : String) : Seg :=
   if s == "pu" then .unique
   else match parNum s with
   | some n => .par n
@@ -70,9 +81,20 @@ def segOf (s : String) : Seg :=
     | cs => if !cs.isEmpty && cs.all Char.isDigit then .item (cs.foldl (fun n c => 10 * n + (c.toNat - 48)) 0)
             else match roman s with | some n => .inciso n | none => .bad
 
-/-- The segment that must come before `s` in the same container, if any. -/
+def segOf (s : String) : Seg :=
+  let (b, l) := splitLetter s
+  if l.data.isEmpty then segBase s
+  else match segBase b with
+    | .par n | .inciso n => Seg.lettered n ((l.data.headD (Char.ofNat 65)).toNat - 64)
+    | _ => .bad
+
+/-- The segment that must come before `s` in the same container, if any: for a lettered unit, its base or the
+letter before. -/
 def predSeg (s : String) : Option String :=
   match segOf s with
+  | .lettered _ k =>
+    let (b, _) := splitLetter s
+    if k ≤ 1 then some b else some (b ++ "-" ++ String.mk [Char.ofNat (64 + k - 1)])
   | .par n => if n ≤ 1 then none else some ("p" ++ toString (n - 1))
   | .inciso n => if n ≤ 1 then none else some (toRoman (n - 1))
   | .alinea n => if n ≤ 1 then none else some (String.mk [Char.ofNat (96 + n - 1)])
@@ -110,6 +132,10 @@ def badSegsIn (a : Art) : List (String × String) :=
         match segOf s with
         | .bad => false
         | .inciso _ => romanStandard s
+        | .lettered _ _ => (match segBase (splitLetter s).1 with
+            | .inciso _ => romanStandard (splitLetter s).1
+            | .par _ => true
+            | _ => false)
         | _ => true
       if ok then none else some (a.label, u.path)
 

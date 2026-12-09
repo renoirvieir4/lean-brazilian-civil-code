@@ -4,6 +4,9 @@ import BrLaw.Kernel.Basic
 
 namespace BrLaw.Code
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO VII Da Prestação de Serviço
+
+Art. 597. A retribuição pagar-se-á depois de prestado o serviço, se, por convenção, ou costume, não houver de ser adiantada, ou paga em prestações. -/
 def art_597 : Art :=
   { label := "597", num := 597, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO VII Da Prestação de Serviço"],
@@ -13,6 +16,9 @@ def art_597 : Art :=
       words := "A retribuição pagar-se-á depois de prestado o serviço, se, por convenção, ou costume, não houver de ser adiantada, ou paga em prestações.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO VII Da Prestação de Serviço
+
+Art. 598. A prestação de serviço não se poderá convencionar por mais de quatro anos, embora o contrato tenha por causa o pagamento de dívida de quem o presta, ou se destine à execução de certa e determinada obra. Neste caso, decorridos quatro anos, dar-se-á por findo o contrato, ainda que não concluída a obra. -/
 def art_598 : Art :=
   { label := "598", num := 598, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO VII Da Prestação de Serviço"],
@@ -22,6 +28,17 @@ def art_598 : Art :=
       words := "A prestação de serviço não se poderá convencionar por mais de quatro anos, embora o contrato tenha por causa o pagamento de dívida de quem o presta, ou se destine à execução de certa e determinada obra. Neste caso, decorridos quatro anos, dar-se-á por findo o contrato, ainda que não concluída a obra.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO VII Da Prestação de Serviço
+
+Art. 599. Não havendo prazo estipulado, nem se podendo inferir da natureza do contrato, ou do costume do lugar, qualquer das partes, a seu arbítrio, mediante prévio aviso, pode resolver o contrato.
+
+Parágrafo único Dar-se-á o aviso:
+
+I - com antecedência de oito dias, se o salário se houver fixado por tempo de um mês, ou mais;
+
+II - com antecipação de quatro dias, se o salário se tiver ajustado por semana, ou quinzena;
+
+III - de véspera, quando se tenha contratado por menos de sete dias. -/
 def art_599 : Art :=
   { label := "599", num := 599, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO VII Da Prestação de Serviço"],
@@ -43,6 +60,9 @@ def art_599 : Art :=
       words := "de véspera, quando se tenha contratado por menos de sete dias.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO VII Da Prestação de Serviço
+
+Art. 600. Não se conta no prazo do contrato o tempo em que o prestador de serviço, por culpa sua, deixou de servir. -/
 def art_600 : Art :=
   { label := "600", num := 600, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO VII Da Prestação de Serviço"],
@@ -52,6 +72,9 @@ def art_600 : Art :=
       words := "Não se conta no prazo do contrato o tempo em que o prestador de serviço, por culpa sua, deixou de servir.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO VII Da Prestação de Serviço
+
+Art. 601. Não sendo o prestador de serviço contratado para certo e determinado trabalho, entender-se-á que se obrigou a todo e qualquer serviço compatível com as suas forças e condições. -/
 def art_601 : Art :=
   { label := "601", num := 601, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO VII Da Prestação de Serviço"],
@@ -61,6 +84,11 @@ def art_601 : Art :=
       words := "Não sendo o prestador de serviço contratado para certo e determinado trabalho, entender-se-á que se obrigou a todo e qualquer serviço compatível com as suas forças e condições.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO VII Da Prestação de Serviço
+
+Art. 602. O prestador de serviço contratado por tempo certo, ou por obra determinada, não se pode ausentar, ou despedir, sem justa causa, antes de preenchido o tempo, ou concluída a obra.
+
+Parágrafo único Se se despedir sem justa causa, terá direito à retribuição vencida, mas responderá por perdas e danos. O mesmo dar-se-á, se despedido por justa causa. -/
 def art_602 : Art :=
   { label := "602", num := 602, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO VII Da Prestação de Serviço"],
@@ -73,6 +101,9 @@ def art_602 : Art :=
       words := "Se se despedir sem justa causa, terá direito à retribuição vencida, mas responderá por perdas e danos. O mesmo dar-se-á, se despedido por justa causa.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO VII Da Prestação de Serviço
+
+Art. 603. Se o prestador de serviço for despedido sem justa causa, a outra parte será obrigada a pagar-lhe por inteiro a retribuição vencida, e por metade a que lhe tocaria de então ao termo legal do contrato. -/
 def art_603 : Art :=
   { label := "603", num := 603, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO VII Da Prestação de Serviço"],
@@ -82,6 +113,9 @@ def art_603 : Art :=
       words := "Se o prestador de serviço for despedido sem justa causa, a outra parte será obrigada a pagar-lhe por inteiro a retribuição vencida, e por metade a que lhe tocaria de então ao termo legal do contrato.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO VII Da Prestação de Serviço
+
+Art. 604. Findo o contrato, o prestador de serviço tem direito a exigir da outra parte a declaração de que o contrato está findo. Igual direito lhe cabe, se for despedido sem justa causa, ou se tiver havido motivo justo para deixar o serviço. -/
 def art_604 : Art :=
   { label := "604", num := 604, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO VII Da Prestação de Serviço"],
@@ -91,6 +125,9 @@ def art_604 : Art :=
       words := "Findo o contrato, o prestador de serviço tem direito a exigir da outra parte a declaração de que o contrato está findo. Igual direito lhe cabe, se for despedido sem justa causa, ou se tiver havido motivo justo para deixar o serviço.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO VII Da Prestação de Serviço
+
+Art. 605. Nem aquele a quem os serviços são prestados, poderá transferir a outrem o direito aos serviços ajustados, nem o prestador de serviços, sem aprazimento da outra parte, dar substituto que os preste. -/
 def art_605 : Art :=
   { label := "605", num := 605, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO VII Da Prestação de Serviço"],
@@ -100,6 +137,11 @@ def art_605 : Art :=
       words := "Nem aquele a quem os serviços são prestados, poderá transferir a outrem o direito aos serviços ajustados, nem o prestador de serviços, sem aprazimento da outra parte, dar substituto que os preste.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO VII Da Prestação de Serviço
+
+Art. 606. Se o serviço for prestado por quem não possua título de habilitação, ou não satisfaça requisitos outros estabelecidos em lei, não poderá quem os prestou cobrar a retribuição normalmente correspondente ao trabalho executado. Mas se deste resultar benefício para a outra parte, o juiz atribuirá a quem o prestou uma compensação razoável, desde que tenha agido com boa-fé.
+
+Parágrafo único Não se aplica a segunda parte deste artigo, quando a proibição da prestação de serviço resultar de lei de ordem pública. -/
 def art_606 : Art :=
   { label := "606", num := 606, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO VII Da Prestação de Serviço"],
@@ -112,6 +154,9 @@ def art_606 : Art :=
       words := "Não se aplica a segunda parte deste artigo, quando a proibição da prestação de serviço resultar de lei de ordem pública.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO VII Da Prestação de Serviço
+
+Art. 607. O contrato de prestação de serviço acaba com a morte de qualquer das partes. Termina, ainda, pelo escoamento do prazo, pela conclusão da obra, pela rescisão do contrato mediante aviso prévio, por inadimplemento de qualquer das partes ou pela impossibilidade da continuação do contrato, motivada por força maior. -/
 def art_607 : Art :=
   { label := "607", num := 607, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO VII Da Prestação de Serviço"],
@@ -121,6 +166,9 @@ def art_607 : Art :=
       words := "O contrato de prestação de serviço acaba com a morte de qualquer das partes. Termina, ainda, pelo escoamento do prazo, pela conclusão da obra, pela rescisão do contrato mediante aviso prévio, por inadimplemento de qualquer das partes ou pela impossibilidade da continuação do contrato, motivada por força maior.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO VII Da Prestação de Serviço
+
+Art. 608. Aquele que aliciar pessoas obrigadas em contrato escrito a prestar serviço a outrem pagará a este a importância que ao prestador de serviço, pelo ajuste desfeito, houvesse de caber durante dois anos. -/
 def art_608 : Art :=
   { label := "608", num := 608, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO VII Da Prestação de Serviço"],
@@ -130,6 +178,9 @@ def art_608 : Art :=
       words := "Aquele que aliciar pessoas obrigadas em contrato escrito a prestar serviço a outrem pagará a este a importância que ao prestador de serviço, pelo ajuste desfeito, houvesse de caber durante dois anos.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO VII Da Prestação de Serviço
+
+Art. 609. A alienação do prédio agrícola, onde a prestação dos serviços se opera, não importa a rescisão do contrato, salvo ao prestador opção entre continuá-lo com o adquirente da propriedade ou com o primitivo contratante. -/
 def art_609 : Art :=
   { label := "609", num := 609, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO VII Da Prestação de Serviço"],
@@ -139,6 +190,13 @@ def art_609 : Art :=
       words := "A alienação do prédio agrícola, onde a prestação dos serviços se opera, não importa a rescisão do contrato, salvo ao prestador opção entre continuá-lo com o adquirente da propriedade ou com o primitivo contratante.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO VIII Da Empreitada
+
+Art. 610. O empreiteiro de uma obra pode contribuir para ela só com seu trabalho ou com ele e os materiais.
+
+§ 1 o A obrigação de fornecer os materiais não se presume; resulta da lei ou da vontade das partes.
+
+§ 2 o O contrato para elaboração de um projeto não implica a obrigação de executá-lo, ou de fiscalizar-lhe a execução. -/
 def art_610 : Art :=
   { label := "610", num := 610, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO VIII Da Empreitada"],
@@ -154,6 +212,9 @@ def art_610 : Art :=
       words := "O contrato para elaboração de um projeto não implica a obrigação de executá-lo, ou de fiscalizar-lhe a execução.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO VIII Da Empreitada
+
+Art. 611. Quando o empreiteiro fornece os materiais, correm por sua conta os riscos até o momento da entrega da obra, a contento de quem a encomendou, se este não estiver em mora de receber. Mas se estiver, por sua conta correrão os riscos. -/
 def art_611 : Art :=
   { label := "611", num := 611, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO VIII Da Empreitada"],
@@ -163,6 +224,9 @@ def art_611 : Art :=
       words := "Quando o empreiteiro fornece os materiais, correm por sua conta os riscos até o momento da entrega da obra, a contento de quem a encomendou, se este não estiver em mora de receber. Mas se estiver, por sua conta correrão os riscos.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO VIII Da Empreitada
+
+Art. 612. Se o empreiteiro só forneceu mão-de-obra, todos os riscos em que não tiver culpa correrão por conta do dono. -/
 def art_612 : Art :=
   { label := "612", num := 612, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO VIII Da Empreitada"],
@@ -172,6 +236,9 @@ def art_612 : Art :=
       words := "Se o empreiteiro só forneceu mão-de-obra, todos os riscos em que não tiver culpa correrão por conta do dono.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO VIII Da Empreitada
+
+Art. 613. Sendo a empreitada unicamente de lavor (art. 610), se a coisa perecer antes de entregue, sem mora do dono nem culpa do empreiteiro, este perderá a retribuição, se não provar que a perda resultou de defeito dos materiais e que em tempo reclamara contra a sua quantidade ou qualidade. -/
 def art_613 : Art :=
   { label := "613", num := 613, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO VIII Da Empreitada"],
@@ -181,6 +248,13 @@ def art_613 : Art :=
       words := "Sendo a empreitada unicamente de lavor (art. 610), se a coisa perecer antes de entregue, sem mora do dono nem culpa do empreiteiro, este perderá a retribuição, se não provar que a perda resultou de defeito dos materiais e que em tempo reclamara contra a sua quantidade ou qualidade.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO VIII Da Empreitada
+
+Art. 614. Se a obra constar de partes distintas, ou for de natureza das que se determinam por medida, o empreiteiro terá direito a que também se verifique por medida, ou segundo as partes em que se dividir, podendo exigir o pagamento na proporção da obra executada.
+
+§ 1 o Tudo o que se pagou presume-se verificado.
+
+§ 2 o O que se mediu presume-se verificado se, em trinta dias, a contar da medição, não forem denunciados os vícios ou defeitos pelo dono da obra ou por quem estiver incumbido da sua fiscalização. -/
 def art_614 : Art :=
   { label := "614", num := 614, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO VIII Da Empreitada"],
@@ -196,6 +270,9 @@ def art_614 : Art :=
       words := "O que se mediu presume-se verificado se, em trinta dias, a contar da medição, não forem denunciados os vícios ou defeitos pelo dono da obra ou por quem estiver incumbido da sua fiscalização.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO VIII Da Empreitada
+
+Art. 615. Concluída a obra de acordo com o ajuste, ou o costume do lugar, o dono é obrigado a recebê-la. Poderá, porém, rejeitá-la, se o empreiteiro se afastou das instruções recebidas e dos planos dados, ou das regras técnicas em trabalhos de tal natureza. -/
 def art_615 : Art :=
   { label := "615", num := 615, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO VIII Da Empreitada"],
@@ -205,6 +282,9 @@ def art_615 : Art :=
       words := "Concluída a obra de acordo com o ajuste, ou o costume do lugar, o dono é obrigado a recebê-la. Poderá, porém, rejeitá-la, se o empreiteiro se afastou das instruções recebidas e dos planos dados, ou das regras técnicas em trabalhos de tal natureza.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO VIII Da Empreitada
+
+Art. 616. No caso da segunda parte do artigo antecedente, pode quem encomendou a obra, em vez de enjeitá-la, recebê-la com abatimento no preço. -/
 def art_616 : Art :=
   { label := "616", num := 616, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO VIII Da Empreitada"],
@@ -214,6 +294,9 @@ def art_616 : Art :=
       words := "No caso da segunda parte do artigo antecedente, pode quem encomendou a obra, em vez de enjeitá-la, recebê-la com abatimento no preço.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO VIII Da Empreitada
+
+Art. 617. O empreiteiro é obrigado a pagar os materiais que recebeu, se por imperícia ou negligência os inutilizar. -/
 def art_617 : Art :=
   { label := "617", num := 617, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO VIII Da Empreitada"],
@@ -223,6 +306,11 @@ def art_617 : Art :=
       words := "O empreiteiro é obrigado a pagar os materiais que recebeu, se por imperícia ou negligência os inutilizar.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO VIII Da Empreitada
+
+Art. 618. Nos contratos de empreitada de edifícios ou outras construções consideráveis, o empreiteiro de materiais e execução responderá, durante o prazo irredutível de cinco anos, pela solidez e segurança do trabalho, assim em razão dos materiais, como do solo.
+
+Parágrafo único Decairá do direito assegurado neste artigo o dono da obra que não propuser a ação contra o empreiteiro, nos cento e oitenta dias seguintes ao aparecimento do vício ou defeito. -/
 def art_618 : Art :=
   { label := "618", num := 618, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO VIII Da Empreitada"],
@@ -235,6 +323,11 @@ def art_618 : Art :=
       words := "Decairá do direito assegurado neste artigo o dono da obra que não propuser a ação contra o empreiteiro, nos cento e oitenta dias seguintes ao aparecimento do vício ou defeito.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO VIII Da Empreitada
+
+Art. 619. Salvo estipulação em contrário, o empreiteiro que se incumbir de executar uma obra, segundo plano aceito por quem a encomendou, não terá direito a exigir acréscimo no preço, ainda que sejam introduzidas modificações no projeto, a não ser que estas resultem de instruções escritas do dono da obra.
+
+Parágrafo único Ainda que não tenha havido autorização escrita, o dono da obra é obrigado a pagar ao empreiteiro os aumentos e acréscimos, segundo o que for arbitrado, se, sempre presente à obra, por continuadas visitas, não podia ignorar o que se estava passando, e nunca protestou. -/
 def art_619 : Art :=
   { label := "619", num := 619, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO VIII Da Empreitada"],
@@ -247,6 +340,9 @@ def art_619 : Art :=
       words := "Ainda que não tenha havido autorização escrita, o dono da obra é obrigado a pagar ao empreiteiro os aumentos e acréscimos, segundo o que for arbitrado, se, sempre presente à obra, por continuadas visitas, não podia ignorar o que se estava passando, e nunca protestou.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO VIII Da Empreitada
+
+Art. 620. Se ocorrer diminuição no preço do material ou da mão-de-obra superior a um décimo do preço global convencionado, poderá este ser revisto, a pedido do dono da obra, para que se lhe assegure a diferença apurada. -/
 def art_620 : Art :=
   { label := "620", num := 620, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO VIII Da Empreitada"],
@@ -256,6 +352,11 @@ def art_620 : Art :=
       words := "Se ocorrer diminuição no preço do material ou da mão-de-obra superior a um décimo do preço global convencionado, poderá este ser revisto, a pedido do dono da obra, para que se lhe assegure a diferença apurada.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO VIII Da Empreitada
+
+Art. 621. Sem anuência de seu autor, não pode o proprietário da obra introduzir modificações no projeto por ele aprovado, ainda que a execução seja confiada a terceiros, a não ser que, por motivos supervenientes ou razões de ordem técnica, fique comprovada a inconveniência ou a excessiva onerosidade de execução do projeto em sua forma originária.
+
+Parágrafo único A proibição deste artigo não abrange alterações de pouca monta, ressalvada sempre a unidade estética da obra projetada. -/
 def art_621 : Art :=
   { label := "621", num := 621, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO VIII Da Empreitada"],
@@ -268,6 +369,9 @@ def art_621 : Art :=
       words := "A proibição deste artigo não abrange alterações de pouca monta, ressalvada sempre a unidade estética da obra projetada.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO VIII Da Empreitada
+
+Art. 622. Se a execução da obra for confiada a terceiros, a responsabilidade do autor do projeto respectivo, desde que não assuma a direção ou fiscalização daquela, ficará limitada aos danos resultantes de defeitos previstos no art. 618 e seu parágrafo único. -/
 def art_622 : Art :=
   { label := "622", num := 622, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO VIII Da Empreitada"],
@@ -277,6 +381,9 @@ def art_622 : Art :=
       words := "Se a execução da obra for confiada a terceiros, a responsabilidade do autor do projeto respectivo, desde que não assuma a direção ou fiscalização daquela, ficará limitada aos danos resultantes de defeitos previstos no art. 618 e seu parágrafo único.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO VIII Da Empreitada
+
+Art. 623. Mesmo após iniciada a construção, pode o dono da obra suspendê-la, desde que pague ao empreiteiro as despesas e lucros relativos aos serviços já feitos, mais indenização razoável, calculada em função do que ele teria ganho, se concluída a obra. -/
 def art_623 : Art :=
   { label := "623", num := 623, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO VIII Da Empreitada"],
@@ -286,6 +393,9 @@ def art_623 : Art :=
       words := "Mesmo após iniciada a construção, pode o dono da obra suspendê-la, desde que pague ao empreiteiro as despesas e lucros relativos aos serviços já feitos, mais indenização razoável, calculada em função do que ele teria ganho, se concluída a obra.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO VIII Da Empreitada
+
+Art. 624. Suspensa a execução da empreitada sem justa causa, responde o empreiteiro por perdas e danos. -/
 def art_624 : Art :=
   { label := "624", num := 624, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO VIII Da Empreitada"],
@@ -295,6 +405,15 @@ def art_624 : Art :=
       words := "Suspensa a execução da empreitada sem justa causa, responde o empreiteiro por perdas e danos.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO VIII Da Empreitada
+
+Art. 625. Poderá o empreiteiro suspender a obra:
+
+I - por culpa do dono, ou por motivo de força maior;
+
+II - quando, no decorrer dos serviços, se manifestarem dificuldades imprevisíveis de execução, resultantes de causas geológicas ou hídricas, ou outras semelhantes, de modo que torne a empreitada excessivamente onerosa, e o dono da obra se opuser ao reajuste do preço inerente ao projeto por ele elaborado, observados os preços;
+
+III - se as modificações exigidas pelo dono da obra, por seu vulto e natureza, forem desproporcionais ao projeto aprovado, ainda que o dono se disponha a arcar com o acréscimo de preço. -/
 def art_625 : Art :=
   { label := "625", num := 625, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO VIII Da Empreitada"],
@@ -313,6 +432,9 @@ def art_625 : Art :=
       words := "se as modificações exigidas pelo dono da obra, por seu vulto e natureza, forem desproporcionais ao projeto aprovado, ainda que o dono se disponha a arcar com o acréscimo de preço.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO VIII Da Empreitada
+
+Art. 626. Não se extingue o contrato de empreitada pela morte de qualquer das partes, salvo se ajustado em consideração às qualidades pessoais do empreiteiro. -/
 def art_626 : Art :=
   { label := "626", num := 626, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO VIII Da Empreitada"],
@@ -322,6 +444,9 @@ def art_626 : Art :=
       words := "Não se extingue o contrato de empreitada pela morte de qualquer das partes, salvo se ajustado em consideração às qualidades pessoais do empreiteiro.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO IX Do Depósito › Seção I Do Depósito Voluntário
+
+Art. 627. Pelo contrato de depósito recebe o depositário um objeto móvel, para guardar, até que o depositante o reclame. -/
 def art_627 : Art :=
   { label := "627", num := 627, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO IX Do Depósito", "Seção I Do Depósito Voluntário"],
@@ -331,6 +456,11 @@ def art_627 : Art :=
       words := "Pelo contrato de depósito recebe o depositário um objeto móvel, para guardar, até que o depositante o reclame.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO IX Do Depósito › Seção I Do Depósito Voluntário
+
+Art. 628. O contrato de depósito é gratuito, exceto se houver convenção em contrário, se resultante de atividade negocial ou se o depositário o praticar por profissão.
+
+Parágrafo único Se o depósito for oneroso e a retribuição do depositário não constar de lei, nem resultar de ajuste, será determinada pelos usos do lugar, e, na falta destes, por arbitramento. -/
 def art_628 : Art :=
   { label := "628", num := 628, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO IX Do Depósito", "Seção I Do Depósito Voluntário"],
@@ -343,6 +473,9 @@ def art_628 : Art :=
       words := "Se o depósito for oneroso e a retribuição do depositário não constar de lei, nem resultar de ajuste, será determinada pelos usos do lugar, e, na falta destes, por arbitramento.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO IX Do Depósito › Seção I Do Depósito Voluntário
+
+Art. 629. O depositário é obrigado a ter na guarda e conservação da coisa depositada o cuidado e diligência que costuma com o que lhe pertence, bem como a restituí-la, com todos os frutos e acrescidos, quando o exija o depositante. -/
 def art_629 : Art :=
   { label := "629", num := 629, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO IX Do Depósito", "Seção I Do Depósito Voluntário"],
@@ -352,6 +485,9 @@ def art_629 : Art :=
       words := "O depositário é obrigado a ter na guarda e conservação da coisa depositada o cuidado e diligência que costuma com o que lhe pertence, bem como a restituí-la, com todos os frutos e acrescidos, quando o exija o depositante.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO IX Do Depósito › Seção I Do Depósito Voluntário
+
+Art. 630. Se o depósito se entregou fechado, colado, selado, ou lacrado, nesse mesmo estado se manterá. -/
 def art_630 : Art :=
   { label := "630", num := 630, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO IX Do Depósito", "Seção I Do Depósito Voluntário"],
@@ -361,6 +497,9 @@ def art_630 : Art :=
       words := "Se o depósito se entregou fechado, colado, selado, ou lacrado, nesse mesmo estado se manterá.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO IX Do Depósito › Seção I Do Depósito Voluntário
+
+Art. 631. Salvo disposição em contrário, a restituição da coisa deve dar-se no lugar em que tiver de ser guardada. As despesas de restituição correm por conta do depositante. -/
 def art_631 : Art :=
   { label := "631", num := 631, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO IX Do Depósito", "Seção I Do Depósito Voluntário"],
@@ -370,6 +509,9 @@ def art_631 : Art :=
       words := "Salvo disposição em contrário, a restituição da coisa deve dar-se no lugar em que tiver de ser guardada. As despesas de restituição correm por conta do depositante.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO IX Do Depósito › Seção I Do Depósito Voluntário
+
+Art. 632. Se a coisa houver sido depositada no interesse de terceiro, e o depositário tiver sido cientificado deste fato pelo depositante, não poderá ele exonerar-se restituindo a coisa a este, sem consentimento daquele. -/
 def art_632 : Art :=
   { label := "632", num := 632, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO IX Do Depósito", "Seção I Do Depósito Voluntário"],
@@ -379,6 +521,9 @@ def art_632 : Art :=
       words := "Se a coisa houver sido depositada no interesse de terceiro, e o depositário tiver sido cientificado deste fato pelo depositante, não poderá ele exonerar-se restituindo a coisa a este, sem consentimento daquele.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO IX Do Depósito › Seção I Do Depósito Voluntário
+
+Art. 633. Ainda que o contrato fixe prazo à restituição, o depositário entregará o depósito logo que se lhe exija, salvo se tiver o direito de retenção a que se refere o art. 644, se o objeto for judicialmente embargado, se sobre ele pender execução, notificada ao depositário, ou se houver motivo razoável de suspeitar que a coisa foi dolosamente obtida. -/
 def art_633 : Art :=
   { label := "633", num := 633, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO IX Do Depósito", "Seção I Do Depósito Voluntário"],
@@ -388,6 +533,9 @@ def art_633 : Art :=
       words := "Ainda que o contrato fixe prazo à restituição, o depositário entregará o depósito logo que se lhe exija, salvo se tiver o direito de retenção a que se refere o art. 644, se o objeto for judicialmente embargado, se sobre ele pender execução, notificada ao depositário, ou se houver motivo razoável de suspeitar que a coisa foi dolosamente obtida.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO IX Do Depósito › Seção I Do Depósito Voluntário
+
+Art. 634. No caso do artigo antecedente, última parte, o depositário, expondo o fundamento da suspeita, requererá que se recolha o objeto ao Depósito Público. -/
 def art_634 : Art :=
   { label := "634", num := 634, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO IX Do Depósito", "Seção I Do Depósito Voluntário"],
@@ -397,6 +545,9 @@ def art_634 : Art :=
       words := "No caso do artigo antecedente, última parte, o depositário, expondo o fundamento da suspeita, requererá que se recolha o objeto ao Depósito Público.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO IX Do Depósito › Seção I Do Depósito Voluntário
+
+Art. 635. Ao depositário será facultado, outrossim, requerer depósito judicial da coisa, quando, por motivo plausível, não a possa guardar, e o depositante não queira recebê-la. -/
 def art_635 : Art :=
   { label := "635", num := 635, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO IX Do Depósito", "Seção I Do Depósito Voluntário"],
@@ -406,6 +557,9 @@ def art_635 : Art :=
       words := "Ao depositário será facultado, outrossim, requerer depósito judicial da coisa, quando, por motivo plausível, não a possa guardar, e o depositante não queira recebê-la.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO IX Do Depósito › Seção I Do Depósito Voluntário
+
+Art. 636. O depositário, que por força maior houver perdido a coisa depositada e recebido outra em seu lugar, é obrigado a entregar a segunda ao depositante, e ceder-lhe as ações que no caso tiver contra o terceiro responsável pela restituição da primeira. -/
 def art_636 : Art :=
   { label := "636", num := 636, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO IX Do Depósito", "Seção I Do Depósito Voluntário"],
@@ -415,6 +569,9 @@ def art_636 : Art :=
       words := "O depositário, que por força maior houver perdido a coisa depositada e recebido outra em seu lugar, é obrigado a entregar a segunda ao depositante, e ceder-lhe as ações que no caso tiver contra o terceiro responsável pela restituição da primeira.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO IX Do Depósito › Seção I Do Depósito Voluntário
+
+Art. 637. O herdeiro do depositário, que de boa-fé vendeu a coisa depositada, é obrigado a assistir o depositante na reivindicação, e a restituir ao comprador o preço recebido. -/
 def art_637 : Art :=
   { label := "637", num := 637, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO IX Do Depósito", "Seção I Do Depósito Voluntário"],
@@ -424,6 +581,9 @@ def art_637 : Art :=
       words := "O herdeiro do depositário, que de boa-fé vendeu a coisa depositada, é obrigado a assistir o depositante na reivindicação, e a restituir ao comprador o preço recebido.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO IX Do Depósito › Seção I Do Depósito Voluntário
+
+Art. 638. Salvo os casos previstos nos arts. 633 e 634, não poderá o depositário furtar-se à restituição do depósito, alegando não pertencer a coisa ao depositante, ou opondo compensação, exceto se noutro depósito se fundar. -/
 def art_638 : Art :=
   { label := "638", num := 638, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO IX Do Depósito", "Seção I Do Depósito Voluntário"],
@@ -433,6 +593,9 @@ def art_638 : Art :=
       words := "Salvo os casos previstos nos arts. 633 e 634, não poderá o depositário furtar-se à restituição do depósito, alegando não pertencer a coisa ao depositante, ou opondo compensação, exceto se noutro depósito se fundar.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO IX Do Depósito › Seção I Do Depósito Voluntário
+
+Art. 639. Sendo dois ou mais depositantes, e divisível a coisa, a cada um só entregará o depositário a respectiva parte, salvo se houver entre eles solidariedade. -/
 def art_639 : Art :=
   { label := "639", num := 639, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO IX Do Depósito", "Seção I Do Depósito Voluntário"],
@@ -442,6 +605,11 @@ def art_639 : Art :=
       words := "Sendo dois ou mais depositantes, e divisível a coisa, a cada um só entregará o depositário a respectiva parte, salvo se houver entre eles solidariedade.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO IX Do Depósito › Seção I Do Depósito Voluntário
+
+Art. 640. Sob pena de responder por perdas e danos, não poderá o depositário, sem licença expressa do depositante, servir-se da coisa depositada, nem a dar em depósito a outrem.
+
+Parágrafo único Se o depositário, devidamente autorizado, confiar a coisa em depósito a terceiro, será responsável se agiu com culpa na escolha deste. -/
 def art_640 : Art :=
   { label := "640", num := 640, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO IX Do Depósito", "Seção I Do Depósito Voluntário"],
@@ -454,6 +622,9 @@ def art_640 : Art :=
       words := "Se o depositário, devidamente autorizado, confiar a coisa em depósito a terceiro, será responsável se agiu com culpa na escolha deste.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO IX Do Depósito › Seção I Do Depósito Voluntário
+
+Art. 641. Se o depositário se tornar incapaz, a pessoa que lhe assumir a administração dos bens diligenciará imediatamente restituir a coisa depositada e, não querendo ou não podendo o depositante recebê-la, recolhê-la-á ao Depósito Público ou promoverá nomeação de outro depositário. -/
 def art_641 : Art :=
   { label := "641", num := 641, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO IX Do Depósito", "Seção I Do Depósito Voluntário"],
@@ -463,6 +634,9 @@ def art_641 : Art :=
       words := "Se o depositário se tornar incapaz, a pessoa que lhe assumir a administração dos bens diligenciará imediatamente restituir a coisa depositada e, não querendo ou não podendo o depositante recebê-la, recolhê-la-á ao Depósito Público ou promoverá nomeação de outro depositário.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO IX Do Depósito › Seção I Do Depósito Voluntário
+
+Art. 642. O depositário não responde pelos casos de força maior; mas, para que lhe valha a escusa, terá de prová-los. -/
 def art_642 : Art :=
   { label := "642", num := 642, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO IX Do Depósito", "Seção I Do Depósito Voluntário"],
@@ -472,6 +646,9 @@ def art_642 : Art :=
       words := "O depositário não responde pelos casos de força maior; mas, para que lhe valha a escusa, terá de prová-los.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO IX Do Depósito › Seção I Do Depósito Voluntário
+
+Art. 643. O depositante é obrigado a pagar ao depositário as despesas feitas com a coisa, e os prejuízos que do depósito provierem. -/
 def art_643 : Art :=
   { label := "643", num := 643, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO IX Do Depósito", "Seção I Do Depósito Voluntário"],
@@ -481,6 +658,11 @@ def art_643 : Art :=
       words := "O depositante é obrigado a pagar ao depositário as despesas feitas com a coisa, e os prejuízos que do depósito provierem.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO IX Do Depósito › Seção I Do Depósito Voluntário
+
+Art. 644. O depositário poderá reter o depósito até que se lhe pague a retribuição devida, o líquido valor das despesas, ou dos prejuízos a que se refere o artigo anterior, provando imediatamente esses prejuízos ou essas despesas.
+
+Parágrafo único Se essas dívidas, despesas ou prejuízos não forem provados suficientemente, ou forem ilíquidos, o depositário poderá exigir caução idônea do depositante ou, na falta desta, a remoção da coisa para o Depósito Público, até que se liquidem. -/
 def art_644 : Art :=
   { label := "644", num := 644, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO IX Do Depósito", "Seção I Do Depósito Voluntário"],
@@ -493,6 +675,9 @@ def art_644 : Art :=
       words := "Se essas dívidas, despesas ou prejuízos não forem provados suficientemente, ou forem ilíquidos, o depositário poderá exigir caução idônea do depositante ou, na falta desta, a remoção da coisa para o Depósito Público, até que se liquidem.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO IX Do Depósito › Seção I Do Depósito Voluntário
+
+Art. 645. O depósito de coisas fungíveis, em que o depositário se obrigue a restituir objetos do mesmo gênero, qualidade e quantidade, regular-se-á pelo disposto acerca do mútuo. -/
 def art_645 : Art :=
   { label := "645", num := 645, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO IX Do Depósito", "Seção I Do Depósito Voluntário"],
@@ -502,6 +687,9 @@ def art_645 : Art :=
       words := "O depósito de coisas fungíveis, em que o depositário se obrigue a restituir objetos do mesmo gênero, qualidade e quantidade, regular-se-á pelo disposto acerca do mútuo.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO IX Do Depósito › Seção I Do Depósito Voluntário
+
+Art. 646. O depósito voluntário provar-se-á por escrito. -/
 def art_646 : Art :=
   { label := "646", num := 646, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO IX Do Depósito", "Seção I Do Depósito Voluntário"],
@@ -511,6 +699,13 @@ def art_646 : Art :=
       words := "O depósito voluntário provar-se-á por escrito.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO IX Do Depósito › Seção II Do Depósito Necessário
+
+Art. 647. É depósito necessário:
+
+I - o que se faz em desempenho de obrigação legal;
+
+II - o que se efetua por ocasião de alguma calamidade, como o incêndio, a inundação, o naufrágio ou o saque. -/
 def art_647 : Art :=
   { label := "647", num := 647, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO IX Do Depósito", "Seção II Do Depósito Necessário"],
@@ -526,6 +721,11 @@ def art_647 : Art :=
       words := "o que se efetua por ocasião de alguma calamidade, como o incêndio, a inundação, o naufrágio ou o saque.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO IX Do Depósito › Seção II Do Depósito Necessário
+
+Art. 648. O depósito a que se refere o inciso I do artigo antecedente, reger-se-á pela disposição da respectiva lei, e, no silêncio ou deficiência dela, pelas concernentes ao depósito voluntário.
+
+Parágrafo único As disposições deste artigo aplicam-se aos depósitos previstos no inciso II do artigo antecedente, podendo estes certificarem-se por qualquer meio de prova. -/
 def art_648 : Art :=
   { label := "648", num := 648, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO IX Do Depósito", "Seção II Do Depósito Necessário"],
@@ -538,6 +738,11 @@ def art_648 : Art :=
       words := "As disposições deste artigo aplicam-se aos depósitos previstos no inciso II do artigo antecedente, podendo estes certificarem-se por qualquer meio de prova.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO IX Do Depósito › Seção II Do Depósito Necessário
+
+Art. 649. Aos depósitos previstos no artigo antecedente é equiparado o das bagagens dos viajantes ou hóspedes nas hospedarias onde estiverem.
+
+Parágrafo único Os hospedeiros responderão como depositários, assim como pelos furtos e roubos que perpetrarem as pessoas empregadas ou admitidas nos seus estabelecimentos. -/
 def art_649 : Art :=
   { label := "649", num := 649, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO IX Do Depósito", "Seção II Do Depósito Necessário"],
@@ -550,6 +755,9 @@ def art_649 : Art :=
       words := "Os hospedeiros responderão como depositários, assim como pelos furtos e roubos que perpetrarem as pessoas empregadas ou admitidas nos seus estabelecimentos.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO IX Do Depósito › Seção II Do Depósito Necessário
+
+Art. 650. Cessa, nos casos do artigo antecedente, a responsabilidade dos hospedeiros, se provarem que os fatos prejudiciais aos viajantes ou hóspedes não podiam ter sido evitados. -/
 def art_650 : Art :=
   { label := "650", num := 650, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO IX Do Depósito", "Seção II Do Depósito Necessário"],
@@ -559,6 +767,9 @@ def art_650 : Art :=
       words := "Cessa, nos casos do artigo antecedente, a responsabilidade dos hospedeiros, se provarem que os fatos prejudiciais aos viajantes ou hóspedes não podiam ter sido evitados.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO IX Do Depósito › Seção II Do Depósito Necessário
+
+Art. 651. O depósito necessário não se presume gratuito. Na hipótese do art. 649, a remuneração pelo depósito está incluída no preço da hospedagem. -/
 def art_651 : Art :=
   { label := "651", num := 651, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO IX Do Depósito", "Seção II Do Depósito Necessário"],
@@ -568,6 +779,9 @@ def art_651 : Art :=
       words := "O depósito necessário não se presume gratuito. Na hipótese do art. 649, a remuneração pelo depósito está incluída no preço da hospedagem.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO IX Do Depósito › Seção II Do Depósito Necessário
+
+Art. 652. Seja o depósito voluntário ou necessário, o depositário que não o restituir quando exigido será compelido a fazê-lo mediante prisão não excedente a um ano, e ressarcir os prejuízos. -/
 def art_652 : Art :=
   { label := "652", num := 652, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO IX Do Depósito", "Seção II Do Depósito Necessário"],
@@ -577,6 +791,9 @@ def art_652 : Art :=
       words := "Seja o depósito voluntário ou necessário, o depositário que não o restituir quando exigido será compelido a fazê-lo mediante prisão não excedente a um ano, e ressarcir os prejuízos.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO X Do Mandato › Seção I Disposições Gerais
+
+Art. 653. Opera-se o mandato quando alguém recebe de outrem poderes para, em seu nome, praticar atos ou administrar interesses. A procuração é o instrumento do mandato. -/
 def art_653 : Art :=
   { label := "653", num := 653, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO X Do Mandato", "Seção I Disposições Gerais"],
@@ -586,6 +803,13 @@ def art_653 : Art :=
       words := "Opera-se o mandato quando alguém recebe de outrem poderes para, em seu nome, praticar atos ou administrar interesses. A procuração é o instrumento do mandato.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO X Do Mandato › Seção I Disposições Gerais
+
+Art. 654. Todas as pessoas capazes são aptas para dar procuração mediante instrumento particular, que valerá desde que tenha a assinatura do outorgante.
+
+§ 1 o O instrumento particular deve conter a indicação do lugar onde foi passado, a qualificação do outorgante e do outorgado, a data e o objetivo da outorga com a designação e a extensão dos poderes conferidos.
+
+§ 2 o O terceiro com quem o mandatário tratar poderá exigir que a procuração traga a firma reconhecida. -/
 def art_654 : Art :=
   { label := "654", num := 654, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO X Do Mandato", "Seção I Disposições Gerais"],
@@ -601,6 +825,9 @@ def art_654 : Art :=
       words := "O terceiro com quem o mandatário tratar poderá exigir que a procuração traga a firma reconhecida.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO X Do Mandato › Seção I Disposições Gerais
+
+Art. 655. Ainda quando se outorgue mandato por instrumento público, pode substabelecer-se mediante instrumento particular. -/
 def art_655 : Art :=
   { label := "655", num := 655, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO X Do Mandato", "Seção I Disposições Gerais"],
@@ -610,6 +837,9 @@ def art_655 : Art :=
       words := "Ainda quando se outorgue mandato por instrumento público, pode substabelecer-se mediante instrumento particular.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO X Do Mandato › Seção I Disposições Gerais
+
+Art. 656. O mandato pode ser expresso ou tácito, verbal ou escrito. -/
 def art_656 : Art :=
   { label := "656", num := 656, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO X Do Mandato", "Seção I Disposições Gerais"],
@@ -619,6 +849,9 @@ def art_656 : Art :=
       words := "O mandato pode ser expresso ou tácito, verbal ou escrito.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO X Do Mandato › Seção I Disposições Gerais
+
+Art. 657. A outorga do mandato está sujeita à forma exigida por lei para o ato a ser praticado. Não se admite mandato verbal quando o ato deva ser celebrado por escrito. -/
 def art_657 : Art :=
   { label := "657", num := 657, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO X Do Mandato", "Seção I Disposições Gerais"],
@@ -628,6 +861,11 @@ def art_657 : Art :=
       words := "A outorga do mandato está sujeita à forma exigida por lei para o ato a ser praticado. Não se admite mandato verbal quando o ato deva ser celebrado por escrito.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO X Do Mandato › Seção I Disposições Gerais
+
+Art. 658. O mandato presume-se gratuito quando não houver sido estipulada retribuição, exceto se o seu objeto corresponder ao daqueles que o mandatário trata por ofício ou profissão lucrativa.
+
+Parágrafo único Se o mandato for oneroso, caberá ao mandatário a retribuição prevista em lei ou no contrato. Sendo estes omissos, será ela determinada pelos usos do lugar, ou, na falta destes, por arbitramento. -/
 def art_658 : Art :=
   { label := "658", num := 658, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO X Do Mandato", "Seção I Disposições Gerais"],
@@ -640,6 +878,9 @@ def art_658 : Art :=
       words := "Se o mandato for oneroso, caberá ao mandatário a retribuição prevista em lei ou no contrato. Sendo estes omissos, será ela determinada pelos usos do lugar, ou, na falta destes, por arbitramento.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO X Do Mandato › Seção I Disposições Gerais
+
+Art. 659. A aceitação do mandato pode ser tácita, e resulta do começo de execução. -/
 def art_659 : Art :=
   { label := "659", num := 659, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO X Do Mandato", "Seção I Disposições Gerais"],
@@ -649,6 +890,9 @@ def art_659 : Art :=
       words := "A aceitação do mandato pode ser tácita, e resulta do começo de execução.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO X Do Mandato › Seção I Disposições Gerais
+
+Art. 660. O mandato pode ser especial a um ou mais negócios determinadamente, ou geral a todos os do mandante. -/
 def art_660 : Art :=
   { label := "660", num := 660, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO X Do Mandato", "Seção I Disposições Gerais"],
@@ -658,6 +902,13 @@ def art_660 : Art :=
       words := "O mandato pode ser especial a um ou mais negócios determinadamente, ou geral a todos os do mandante.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO X Do Mandato › Seção I Disposições Gerais
+
+Art. 661. O mandato em termos gerais só confere poderes de administração.
+
+§ 1 o Para alienar, hipotecar, transigir, ou praticar outros quaisquer atos que exorbitem da administração ordinária, depende a procuração de poderes especiais e expressos.
+
+§ 2 o O poder de transigir não importa o de firmar compromisso. -/
 def art_661 : Art :=
   { label := "661", num := 661, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO X Do Mandato", "Seção I Disposições Gerais"],
@@ -673,6 +924,11 @@ def art_661 : Art :=
       words := "O poder de transigir não importa o de firmar compromisso.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO X Do Mandato › Seção I Disposições Gerais
+
+Art. 662. Os atos praticados por quem não tenha mandato, ou o tenha sem poderes suficientes, são ineficazes em relação àquele em cujo nome foram praticados, salvo se este os ratificar.
+
+Parágrafo único A ratificação há de ser expressa, ou resultar de ato inequívoco, e retroagirá à data do ato. -/
 def art_662 : Art :=
   { label := "662", num := 662, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO X Do Mandato", "Seção I Disposições Gerais"],
@@ -685,6 +941,9 @@ def art_662 : Art :=
       words := "A ratificação há de ser expressa, ou resultar de ato inequívoco, e retroagirá à data do ato.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO X Do Mandato › Seção I Disposições Gerais
+
+Art. 663. Sempre que o mandatário estipular negócios expressamente em nome do mandante, será este o único responsável; ficará, porém, o mandatário pessoalmente obrigado, se agir no seu próprio nome, ainda que o negócio seja de conta do mandante. -/
 def art_663 : Art :=
   { label := "663", num := 663, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO X Do Mandato", "Seção I Disposições Gerais"],
@@ -694,6 +953,9 @@ def art_663 : Art :=
       words := "Sempre que o mandatário estipular negócios expressamente em nome do mandante, será este o único responsável; ficará, porém, o mandatário pessoalmente obrigado, se agir no seu próprio nome, ainda que o negócio seja de conta do mandante.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO X Do Mandato › Seção I Disposições Gerais
+
+Art. 664. O mandatário tem o direito de reter, do objeto da operação que lhe foi cometida, quanto baste para pagamento de tudo que lhe for devido em conseqüência do mandato. -/
 def art_664 : Art :=
   { label := "664", num := 664, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO X Do Mandato", "Seção I Disposições Gerais"],
@@ -703,6 +965,9 @@ def art_664 : Art :=
       words := "O mandatário tem o direito de reter, do objeto da operação que lhe foi cometida, quanto baste para pagamento de tudo que lhe for devido em conseqüência do mandato.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO X Do Mandato › Seção I Disposições Gerais
+
+Art. 665. O mandatário que exceder os poderes do mandato, ou proceder contra eles, será considerado mero gestor de negócios, enquanto o mandante lhe não ratificar os atos. -/
 def art_665 : Art :=
   { label := "665", num := 665, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO X Do Mandato", "Seção I Disposições Gerais"],
@@ -712,6 +977,9 @@ def art_665 : Art :=
       words := "O mandatário que exceder os poderes do mandato, ou proceder contra eles, será considerado mero gestor de negócios, enquanto o mandante lhe não ratificar os atos.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO X Do Mandato › Seção I Disposições Gerais
+
+Art. 666. O maior de dezesseis e menor de dezoito anos não emancipado pode ser mandatário, mas o mandante não tem ação contra ele senão de conformidade com as regras gerais, aplicáveis às obrigações contraídas por menores. -/
 def art_666 : Art :=
   { label := "666", num := 666, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO X Do Mandato", "Seção I Disposições Gerais"],
@@ -721,6 +989,17 @@ def art_666 : Art :=
       words := "O maior de dezesseis e menor de dezoito anos não emancipado pode ser mandatário, mas o mandante não tem ação contra ele senão de conformidade com as regras gerais, aplicáveis às obrigações contraídas por menores.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO X Do Mandato › Seção II Das Obrigações do Mandatário
+
+Art. 667. O mandatário é obrigado a aplicar toda sua diligência habitual na execução do mandato, e a indenizar qualquer prejuízo causado por culpa sua ou daquele a quem substabelecer, sem autorização, poderes que devia exercer pessoalmente.
+
+§ 1 o Se, não obstante proibição do mandante, o mandatário se fizer substituir na execução do mandato, responderá ao seu constituinte pelos prejuízos ocorridos sob a gerência do substituto, embora provenientes de caso fortuito, salvo provando que o caso teria sobrevindo, ainda que não tivesse havido substabelecimento.
+
+§ 2 o Havendo poderes de substabelecer, só serão imputáveis ao mandatário os danos causados pelo substabelecido, se tiver agido com culpa na escolha deste ou nas instruções dadas a ele.
+
+§ 3 o Se a proibição de substabelecer constar da procuração, os atos praticados pelo substabelecido não obrigam o mandante, salvo ratificação expressa, que retroagirá à data do ato.
+
+§ 4 o Sendo omissa a procuração quanto ao substabelecimento, o procurador será responsável se o substabelecido proceder culposamente. -/
 def art_667 : Art :=
   { label := "667", num := 667, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO X Do Mandato", "Seção II Das Obrigações do Mandatário"],
@@ -742,6 +1021,9 @@ def art_667 : Art :=
       words := "Sendo omissa a procuração quanto ao substabelecimento, o procurador será responsável se o substabelecido proceder culposamente.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO X Do Mandato › Seção II Das Obrigações do Mandatário
+
+Art. 668. O mandatário é obrigado a dar contas de sua gerência ao mandante, transferindo-lhe as vantagens provenientes do mandato, por qualquer título que seja. -/
 def art_668 : Art :=
   { label := "668", num := 668, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO X Do Mandato", "Seção II Das Obrigações do Mandatário"],
@@ -751,6 +1033,9 @@ def art_668 : Art :=
       words := "O mandatário é obrigado a dar contas de sua gerência ao mandante, transferindo-lhe as vantagens provenientes do mandato, por qualquer título que seja.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO X Do Mandato › Seção II Das Obrigações do Mandatário
+
+Art. 669. O mandatário não pode compensar os prejuízos a que deu causa com os proveitos que, por outro lado, tenha granjeado ao seu constituinte. -/
 def art_669 : Art :=
   { label := "669", num := 669, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO X Do Mandato", "Seção II Das Obrigações do Mandatário"],
@@ -760,6 +1045,9 @@ def art_669 : Art :=
       words := "O mandatário não pode compensar os prejuízos a que deu causa com os proveitos que, por outro lado, tenha granjeado ao seu constituinte.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO X Do Mandato › Seção II Das Obrigações do Mandatário
+
+Art. 670. Pelas somas que devia entregar ao mandante ou recebeu para despesa, mas empregou em proveito seu, pagará o mandatário juros, desde o momento em que abusou. -/
 def art_670 : Art :=
   { label := "670", num := 670, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO X Do Mandato", "Seção II Das Obrigações do Mandatário"],
@@ -769,6 +1057,9 @@ def art_670 : Art :=
       words := "Pelas somas que devia entregar ao mandante ou recebeu para despesa, mas empregou em proveito seu, pagará o mandatário juros, desde o momento em que abusou.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO X Do Mandato › Seção II Das Obrigações do Mandatário
+
+Art. 671. Se o mandatário, tendo fundos ou crédito do mandante, comprar, em nome próprio, algo que devera comprar para o mandante, por ter sido expressamente designado no mandato, terá este ação para obrigá-lo à entrega da coisa comprada. -/
 def art_671 : Art :=
   { label := "671", num := 671, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO X Do Mandato", "Seção II Das Obrigações do Mandatário"],
@@ -778,6 +1069,9 @@ def art_671 : Art :=
       words := "Se o mandatário, tendo fundos ou crédito do mandante, comprar, em nome próprio, algo que devera comprar para o mandante, por ter sido expressamente designado no mandato, terá este ação para obrigá-lo à entrega da coisa comprada.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO X Do Mandato › Seção II Das Obrigações do Mandatário
+
+Art. 672. Sendo dois ou mais os mandatários nomeados no mesmo instrumento, qualquer deles poderá exercer os poderes outorgados, se não forem expressamente declarados conjuntos, nem especificamente designados para atos diferentes, ou subordinados a atos sucessivos. Se os mandatários forem declarados conjuntos, não terá eficácia o ato praticado sem interferência de todos, salvo havendo ratificação, que retroagirá à data do ato. -/
 def art_672 : Art :=
   { label := "672", num := 672, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO X Do Mandato", "Seção II Das Obrigações do Mandatário"],
@@ -787,6 +1081,9 @@ def art_672 : Art :=
       words := "Sendo dois ou mais os mandatários nomeados no mesmo instrumento, qualquer deles poderá exercer os poderes outorgados, se não forem expressamente declarados conjuntos, nem especificamente designados para atos diferentes, ou subordinados a atos sucessivos. Se os mandatários forem declarados conjuntos, não terá eficácia o ato praticado sem interferência de todos, salvo havendo ratificação, que retroagirá à data do ato.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO X Do Mandato › Seção II Das Obrigações do Mandatário
+
+Art. 673. O terceiro que, depois de conhecer os poderes do mandatário, com ele celebrar negócio jurídico exorbitante do mandato, não tem ação contra o mandatário, salvo se este lhe prometeu ratificação do mandante ou se responsabilizou pessoalmente. -/
 def art_673 : Art :=
   { label := "673", num := 673, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO X Do Mandato", "Seção II Das Obrigações do Mandatário"],
@@ -796,6 +1093,9 @@ def art_673 : Art :=
       words := "O terceiro que, depois de conhecer os poderes do mandatário, com ele celebrar negócio jurídico exorbitante do mandato, não tem ação contra o mandatário, salvo se este lhe prometeu ratificação do mandante ou se responsabilizou pessoalmente.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO X Do Mandato › Seção II Das Obrigações do Mandatário
+
+Art. 674. Embora ciente da morte, interdição ou mudança de estado do mandante, deve o mandatário concluir o negócio já começado, se houver perigo na demora. -/
 def art_674 : Art :=
   { label := "674", num := 674, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO X Do Mandato", "Seção II Das Obrigações do Mandatário"],
@@ -805,6 +1105,9 @@ def art_674 : Art :=
       words := "Embora ciente da morte, interdição ou mudança de estado do mandante, deve o mandatário concluir o negócio já começado, se houver perigo na demora.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO X Do Mandato › Seção III Das Obrigações do Mandante
+
+Art. 675. O mandante é obrigado a satisfazer todas as obrigações contraídas pelo mandatário, na conformidade do mandato conferido, e adiantar a importância das despesas necessárias à execução dele, quando o mandatário lho pedir. -/
 def art_675 : Art :=
   { label := "675", num := 675, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO X Do Mandato", "Seção III Das Obrigações do Mandante"],
@@ -814,6 +1117,9 @@ def art_675 : Art :=
       words := "O mandante é obrigado a satisfazer todas as obrigações contraídas pelo mandatário, na conformidade do mandato conferido, e adiantar a importância das despesas necessárias à execução dele, quando o mandatário lho pedir.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO X Do Mandato › Seção III Das Obrigações do Mandante
+
+Art. 676. É obrigado o mandante a pagar ao mandatário a remuneração ajustada e as despesas da execução do mandato, ainda que o negócio não surta o esperado efeito, salvo tendo o mandatário culpa. -/
 def art_676 : Art :=
   { label := "676", num := 676, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO X Do Mandato", "Seção III Das Obrigações do Mandante"],
@@ -823,6 +1129,9 @@ def art_676 : Art :=
       words := "É obrigado o mandante a pagar ao mandatário a remuneração ajustada e as despesas da execução do mandato, ainda que o negócio não surta o esperado efeito, salvo tendo o mandatário culpa.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO X Do Mandato › Seção III Das Obrigações do Mandante
+
+Art. 677. As somas adiantadas pelo mandatário, para a execução do mandato, vencem juros desde a data do desembolso. -/
 def art_677 : Art :=
   { label := "677", num := 677, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO X Do Mandato", "Seção III Das Obrigações do Mandante"],
@@ -832,6 +1141,9 @@ def art_677 : Art :=
       words := "As somas adiantadas pelo mandatário, para a execução do mandato, vencem juros desde a data do desembolso.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO X Do Mandato › Seção III Das Obrigações do Mandante
+
+Art. 678. É igualmente obrigado o mandante a ressarcir ao mandatário as perdas que este sofrer com a execução do mandato, sempre que não resultem de culpa sua ou de excesso de poderes. -/
 def art_678 : Art :=
   { label := "678", num := 678, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO X Do Mandato", "Seção III Das Obrigações do Mandante"],
@@ -841,6 +1153,9 @@ def art_678 : Art :=
       words := "É igualmente obrigado o mandante a ressarcir ao mandatário as perdas que este sofrer com a execução do mandato, sempre que não resultem de culpa sua ou de excesso de poderes.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO X Do Mandato › Seção III Das Obrigações do Mandante
+
+Art. 679. Ainda que o mandatário contrarie as instruções do mandante, se não exceder os limites do mandato, ficará o mandante obrigado para com aqueles com quem o seu procurador contratou; mas terá contra este ação pelas perdas e danos resultantes da inobservância das instruções. -/
 def art_679 : Art :=
   { label := "679", num := 679, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO X Do Mandato", "Seção III Das Obrigações do Mandante"],
@@ -850,6 +1165,9 @@ def art_679 : Art :=
       words := "Ainda que o mandatário contrarie as instruções do mandante, se não exceder os limites do mandato, ficará o mandante obrigado para com aqueles com quem o seu procurador contratou; mas terá contra este ação pelas perdas e danos resultantes da inobservância das instruções.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO X Do Mandato › Seção III Das Obrigações do Mandante
+
+Art. 680. Se o mandato for outorgado por duas ou mais pessoas, e para negócio comum, cada uma ficará solidariamente responsável ao mandatário por todos os compromissos e efeitos do mandato, salvo direito regressivo, pelas quantias que pagar, contra os outros mandantes. -/
 def art_680 : Art :=
   { label := "680", num := 680, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO X Do Mandato", "Seção III Das Obrigações do Mandante"],
@@ -859,6 +1177,9 @@ def art_680 : Art :=
       words := "Se o mandato for outorgado por duas ou mais pessoas, e para negócio comum, cada uma ficará solidariamente responsável ao mandatário por todos os compromissos e efeitos do mandato, salvo direito regressivo, pelas quantias que pagar, contra os outros mandantes.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO X Do Mandato › Seção III Das Obrigações do Mandante
+
+Art. 681. O mandatário tem sobre a coisa de que tenha a posse em virtude do mandato, direito de retenção, até se reembolsar do que no desempenho do encargo despendeu. -/
 def art_681 : Art :=
   { label := "681", num := 681, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO X Do Mandato", "Seção III Das Obrigações do Mandante"],
@@ -868,6 +1189,17 @@ def art_681 : Art :=
       words := "O mandatário tem sobre a coisa de que tenha a posse em virtude do mandato, direito de retenção, até se reembolsar do que no desempenho do encargo despendeu.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO X Do Mandato › Seção IV Da Extinção do Mandato
+
+Art. 682. Cessa o mandato:
+
+I - pela revogação ou pela renúncia;
+
+II - pela morte ou interdição de uma das partes;
+
+III - pela mudança de estado que inabilite o mandante a conferir os poderes, ou o mandatário para os exercer;
+
+IV - pelo término do prazo ou pela conclusão do negócio. -/
 def art_682 : Art :=
   { label := "682", num := 682, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO X Do Mandato", "Seção IV Da Extinção do Mandato"],
@@ -889,6 +1221,9 @@ def art_682 : Art :=
       words := "pelo término do prazo ou pela conclusão do negócio.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO X Do Mandato › Seção IV Da Extinção do Mandato
+
+Art. 683. Quando o mandato contiver a cláusula de irrevogabilidade e o mandante o revogar, pagará perdas e danos. -/
 def art_683 : Art :=
   { label := "683", num := 683, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO X Do Mandato", "Seção IV Da Extinção do Mandato"],
@@ -898,6 +1233,9 @@ def art_683 : Art :=
       words := "Quando o mandato contiver a cláusula de irrevogabilidade e o mandante o revogar, pagará perdas e danos.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO X Do Mandato › Seção IV Da Extinção do Mandato
+
+Art. 684. Quando a cláusula de irrevogabilidade for condição de um negócio bilateral, ou tiver sido estipulada no exclusivo interesse do mandatário, a revogação do mandato será ineficaz. -/
 def art_684 : Art :=
   { label := "684", num := 684, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO X Do Mandato", "Seção IV Da Extinção do Mandato"],
@@ -907,6 +1245,9 @@ def art_684 : Art :=
       words := "Quando a cláusula de irrevogabilidade for condição de um negócio bilateral, ou tiver sido estipulada no exclusivo interesse do mandatário, a revogação do mandato será ineficaz.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO X Do Mandato › Seção IV Da Extinção do Mandato
+
+Art. 685. Conferido o mandato com a cláusula "em causa própria", a sua revogação não terá eficácia, nem se extinguirá pela morte de qualquer das partes, ficando o mandatário dispensado de prestar contas, e podendo transferir para si os bens móveis ou imóveis objeto do mandato, obedecidas as formalidades legais. -/
 def art_685 : Art :=
   { label := "685", num := 685, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO X Do Mandato", "Seção IV Da Extinção do Mandato"],
@@ -916,6 +1257,11 @@ def art_685 : Art :=
       words := "Conferido o mandato com a cláusula \"em causa própria\", a sua revogação não terá eficácia, nem se extinguirá pela morte de qualquer das partes, ficando o mandatário dispensado de prestar contas, e podendo transferir para si os bens móveis ou imóveis objeto do mandato, obedecidas as formalidades legais.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO X Do Mandato › Seção IV Da Extinção do Mandato
+
+Art. 686. A revogação do mandato, notificada somente ao mandatário, não se pode opor aos terceiros que, ignorando-a, de boa-fé com ele trataram; mas ficam salvas ao constituinte as ações que no caso lhe possam caber contra o procurador.
+
+Parágrafo único É irrevogável o mandato que contenha poderes de cumprimento ou confirmação de negócios encetados, aos quais se ache vinculado. -/
 def art_686 : Art :=
   { label := "686", num := 686, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO X Do Mandato", "Seção IV Da Extinção do Mandato"],
@@ -928,6 +1274,9 @@ def art_686 : Art :=
       words := "É irrevogável o mandato que contenha poderes de cumprimento ou confirmação de negócios encetados, aos quais se ache vinculado.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO X Do Mandato › Seção IV Da Extinção do Mandato
+
+Art. 687. Tanto que for comunicada ao mandatário a nomeação de outro, para o mesmo negócio, considerar-se-á revogado o mandato anterior. -/
 def art_687 : Art :=
   { label := "687", num := 687, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO X Do Mandato", "Seção IV Da Extinção do Mandato"],
@@ -937,6 +1286,9 @@ def art_687 : Art :=
       words := "Tanto que for comunicada ao mandatário a nomeação de outro, para o mesmo negócio, considerar-se-á revogado o mandato anterior.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO X Do Mandato › Seção IV Da Extinção do Mandato
+
+Art. 688. A renúncia do mandato será comunicada ao mandante, que, se for prejudicado pela sua inoportunidade, ou pela falta de tempo, a fim de prover à substituição do procurador, será indenizado pelo mandatário, salvo se este provar que não podia continuar no mandato sem prejuízo considerável, e que não lhe era dado substabelecer. -/
 def art_688 : Art :=
   { label := "688", num := 688, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO X Do Mandato", "Seção IV Da Extinção do Mandato"],
@@ -946,6 +1298,9 @@ def art_688 : Art :=
       words := "A renúncia do mandato será comunicada ao mandante, que, se for prejudicado pela sua inoportunidade, ou pela falta de tempo, a fim de prover à substituição do procurador, será indenizado pelo mandatário, salvo se este provar que não podia continuar no mandato sem prejuízo considerável, e que não lhe era dado substabelecer.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO X Do Mandato › Seção IV Da Extinção do Mandato
+
+Art. 689. São válidos, a respeito dos contratantes de boa-fé, os atos com estes ajustados em nome do mandante pelo mandatário, enquanto este ignorar a morte daquele ou a extinção do mandato, por qualquer outra causa. -/
 def art_689 : Art :=
   { label := "689", num := 689, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO X Do Mandato", "Seção IV Da Extinção do Mandato"],
@@ -955,6 +1310,9 @@ def art_689 : Art :=
       words := "São válidos, a respeito dos contratantes de boa-fé, os atos com estes ajustados em nome do mandante pelo mandatário, enquanto este ignorar a morte daquele ou a extinção do mandato, por qualquer outra causa.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO X Do Mandato › Seção IV Da Extinção do Mandato
+
+Art. 690. Se falecer o mandatário, pendente o negócio a ele cometido, os herdeiros, tendo ciência do mandato, avisarão o mandante, e providenciarão a bem dele, como as circunstâncias exigirem. -/
 def art_690 : Art :=
   { label := "690", num := 690, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO X Do Mandato", "Seção IV Da Extinção do Mandato"],
@@ -964,6 +1322,9 @@ def art_690 : Art :=
       words := "Se falecer o mandatário, pendente o negócio a ele cometido, os herdeiros, tendo ciência do mandato, avisarão o mandante, e providenciarão a bem dele, como as circunstâncias exigirem.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO X Do Mandato › Seção IV Da Extinção do Mandato
+
+Art. 691. Os herdeiros, no caso do artigo antecedente, devem limitar-se às medidas conservatórias, ou continuar os negócios pendentes que se não possam demorar sem perigo, regulando-se os seus serviços dentro desse limite, pelas mesmas normas a que os do mandatário estão sujeitos. -/
 def art_691 : Art :=
   { label := "691", num := 691, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO X Do Mandato", "Seção IV Da Extinção do Mandato"],
@@ -973,6 +1334,9 @@ def art_691 : Art :=
       words := "Os herdeiros, no caso do artigo antecedente, devem limitar-se às medidas conservatórias, ou continuar os negócios pendentes que se não possam demorar sem perigo, regulando-se os seus serviços dentro desse limite, pelas mesmas normas a que os do mandatário estão sujeitos.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO X Do Mandato › Seção V Do Mandato Judicial
+
+Art. 692. O mandato judicial fica subordinado às normas que lhe dizem respeito, constantes da legislação processual, e, supletivamente, às estabelecidas neste Código. -/
 def art_692 : Art :=
   { label := "692", num := 692, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO X Do Mandato", "Seção V Do Mandato Judicial"],
@@ -982,6 +1346,9 @@ def art_692 : Art :=
       words := "O mandato judicial fica subordinado às normas que lhe dizem respeito, constantes da legislação processual, e, supletivamente, às estabelecidas neste Código.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO XI Da Comissão
+
+Art. 693. O contrato de comissão tem por objeto a compra ou venda de bens ou a realização de mútuo ou outro negócio jurídico de crédito pelo comissário, em seu próprio nome, à conta do comitente. -/
 def art_693 : Art :=
   { label := "693", num := 693, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO XI Da Comissão"],
@@ -991,6 +1358,9 @@ def art_693 : Art :=
       words := "O contrato de comissão tem por objeto a compra ou venda de bens ou a realização de mútuo ou outro negócio jurídico de crédito pelo comissário, em seu próprio nome, à conta do comitente.",
       notes := ["Redação dada pela Lei nº 14.690, de 2023", "Vigência"] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO XI Da Comissão
+
+Art. 694. O comissário fica diretamente obrigado para com as pessoas com quem contratar, sem que estas tenham ação contra o comitente, nem este contra elas, salvo se o comissário ceder seus direitos a qualquer das partes. -/
 def art_694 : Art :=
   { label := "694", num := 694, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO XI Da Comissão"],
@@ -1000,6 +1370,11 @@ def art_694 : Art :=
       words := "O comissário fica diretamente obrigado para com as pessoas com quem contratar, sem que estas tenham ação contra o comitente, nem este contra elas, salvo se o comissário ceder seus direitos a qualquer das partes.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO XI Da Comissão
+
+Art. 695. O comissário é obrigado a agir de conformidade com as ordens e instruções do comitente, devendo, na falta destas, não podendo pedi-las a tempo, proceder segundo os usos em casos semelhantes.
+
+Parágrafo único Ter-se-ão por justificados os atos do comissário, se deles houver resultado vantagem para o comitente, e ainda no caso em que, não admitindo demora a realização do negócio, o comissário agiu de acordo com os usos. -/
 def art_695 : Art :=
   { label := "695", num := 695, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO XI Da Comissão"],
@@ -1012,6 +1387,11 @@ def art_695 : Art :=
       words := "Ter-se-ão por justificados os atos do comissário, se deles houver resultado vantagem para o comitente, e ainda no caso em que, não admitindo demora a realização do negócio, o comissário agiu de acordo com os usos.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO XI Da Comissão
+
+Art. 696. No desempenho das suas incumbências o comissário é obrigado a agir com cuidado e diligência, não só para evitar qualquer prejuízo ao comitente, mas ainda para lhe proporcionar o lucro que razoavelmente se podia esperar do negócio.
+
+Parágrafo único Responderá o comissário, salvo motivo de força maior, por qualquer prejuízo que, por ação ou omissão, ocasionar ao comitente. -/
 def art_696 : Art :=
   { label := "696", num := 696, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO XI Da Comissão"],

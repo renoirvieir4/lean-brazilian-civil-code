@@ -38,6 +38,35 @@ One more slip, "Art 1.636." without the point of "Art.", is in the Planalto comp
 listed separately. The full list, with the words, the evidence and the law that introduced each one, is below and in
 [results/faults.csv](results/faults.csv).
 
+## The reform bill, PL nº 4/2025, linted
+
+The bill that would rewrite the Code (PL nº 4/2025, as filed in the Senate on 31 January 2025: 900 articles
+rewritten, 303 added, 202 provisions revoked) was linted the way Lexifina linted a bill before Congress: its
+instructions are applied to the Code **in Lean**, and the kernel proves what the result breaks. Two readings then read
+every article it writes. **224 findings**, every one checked against the bill's own PDF and against the avulso the
+Senate published a week later ([results/bill-lint.csv](results/bill-lint.csv); details in
+[Lint of PL nº 4/2025](#lint-of-pl-nº-42025-the-reform-bill)):
+
+- **Proved in Lean (87), and one counted:** 30 articles or units whose revoked or vetoed number the bill reuses, against LC 95/1998,
+  art. 12, III, c (22 of them insurance articles that Lei 15.040/2024 revoked before the bill was filed); 11 citations
+  that would point at nothing or at law not in force once the bill is applied (art. 1.560, III cites art. 1.557,
+  which the same bill revokes); 20 articles left with a "parágrafo único" beside numbered paragraphs; 6 skipped and
+  2 repeated designations; 15 malformed designations ("Ar. 609-D."); a dotted line that keeps a unit that does not
+  exist; the 86 articles of the new Livro VI printed with no number ("Art. ."); and no "(NR)" on any of the 900
+  rewritten articles, which LC 95/1998, art. 12, III, d requires (counted in both PDFs).
+- **Read, two readings agreeing (136):** 44 wrong words, 34 punctuation slips, 25 missing or extra words, 12 misaimed
+  citations (the bill's Art. 20 sends Livro IV's new headings to "art. 1º desta Lei", which has none), 6
+  contradictions, 4 gaps and 11 other logic faults.
+- **The two published texts differ.** The avulso corrects 12 of the findings silently (it numbers Livro VI 2.027-A to
+  2.027-CH, fixes "Ar. 609-D." and three skipped or repeated designations); the other 212 are in both.
+
+## Search the Code
+
+Every article, rule, fault and proposed change is indexed and searchable, in text and in Lean:
+**[search page](https://renoirvieir4.github.io/lean-brazilian-civil-code/)** · `python3 tools/search.py usucapiao` · `#eval BrLaw.Index.search "usucapiao"` · one
+page per article in [index/artigos/](index/artigos/) ([table of contents](index/codigo-civil.md)). See
+[Search and index](#search-and-index).
+
 ## Purpose
 
 Laws are amended for decades by different hands, and their text drifts: a citation is left pointing at a revoked
@@ -96,7 +125,7 @@ python3 -c "import json; [print(r['art'], r['path'], r['what']) for r in map(jso
   if r['kind'] == 'prohibition' and 1511 <= int(r['art'].split('-')[0].replace('.', '')) <= 1783]"
 ```
 
-**Use it in Lean.** Build once (`lake build BrLaw`, about a minute and a half), then import it:
+**Use it in Lean.** Build once (`lake build BrLaw`, under two minutes), then import it:
 
 ```lean
 import BrLaw
@@ -110,6 +139,22 @@ open BrLaw
 More in [examples/Use.lean](examples/Use.lean) (`lake env lean examples/Use.lean`). To state and prove a new fact
 about the Code, write a theorem over `code` and prove it with `decide +kernel`, as `BrLaw/Checks.lean` does; to model a
 provision, follow `BrLaw/Logic/`, tying each definition to its words with `says`.
+
+**Search.** The [search page](https://renoirvieir4.github.io/lean-brazilian-civil-code/) searches every unit in the browser (accents and case ignored), by the words
+in force, the typed rules, the faults or the bill's proposed words. From the command line:
+
+```sh
+python3 tools/search.py usucapiao                         # the Code's words, accents ignored
+python3 tools/search.py companheiro --in 'heading:"LIVRO V"'
+python3 tools/search.py prohibition --field rules          # typed rules
+python3 tools/search.py convivente --field bill            # what PL nº 4/2025 would write
+python3 tools/search.py --art 1.829                        # everything about one article
+sqlite3 index/codigo-civil.sqlite "SELECT id FROM units_fts WHERE units_fts MATCH 'usucapiao'"
+```
+
+In Lean, `BrLaw.Index` ([BrLaw/Index.lean](BrLaw/Index.lean)): `search`, `searchIn`, `show!`, `cites`, `citedBy`,
+`rulesOf`, `rulesOfKind`, `faultsOf`, `billOf` (examples in [examples/Search.lean](examples/Search.lean)). Every
+article's value carries its text as a docstring, so hovering over `art_1_829` or `#print`-ing it shows the law.
 
 **Rerun it on a new version of the Code.** Fetch the compilation again and run `sh tools/build-all.sh`
 ([REPRODUCE.md](REPRODUCE.md)). Structure, references, numbering, figures and the reference faults are regenerated and
@@ -130,6 +175,12 @@ re-read.
 | `data/source2/` | the independent sources each fault was checked against: the enacted text, the amending laws, the 1916 Code |
 | `review/` | the readers' specs, inputs, encodings and logs: everything behind the rules layer and the reference census |
 | `results/` | generated lists and counts, and the build log |
+| `BrLaw/Bill/` | PL nº 4/2025: the instruction types and `amend` (Basic), the bill as data (Data), the Code as the bill would leave it (Amended), and the lint's theorems (Lint) |
+| `BrLaw/Index.lean` | search and lookup functions over the Code, its rules, faults and the bill |
+| `data/bill/` | the bill's two PDFs (as filed, and the avulso), their parse, the amended Code, the lint's data |
+| `review/bill/` | the reading lint of the bill: spec, inputs, first-reading findings, second-reading verdicts |
+| `index/` | the text index: one page per article, the table of contents, the bill's findings page, `search.jsonl`, `codigo-civil.sqlite` |
+| `docs/` | the search page (GitHub Pages) and its data |
 
 ## What was formalized
 
@@ -367,20 +418,98 @@ Proved over small models of the provisions, each tied to its words by a proved q
   estate whenever there are such goods (`caput_reading_leaves_goods_to_no_one`).
 - **Prescription (arts. 205, 206).** § n of art. 206 sets n years, for n from 1 to 5, each shorter than art. 205's ten.
 
+## Lint of PL nº 4/2025 (the reform bill)
+
+**What.** PL nº 4/2025 ("Dispõe sobre a atualização da Lei nº 10.406 ... (Código Civil)"), by Senator Rodrigo Pacheco,
+the text of the Senate's commission of jurists, filed on 31 January 2025 and still before a Senate committee in
+December 2026. Its Art. 2 quotes 1,117 articles of the Code (900 rewritten, 217 added), and 86 more for a new Livro VI
+(Do Direito Civil Digital); its Art. 20 revokes 202 provisions; 3,286 units in all. Source: the Senate's open-data API,
+two PDFs: the bill as filed ("Projeto de Lei Ordinária") and the avulso published on 7 February 2025 ("Avulso inicial
+da matéria"), both in [data/bill/](data/bill/). The lint is of the bill **as filed**, as Lexifina linted H.R. 930 as
+introduced; every finding says whether the avulso still has it. The committee report of 3 December 2026 (588 pages,
+with a substitute text) is not linted.
+
+**How.** As Lexifina did, the instructions are applied to the official text in Lean:
+
+1. `tools/bill_parse.py` reads the bill into instructions: per quoted article, its units in order, each kept (a dotted
+   line), rewritten, or revoked; and the revocations of Art. 20, XI.
+2. `BrLaw/Bill/Basic.lean` defines `amend`: the instructions merged into the Code in article order; an instruction
+   with a dotted line amends in part (units it does not mention stay), one without rewrites the article whole (LC
+   95/1998, art. 12, III, d); then the revocations. `BrLaw/Bill/Amended.lean`: `amended := amend code instrs revs`,
+   the Code as the bill would leave it, **computed by Lean**.
+3. `BrLaw/Bill/Lint/` proves, each in its own module, the exact findings of each check: every instruction against the
+   Code in force (a dotted line that finds no unit; new words for a revoked or vetoed number, LC 95/1998, art. 12, III,
+   c); every revocation (none revokes a missing or already revoked unit, none revokes a unit the bill rewrites); the
+   numbering of `amended` and of Livro VI (sequence, gaps, repeats, LC 95/1998, art. 10); the designations the bill
+   prints; and every one of the 672 citations read in the amended Code's words (`badRefs` over `amended ++ livroVI`).
+4. Reading: Claude Haiku 5.5 read every article the bill writes for faults the structure cannot show
+   ([review/bill/SPEC.md](review/bill/SPEC.md)); Claude Opus 5.5 judged each of the 273 candidates, both at extra-high
+   effort. 136 were confirmed and are listed; 137 were rejected (mostly a rule and its special exception, or Portuguese
+   that is correct as printed).
+
+**Is a finding the bill's or ours?** Checked the way the Code's faults were:
+
+- The parser was checked against a fresh reading of both PDFs that does not use it (`tools/bill_verify.py`): for all
+  1,203 articles of the filed bill, the units it read are exactly those a plain scan of the text finds. Building that
+  check found and fixed seven parser faults first (an inciso after "…; e" dropped, lettered units "IV-A" and "§ 2º-A"
+  read as IV and § 2º, a bare dotted line glued to the unit before, a "§ 1º" citation at the start of a line taken for
+  a paragraph, a dotted caput ending in ":" not recognised, the bill's "Ar. 609-D." typo); and the plain extraction of
+  the PDF was rejected for the layout one, because it reorders Art. 20.
+- Every reading finding's words occur in the filed bill as read afresh (136 of 136); every mechanical finding is
+  recomputed by the kernel.
+- The two texts were compared page against page: the avulso is re-typeset and corrects some slips (images of the
+  pages confirm it: the filed bill prints art. 1.536, VI where the avulso prints V).
+
+**Findings** ([results/bill-lint.csv](results/bill-lint.csv), [results/bill-lint.json](results/bill-lint.json), by
+article in [index/pl-4-2025.md](index/pl-4-2025.md)):
+
+| finding | evidence | count | still in the avulso |
+|---|---|---|---|
+| new words for a revoked or vetoed number (LC 95/1998, art. 12, III, c): arts. 3, I–II; 10, III; 206, § 1º, II; 757 to 801 (insurance, revoked by Lei 15.040/2024) | proved | 30 | 30 |
+| a citation that fails once the bill is applied: 9 in the bill's own words (arts. 592, II; 1.057; 1.560, III ×3; 1.781; 1.832 ×3), 2 in words it leaves (arts. 1.087, 2.029) | proved | 11 | 11 |
+| "parágrafo único" beside numbered paragraphs (the bill adds §§ and does not deal with the p.u.) | proved | 20 | 20 |
+| designation skipped (arts. 206, § 3º; 801; 1.080-A; 1.240-A ×2; 1.536) or repeated (art. 1.801, V; Livro VI) | proved | 8 | 4 |
+| designation printed in none of the Code's forms ("Ar. 609-D.", "Art. 1052-A.", "Art. 1.512–A.") | proved | 15 | 11 |
+| a dotted line keeping a unit that does not exist (art. 1.080-A, § 1º); a lone § 1º (art. 1.240-A) | proved | 2 | 2 |
+| Livro VI: 86 articles with no number | proved | 1 | corrected |
+| no "(NR)" on any rewritten article (LC 95/1998, art. 12, III, d) | counted | 1 | 1 |
+| wrong, missing or extra word; punctuation | read | 103 | 100 |
+| misaimed citation (incl. the bill's Art. 20, p.u., and art. 1.368-E citing Lei 11.105 for the insolvency law 11.101) | read | 12 | 12 |
+| contradiction (arts. 787, 831, 985, 1.795, 1.872, 2.015), gap (arts. 1.521, VII; 1.653-A; 1.783-D; 1.868), conflicting figures (1.822-A; 1.868, IV), circular (1.072, § 7º), vacuous condition (1.633), conflicting definition, other | read | 21 | 21 |
+
+## Search and index
+
+Everything above, searchable ([index/README.md](index/README.md)):
+
+- **Text.** One Markdown page per article in [index/artigos/](index/artigos/) (2,395 pages: the Code's 2,092 articles and
+  the 303 the bill would add): heading, every unit with its status and amendment notes, what it cites and what cites
+  it, its typed rules, its faults with their origin, and what PL nº 4/2025 would write there with the lint's findings.
+  A table of contents, [index/codigo-civil.md](index/codigo-civil.md), and the bill's findings page,
+  [index/pl-4-2025.md](index/pl-4-2025.md). GitHub's own search indexes them.
+- **Records.** [index/search.jsonl](index/search.jsonl): one JSON record per unit (4,783), and
+  [index/codigo-civil.sqlite](index/codigo-civil.sqlite): the same in SQLite with a full-text index (FTS5, accents
+  ignored), queried by `tools/search.py` or any SQLite client.
+- **Web.** [The search page](https://renoirvieir4.github.io/lean-brazilian-civil-code/) (GitHub Pages, `docs/`): search in the browser, linked to the article pages.
+- **Lean.** `BrLaw.Index`: search and lookup over the same data the kernel checks, and the text of every article as
+  the docstring of its value.
+
 ## Build
 
 You need Lean 4.23.0 (pinned in `lean-toolchain`) and Python 3 (standard library only).
 
 ```sh
 lake build BrLaw          # every theorem, checked by the kernel
-sh tools/build-all.sh     # regenerate everything from the source page, then build and audit
+sh tools/build-all.sh     # regenerate everything (Code, bill, index) from the sources, then build and audit
 ```
+
+The whole library, the Code, its rules, the bill's lint and the index, builds from a clean state in under two minutes
+on 24 cores, at 8.6 GB of memory at peak (the heaviest single check is the bill's 672 citations, about 40 seconds).
 
 No `sorry`, no `native_decide`, no `admit` (`tools/no_sorry.py` checks). Every data theorem is proved by
 `decide +kernel`, which the kernel checks by evaluation: most depend on no axiom at all, the rest only on `propext`.
 The model theorems use `omega` and `simp`, which use Lean's standard axioms (`propext`, `Quot.sound`,
 `Classical.choice`). `tools/axioms.lean` prints the axioms of every headline theorem; the clean build that counts,
-about a minute and a half and 6.6 GB of memory at peak, is recorded in [results/build-log.txt](results/build-log.txt).
+under two minutes and 8.6 GB of memory at peak, is recorded in [results/build-log.txt](results/build-log.txt).
 
 ## Reproduce from the official source
 
@@ -433,8 +562,13 @@ See [REPRODUCE.md](REPRODUCE.md).
   is not built.
 - **The models are small.** `BrLaw/Logic/` models a few provisions. Each model is a reading tied to the words by a
   proved quote; its theorems are proofs about the model, not about the law beyond it.
-- **Not done, queued:** linting the bill that would reform the Code (PL nº 4/2025, in the Senate) the way Lexifina
-  linted H.R. 930; a third full reading of the rules layer; tracing each fault through the full history of amending
+- **The bill lint.** It is of the bill as filed; the avulso is linted only to compare, and the committee report of
+  December 2026 is not linted. The bill's amendments to other laws (its Arts. 3 to 10) are not checked against those
+  laws. The meaning given to a unit an instruction does not mention (kept when the instruction keeps anything with a
+  dotted line, gone when it rewrites the whole article) is the drafting convention, not something the bill states;
+  the 321 units concerned are listed in `data/bill/lint.json`. The reading lint found what two readers agreed on; it is
+  not a complete review of a 269-page bill.
+- **Not done, queued:** a third full reading of the rules layer; linting the committee's substitute text; tracing each fault through the full history of amending
   laws beyond the compilation's notes; the same work for the Code of Civil Procedure and the Constitution.
 
 ## Em português

@@ -4,6 +4,9 @@ import BrLaw.Kernel.Basic
 
 namespace BrLaw.Code
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO II Do Direito Patrimonial › SUBTÍTULO I Do Regime de Bens entre os Cônjuges › CAPÍTULO III Do Regime de Comunhão Parcial
+
+Art. 1.658. No regime de comunhão parcial, comunicam-se os bens que sobrevierem ao casal, na constância do casamento, com as exceções dos artigos seguintes. -/
 def art_1_658 : Art :=
   { label := "1.658", num := 1658, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO II Do Direito Patrimonial", "SUBTÍTULO I Do Regime de Bens entre os Cônjuges", "CAPÍTULO III Do Regime de Comunhão Parcial"],
@@ -13,6 +16,23 @@ def art_1_658 : Art :=
       words := "No regime de comunhão parcial, comunicam-se os bens que sobrevierem ao casal, na constância do casamento, com as exceções dos artigos seguintes.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO II Do Direito Patrimonial › SUBTÍTULO I Do Regime de Bens entre os Cônjuges › CAPÍTULO III Do Regime de Comunhão Parcial
+
+Art. 1.659. Excluem-se da comunhão:
+
+I - os bens que cada cônjuge possuir ao casar, e os que lhe sobrevierem, na constância do casamento, por doação ou sucessão, e os sub-rogados em seu lugar;
+
+II - os bens adquiridos com valores exclusivamente pertencentes a um dos cônjuges em sub-rogação dos bens particulares;
+
+III - as obrigações anteriores ao casamento;
+
+IV - as obrigações provenientes de atos ilícitos, salvo reversão em proveito do casal;
+
+V - os bens de uso pessoal, os livros e instrumentos de profissão;
+
+VI - os proventos do trabalho pessoal de cada cônjuge;
+
+VII - as pensões, meios-soldos, montepios e outras rendas semelhantes. -/
 def art_1_659 : Art :=
   { label := "1.659", num := 1659, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO II Do Direito Patrimonial", "SUBTÍTULO I Do Regime de Bens entre os Cônjuges", "CAPÍTULO III Do Regime de Comunhão Parcial"],
@@ -43,6 +63,19 @@ def art_1_659 : Art :=
       words := "as pensões, meios-soldos, montepios e outras rendas semelhantes.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO II Do Direito Patrimonial › SUBTÍTULO I Do Regime de Bens entre os Cônjuges › CAPÍTULO III Do Regime de Comunhão Parcial
+
+Art. 1.660. Entram na comunhão:
+
+I - os bens adquiridos na constância do casamento por título oneroso, ainda que só em nome de um dos cônjuges;
+
+II - os bens adquiridos por fato eventual, com ou sem o concurso de trabalho ou despesa anterior;
+
+III - os bens adquiridos por doação, herança ou legado, em favor de ambos os cônjuges;
+
+IV - as benfeitorias em bens particulares de cada cônjuge;
+
+V - os frutos dos bens comuns, ou dos particulares de cada cônjuge, percebidos na constância do casamento, ou pendentes ao tempo de cessar a comunhão. -/
 def art_1_660 : Art :=
   { label := "1.660", num := 1660, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO II Do Direito Patrimonial", "SUBTÍTULO I Do Regime de Bens entre os Cônjuges", "CAPÍTULO III Do Regime de Comunhão Parcial"],
@@ -67,6 +100,9 @@ def art_1_660 : Art :=
       words := "os frutos dos bens comuns, ou dos particulares de cada cônjuge, percebidos na constância do casamento, ou pendentes ao tempo de cessar a comunhão.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO II Do Direito Patrimonial › SUBTÍTULO I Do Regime de Bens entre os Cônjuges › CAPÍTULO III Do Regime de Comunhão Parcial
+
+Art. 1.661. São incomunicáveis os bens cuja aquisição tiver por título uma causa anterior ao casamento. -/
 def art_1_661 : Art :=
   { label := "1.661", num := 1661, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO II Do Direito Patrimonial", "SUBTÍTULO I Do Regime de Bens entre os Cônjuges", "CAPÍTULO III Do Regime de Comunhão Parcial"],
@@ -76,6 +112,9 @@ def art_1_661 : Art :=
       words := "São incomunicáveis os bens cuja aquisição tiver por título uma causa anterior ao casamento.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO II Do Direito Patrimonial › SUBTÍTULO I Do Regime de Bens entre os Cônjuges › CAPÍTULO III Do Regime de Comunhão Parcial
+
+Art. 1.662. No regime da comunhão parcial, presumem-se adquiridos na constância do casamento os bens móveis, quando não se provar que o foram em data anterior. -/
 def art_1_662 : Art :=
   { label := "1.662", num := 1662, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO II Do Direito Patrimonial", "SUBTÍTULO I Do Regime de Bens entre os Cônjuges", "CAPÍTULO III Do Regime de Comunhão Parcial"],
@@ -85,6 +124,15 @@ def art_1_662 : Art :=
       words := "No regime da comunhão parcial, presumem-se adquiridos na constância do casamento os bens móveis, quando não se provar que o foram em data anterior.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO II Do Direito Patrimonial › SUBTÍTULO I Do Regime de Bens entre os Cônjuges › CAPÍTULO III Do Regime de Comunhão Parcial
+
+Art. 1.663. A administração do patrimônio comum compete a qualquer dos cônjuges.
+
+§ 1 o As dívidas contraídas no exercício da administração obrigam os bens comuns e particulares do cônjuge que os administra, e os do outro na razão do proveito que houver auferido.
+
+§ 2 o A anuência de ambos os cônjuges é necessária para os atos, a título gratuito, que impliquem cessão do uso ou gozo dos bens comuns.
+
+§ 3 o Em caso de malversação dos bens, o juiz poderá atribuir a administração a apenas um dos cônjuges. -/
 def art_1_663 : Art :=
   { label := "1.663", num := 1663, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO II Do Direito Patrimonial", "SUBTÍTULO I Do Regime de Bens entre os Cônjuges", "CAPÍTULO III Do Regime de Comunhão Parcial"],
@@ -103,6 +151,9 @@ def art_1_663 : Art :=
       words := "Em caso de malversação dos bens, o juiz poderá atribuir a administração a apenas um dos cônjuges.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO II Do Direito Patrimonial › SUBTÍTULO I Do Regime de Bens entre os Cônjuges › CAPÍTULO III Do Regime de Comunhão Parcial
+
+Art. 1.664. Os bens da comunhão respondem pelas obrigações contraídas pelo marido ou pela mulher para atender aos encargos da família, às despesas de administração e às decorrentes de imposição legal. -/
 def art_1_664 : Art :=
   { label := "1.664", num := 1664, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO II Do Direito Patrimonial", "SUBTÍTULO I Do Regime de Bens entre os Cônjuges", "CAPÍTULO III Do Regime de Comunhão Parcial"],
@@ -112,6 +163,9 @@ def art_1_664 : Art :=
       words := "Os bens da comunhão respondem pelas obrigações contraídas pelo marido ou pela mulher para atender aos encargos da família, às despesas de administração e às decorrentes de imposição legal.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO II Do Direito Patrimonial › SUBTÍTULO I Do Regime de Bens entre os Cônjuges › CAPÍTULO III Do Regime de Comunhão Parcial
+
+Art. 1.665. A administração e a disposição dos bens constitutivos do patrimônio particular competem ao cônjuge proprietário, salvo convenção diversa em pacto antenupcial. -/
 def art_1_665 : Art :=
   { label := "1.665", num := 1665, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO II Do Direito Patrimonial", "SUBTÍTULO I Do Regime de Bens entre os Cônjuges", "CAPÍTULO III Do Regime de Comunhão Parcial"],
@@ -121,6 +175,9 @@ def art_1_665 : Art :=
       words := "A administração e a disposição dos bens constitutivos do patrimônio particular competem ao cônjuge proprietário, salvo convenção diversa em pacto antenupcial.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO II Do Direito Patrimonial › SUBTÍTULO I Do Regime de Bens entre os Cônjuges › CAPÍTULO III Do Regime de Comunhão Parcial
+
+Art. 1.666. As dívidas, contraídas por qualquer dos cônjuges na administração de seus bens particulares e em benefício destes, não obrigam os bens comuns. -/
 def art_1_666 : Art :=
   { label := "1.666", num := 1666, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO II Do Direito Patrimonial", "SUBTÍTULO I Do Regime de Bens entre os Cônjuges", "CAPÍTULO III Do Regime de Comunhão Parcial"],
@@ -130,6 +187,9 @@ def art_1_666 : Art :=
       words := "As dívidas, contraídas por qualquer dos cônjuges na administração de seus bens particulares e em benefício destes, não obrigam os bens comuns.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO II Do Direito Patrimonial › SUBTÍTULO I Do Regime de Bens entre os Cônjuges › CAPÍTULO IV Do Regime de Comunhão Universal
+
+Art. 1.667. O regime de comunhão universal importa a comunicação de todos os bens presentes e futuros dos cônjuges e suas dívidas passivas, com as exceções do artigo seguinte. -/
 def art_1_667 : Art :=
   { label := "1.667", num := 1667, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO II Do Direito Patrimonial", "SUBTÍTULO I Do Regime de Bens entre os Cônjuges", "CAPÍTULO IV Do Regime de Comunhão Universal"],
@@ -139,6 +199,19 @@ def art_1_667 : Art :=
       words := "O regime de comunhão universal importa a comunicação de todos os bens presentes e futuros dos cônjuges e suas dívidas passivas, com as exceções do artigo seguinte.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO II Do Direito Patrimonial › SUBTÍTULO I Do Regime de Bens entre os Cônjuges › CAPÍTULO IV Do Regime de Comunhão Universal
+
+Art. 1.668. São excluídos da comunhão:
+
+I - os bens doados ou herdados com a cláusula de incomunicabilidade e os sub-rogados em seu lugar;
+
+II - os bens gravados de fideicomisso e o direito do herdeiro fideicomissário, antes de realizada a condição suspensiva;
+
+III - as dívidas anteriores ao casamento, salvo se provierem de despesas com seus aprestos, ou reverterem em proveito comum;
+
+IV - as doações antenupciais feitas por um dos cônjuges ao outro com a cláusula de incomunicabilidade;
+
+V - Os bens referidos nos incisos V a VII do art. 1.659. -/
 def art_1_668 : Art :=
   { label := "1.668", num := 1668, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO II Do Direito Patrimonial", "SUBTÍTULO I Do Regime de Bens entre os Cônjuges", "CAPÍTULO IV Do Regime de Comunhão Universal"],
@@ -163,6 +236,9 @@ def art_1_668 : Art :=
       words := "Os bens referidos nos incisos V a VII do art. 1.659.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO II Do Direito Patrimonial › SUBTÍTULO I Do Regime de Bens entre os Cônjuges › CAPÍTULO IV Do Regime de Comunhão Universal
+
+Art. 1.669. A incomunicabilidade dos bens enumerados no artigo antecedente não se estende aos frutos, quando se percebam ou vençam durante o casamento. -/
 def art_1_669 : Art :=
   { label := "1.669", num := 1669, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO II Do Direito Patrimonial", "SUBTÍTULO I Do Regime de Bens entre os Cônjuges", "CAPÍTULO IV Do Regime de Comunhão Universal"],
@@ -172,6 +248,9 @@ def art_1_669 : Art :=
       words := "A incomunicabilidade dos bens enumerados no artigo antecedente não se estende aos frutos, quando se percebam ou vençam durante o casamento.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO II Do Direito Patrimonial › SUBTÍTULO I Do Regime de Bens entre os Cônjuges › CAPÍTULO IV Do Regime de Comunhão Universal
+
+Art. 1.670. Aplica-se ao regime da comunhão universal o disposto no Capítulo antecedente, quanto à administração dos bens. -/
 def art_1_670 : Art :=
   { label := "1.670", num := 1670, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO II Do Direito Patrimonial", "SUBTÍTULO I Do Regime de Bens entre os Cônjuges", "CAPÍTULO IV Do Regime de Comunhão Universal"],
@@ -181,6 +260,9 @@ def art_1_670 : Art :=
       words := "Aplica-se ao regime da comunhão universal o disposto no Capítulo antecedente, quanto à administração dos bens.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO II Do Direito Patrimonial › SUBTÍTULO I Do Regime de Bens entre os Cônjuges › CAPÍTULO IV Do Regime de Comunhão Universal
+
+Art. 1.671. Extinta a comunhão, e efetuada a divisão do ativo e do passivo, cessará a responsabilidade de cada um dos cônjuges para com os credores do outro. -/
 def art_1_671 : Art :=
   { label := "1.671", num := 1671, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO II Do Direito Patrimonial", "SUBTÍTULO I Do Regime de Bens entre os Cônjuges", "CAPÍTULO IV Do Regime de Comunhão Universal"],
@@ -190,6 +272,9 @@ def art_1_671 : Art :=
       words := "Extinta a comunhão, e efetuada a divisão do ativo e do passivo, cessará a responsabilidade de cada um dos cônjuges para com os credores do outro.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO II Do Direito Patrimonial › SUBTÍTULO I Do Regime de Bens entre os Cônjuges › CAPÍTULO V Do Regime de Participação Final nos Aqüestos
+
+Art. 1.672. No regime de participação final nos aqüestos, cada cônjuge possui patrimônio próprio, consoante disposto no artigo seguinte, e lhe cabe, à época da dissolução da sociedade conjugal, direito à metade dos bens adquiridos pelo casal, a título oneroso, na constância do casamento. -/
 def art_1_672 : Art :=
   { label := "1.672", num := 1672, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO II Do Direito Patrimonial", "SUBTÍTULO I Do Regime de Bens entre os Cônjuges", "CAPÍTULO V Do Regime de Participação Final nos Aqüestos"],
@@ -199,6 +284,11 @@ def art_1_672 : Art :=
       words := "No regime de participação final nos aqüestos, cada cônjuge possui patrimônio próprio, consoante disposto no artigo seguinte, e lhe cabe, à época da dissolução da sociedade conjugal, direito à metade dos bens adquiridos pelo casal, a título oneroso, na constância do casamento.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO II Do Direito Patrimonial › SUBTÍTULO I Do Regime de Bens entre os Cônjuges › CAPÍTULO V Do Regime de Participação Final nos Aqüestos
+
+Art. 1.673. Integram o patrimônio próprio os bens que cada cônjuge possuía ao casar e os por ele adquiridos, a qualquer título, na constância do casamento.
+
+Parágrafo único A administração desses bens é exclusiva de cada cônjuge, que os poderá livremente alienar, se forem móveis. -/
 def art_1_673 : Art :=
   { label := "1.673", num := 1673, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO II Do Direito Patrimonial", "SUBTÍTULO I Do Regime de Bens entre os Cônjuges", "CAPÍTULO V Do Regime de Participação Final nos Aqüestos"],
@@ -211,6 +301,17 @@ def art_1_673 : Art :=
       words := "A administração desses bens é exclusiva de cada cônjuge, que os poderá livremente alienar, se forem móveis.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO II Do Direito Patrimonial › SUBTÍTULO I Do Regime de Bens entre os Cônjuges › CAPÍTULO V Do Regime de Participação Final nos Aqüestos
+
+Art. 1.674. Sobrevindo a dissolução da sociedade conjugal, apurar-se-á o montante dos aqüestos, excluindo-se da soma dos patrimônios próprios:
+
+I - os bens anteriores ao casamento e os que em seu lugar se sub-rogaram;
+
+II - os que sobrevieram a cada cônjuge por sucessão ou liberalidade;
+
+III - as dívidas relativas a esses bens.
+
+Parágrafo único Salvo prova em contrário, presumem-se adquiridos durante o casamento os bens móveis. -/
 def art_1_674 : Art :=
   { label := "1.674", num := 1674, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO II Do Direito Patrimonial", "SUBTÍTULO I Do Regime de Bens entre os Cônjuges", "CAPÍTULO V Do Regime de Participação Final nos Aqüestos"],
@@ -232,6 +333,9 @@ def art_1_674 : Art :=
       words := "Salvo prova em contrário, presumem-se adquiridos durante o casamento os bens móveis.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO II Do Direito Patrimonial › SUBTÍTULO I Do Regime de Bens entre os Cônjuges › CAPÍTULO V Do Regime de Participação Final nos Aqüestos
+
+Art. 1.675. Ao determinar-se o montante dos aqüestos, computar-se-á o valor das doações feitas por um dos cônjuges, sem a necessária autorização do outro; nesse caso, o bem poderá ser reivindicado pelo cônjuge prejudicado ou por seus herdeiros, ou declarado no monte partilhável, por valor equivalente ao da época da dissolução. -/
 def art_1_675 : Art :=
   { label := "1.675", num := 1675, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO II Do Direito Patrimonial", "SUBTÍTULO I Do Regime de Bens entre os Cônjuges", "CAPÍTULO V Do Regime de Participação Final nos Aqüestos"],
@@ -241,6 +345,9 @@ def art_1_675 : Art :=
       words := "Ao determinar-se o montante dos aqüestos, computar-se-á o valor das doações feitas por um dos cônjuges, sem a necessária autorização do outro; nesse caso, o bem poderá ser reivindicado pelo cônjuge prejudicado ou por seus herdeiros, ou declarado no monte partilhável, por valor equivalente ao da época da dissolução.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO II Do Direito Patrimonial › SUBTÍTULO I Do Regime de Bens entre os Cônjuges › CAPÍTULO V Do Regime de Participação Final nos Aqüestos
+
+Art. 1.676. Incorpora-se ao monte o valor dos bens alienados em detrimento da meação, se não houver preferência do cônjuge lesado, ou de seus herdeiros, de os reivindicar. -/
 def art_1_676 : Art :=
   { label := "1.676", num := 1676, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO II Do Direito Patrimonial", "SUBTÍTULO I Do Regime de Bens entre os Cônjuges", "CAPÍTULO V Do Regime de Participação Final nos Aqüestos"],
@@ -250,6 +357,9 @@ def art_1_676 : Art :=
       words := "Incorpora-se ao monte o valor dos bens alienados em detrimento da meação, se não houver preferência do cônjuge lesado, ou de seus herdeiros, de os reivindicar.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO II Do Direito Patrimonial › SUBTÍTULO I Do Regime de Bens entre os Cônjuges › CAPÍTULO V Do Regime de Participação Final nos Aqüestos
+
+Art. 1.677. Pelas dívidas posteriores ao casamento, contraídas por um dos cônjuges, somente este responderá, salvo prova de terem revertido, parcial ou totalmente, em benefício do outro. -/
 def art_1_677 : Art :=
   { label := "1.677", num := 1677, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO II Do Direito Patrimonial", "SUBTÍTULO I Do Regime de Bens entre os Cônjuges", "CAPÍTULO V Do Regime de Participação Final nos Aqüestos"],
@@ -259,6 +369,9 @@ def art_1_677 : Art :=
       words := "Pelas dívidas posteriores ao casamento, contraídas por um dos cônjuges, somente este responderá, salvo prova de terem revertido, parcial ou totalmente, em benefício do outro.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO II Do Direito Patrimonial › SUBTÍTULO I Do Regime de Bens entre os Cônjuges › CAPÍTULO V Do Regime de Participação Final nos Aqüestos
+
+Art. 1.678. Se um dos cônjuges solveu uma dívida do outro com bens do seu patrimônio, o valor do pagamento deve ser atualizado e imputado, na data da dissolução, à meação do outro cônjuge. -/
 def art_1_678 : Art :=
   { label := "1.678", num := 1678, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO II Do Direito Patrimonial", "SUBTÍTULO I Do Regime de Bens entre os Cônjuges", "CAPÍTULO V Do Regime de Participação Final nos Aqüestos"],
@@ -268,6 +381,9 @@ def art_1_678 : Art :=
       words := "Se um dos cônjuges solveu uma dívida do outro com bens do seu patrimônio, o valor do pagamento deve ser atualizado e imputado, na data da dissolução, à meação do outro cônjuge.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO II Do Direito Patrimonial › SUBTÍTULO I Do Regime de Bens entre os Cônjuges › CAPÍTULO V Do Regime de Participação Final nos Aqüestos
+
+Art. 1.679. No caso de bens adquiridos pelo trabalho conjunto, terá cada um dos cônjuges uma quota igual no condomínio ou no crédito por aquele modo estabelecido. -/
 def art_1_679 : Art :=
   { label := "1.679", num := 1679, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO II Do Direito Patrimonial", "SUBTÍTULO I Do Regime de Bens entre os Cônjuges", "CAPÍTULO V Do Regime de Participação Final nos Aqüestos"],
@@ -277,6 +393,9 @@ def art_1_679 : Art :=
       words := "No caso de bens adquiridos pelo trabalho conjunto, terá cada um dos cônjuges uma quota igual no condomínio ou no crédito por aquele modo estabelecido.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO II Do Direito Patrimonial › SUBTÍTULO I Do Regime de Bens entre os Cônjuges › CAPÍTULO V Do Regime de Participação Final nos Aqüestos
+
+Art. 1.680. As coisas móveis, em face de terceiros, presumem-se do domínio do cônjuge devedor, salvo se o bem for de uso pessoal do outro. -/
 def art_1_680 : Art :=
   { label := "1.680", num := 1680, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO II Do Direito Patrimonial", "SUBTÍTULO I Do Regime de Bens entre os Cônjuges", "CAPÍTULO V Do Regime de Participação Final nos Aqüestos"],
@@ -286,6 +405,11 @@ def art_1_680 : Art :=
       words := "As coisas móveis, em face de terceiros, presumem-se do domínio do cônjuge devedor, salvo se o bem for de uso pessoal do outro.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO II Do Direito Patrimonial › SUBTÍTULO I Do Regime de Bens entre os Cônjuges › CAPÍTULO V Do Regime de Participação Final nos Aqüestos
+
+Art. 1.681. Os bens imóveis são de propriedade do cônjuge cujo nome constar no registro.
+
+Parágrafo único Impugnada a titularidade, caberá ao cônjuge proprietário provar a aquisição regular dos bens. -/
 def art_1_681 : Art :=
   { label := "1.681", num := 1681, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO II Do Direito Patrimonial", "SUBTÍTULO I Do Regime de Bens entre os Cônjuges", "CAPÍTULO V Do Regime de Participação Final nos Aqüestos"],
@@ -298,6 +422,9 @@ def art_1_681 : Art :=
       words := "Impugnada a titularidade, caberá ao cônjuge proprietário provar a aquisição regular dos bens.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO II Do Direito Patrimonial › SUBTÍTULO I Do Regime de Bens entre os Cônjuges › CAPÍTULO V Do Regime de Participação Final nos Aqüestos
+
+Art. 1.682. O direito à meação não é renunciável, cessível ou penhorável na vigência do regime matrimonial. -/
 def art_1_682 : Art :=
   { label := "1.682", num := 1682, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO II Do Direito Patrimonial", "SUBTÍTULO I Do Regime de Bens entre os Cônjuges", "CAPÍTULO V Do Regime de Participação Final nos Aqüestos"],
@@ -307,6 +434,9 @@ def art_1_682 : Art :=
       words := "O direito à meação não é renunciável, cessível ou penhorável na vigência do regime matrimonial.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO II Do Direito Patrimonial › SUBTÍTULO I Do Regime de Bens entre os Cônjuges › CAPÍTULO V Do Regime de Participação Final nos Aqüestos
+
+Art. 1.683. Na dissolução do regime de bens por separação judicial ou por divórcio, verificar-se-á o montante dos aqüestos à data em que cessou a convivência. -/
 def art_1_683 : Art :=
   { label := "1.683", num := 1683, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO II Do Direito Patrimonial", "SUBTÍTULO I Do Regime de Bens entre os Cônjuges", "CAPÍTULO V Do Regime de Participação Final nos Aqüestos"],
@@ -316,6 +446,11 @@ def art_1_683 : Art :=
       words := "Na dissolução do regime de bens por separação judicial ou por divórcio, verificar-se-á o montante dos aqüestos à data em que cessou a convivência.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO II Do Direito Patrimonial › SUBTÍTULO I Do Regime de Bens entre os Cônjuges › CAPÍTULO V Do Regime de Participação Final nos Aqüestos
+
+Art. 1.684. Se não for possível nem conveniente a divisão de todos os bens em natureza, calcular-se-á o valor de alguns ou de todos para reposição em dinheiro ao cônjuge não-proprietário.
+
+Parágrafo único Não se podendo realizar a reposição em dinheiro, serão avaliados e, mediante autorização judicial, alienados tantos bens quantos bastarem. -/
 def art_1_684 : Art :=
   { label := "1.684", num := 1684, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO II Do Direito Patrimonial", "SUBTÍTULO I Do Regime de Bens entre os Cônjuges", "CAPÍTULO V Do Regime de Participação Final nos Aqüestos"],
@@ -328,6 +463,9 @@ def art_1_684 : Art :=
       words := "Não se podendo realizar a reposição em dinheiro, serão avaliados e, mediante autorização judicial, alienados tantos bens quantos bastarem.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO II Do Direito Patrimonial › SUBTÍTULO I Do Regime de Bens entre os Cônjuges › CAPÍTULO V Do Regime de Participação Final nos Aqüestos
+
+Art. 1.685. Na dissolução da sociedade conjugal por morte, verificar-se-á a meação do cônjuge sobrevivente de conformidade com os artigos antecedentes, deferindo-se a herança aos herdeiros na forma estabelecida neste Código. -/
 def art_1_685 : Art :=
   { label := "1.685", num := 1685, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO II Do Direito Patrimonial", "SUBTÍTULO I Do Regime de Bens entre os Cônjuges", "CAPÍTULO V Do Regime de Participação Final nos Aqüestos"],
@@ -337,6 +475,9 @@ def art_1_685 : Art :=
       words := "Na dissolução da sociedade conjugal por morte, verificar-se-á a meação do cônjuge sobrevivente de conformidade com os artigos antecedentes, deferindo-se a herança aos herdeiros na forma estabelecida neste Código.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO II Do Direito Patrimonial › SUBTÍTULO I Do Regime de Bens entre os Cônjuges › CAPÍTULO V Do Regime de Participação Final nos Aqüestos
+
+Art. 1.686. As dívidas de um dos cônjuges, quando superiores à sua meação, não obrigam ao outro, ou a seus herdeiros. -/
 def art_1_686 : Art :=
   { label := "1.686", num := 1686, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO II Do Direito Patrimonial", "SUBTÍTULO I Do Regime de Bens entre os Cônjuges", "CAPÍTULO V Do Regime de Participação Final nos Aqüestos"],
@@ -346,6 +487,9 @@ def art_1_686 : Art :=
       words := "As dívidas de um dos cônjuges, quando superiores à sua meação, não obrigam ao outro, ou a seus herdeiros.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO II Do Direito Patrimonial › SUBTÍTULO I Do Regime de Bens entre os Cônjuges › CAPÍTULO VI Do Regime de Separação de Bens
+
+Art. 1.687. Estipulada a separação de bens, estes permanecerão sob a administração exclusiva de cada um dos cônjuges, que os poderá livremente alienar ou gravar de ônus real. -/
 def art_1_687 : Art :=
   { label := "1.687", num := 1687, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO II Do Direito Patrimonial", "SUBTÍTULO I Do Regime de Bens entre os Cônjuges", "CAPÍTULO VI Do Regime de Separação de Bens"],
@@ -355,6 +499,9 @@ def art_1_687 : Art :=
       words := "Estipulada a separação de bens, estes permanecerão sob a administração exclusiva de cada um dos cônjuges, que os poderá livremente alienar ou gravar de ônus real.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO II Do Direito Patrimonial › SUBTÍTULO I Do Regime de Bens entre os Cônjuges › CAPÍTULO VI Do Regime de Separação de Bens
+
+Art. 1.688. Ambos os cônjuges são obrigados a contribuir para as despesas do casal na proporção dos rendimentos de seu trabalho e de seus bens, salvo estipulação em contrário no pacto antenupcial. -/
 def art_1_688 : Art :=
   { label := "1.688", num := 1688, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO II Do Direito Patrimonial", "SUBTÍTULO I Do Regime de Bens entre os Cônjuges", "CAPÍTULO VI Do Regime de Separação de Bens"],
@@ -364,6 +511,13 @@ def art_1_688 : Art :=
       words := "Ambos os cônjuges são obrigados a contribuir para as despesas do casal na proporção dos rendimentos de seu trabalho e de seus bens, salvo estipulação em contrário no pacto antenupcial.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO II Do Direito Patrimonial › SUBTÍTULO II Do Usufruto e da Administração dos Bens de Filhos Menores
+
+Art. 1.689. O pai e a mãe, enquanto no exercício do poder familiar:
+
+I - são usufrutuários dos bens dos filhos;
+
+II - têm a administração dos bens dos filhos menores sob sua autoridade. -/
 def art_1_689 : Art :=
   { label := "1.689", num := 1689, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO II Do Direito Patrimonial", "SUBTÍTULO II Do Usufruto e da Administração dos Bens de Filhos Menores"],
@@ -379,6 +533,11 @@ def art_1_689 : Art :=
       words := "têm a administração dos bens dos filhos menores sob sua autoridade.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO II Do Direito Patrimonial › SUBTÍTULO II Do Usufruto e da Administração dos Bens de Filhos Menores
+
+Art. 1.690. Compete aos pais, e na falta de um deles ao outro, com exclusividade, representar os filhos menores de dezesseis anos, bem como assisti-los até completarem a maioridade ou serem emancipados.
+
+Parágrafo único Os pais devem decidir em comum as questões relativas aos filhos e a seus bens; havendo divergência, poderá qualquer deles recorrer ao juiz para a solução necessária. -/
 def art_1_690 : Art :=
   { label := "1.690", num := 1690, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO II Do Direito Patrimonial", "SUBTÍTULO II Do Usufruto e da Administração dos Bens de Filhos Menores"],
@@ -391,6 +550,17 @@ def art_1_690 : Art :=
       words := "Os pais devem decidir em comum as questões relativas aos filhos e a seus bens; havendo divergência, poderá qualquer deles recorrer ao juiz para a solução necessária.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO II Do Direito Patrimonial › SUBTÍTULO II Do Usufruto e da Administração dos Bens de Filhos Menores
+
+Art. 1.691. Não podem os pais alienar, ou gravar de ônus real os imóveis dos filhos, nem contrair, em nome deles, obrigações que ultrapassem os limites da simples administração, salvo por necessidade ou evidente interesse da prole, mediante prévia autorização do juiz.
+
+Parágrafo único Podem pleitear a declaração de nulidade dos atos previstos neste artigo:
+
+I - os filhos;
+
+II - os herdeiros;
+
+III - o representante legal. -/
 def art_1_691 : Art :=
   { label := "1.691", num := 1691, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO II Do Direito Patrimonial", "SUBTÍTULO II Do Usufruto e da Administração dos Bens de Filhos Menores"],
@@ -412,6 +582,9 @@ def art_1_691 : Art :=
       words := "o representante legal.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO II Do Direito Patrimonial › SUBTÍTULO II Do Usufruto e da Administração dos Bens de Filhos Menores
+
+Art. 1.692. Sempre que no exercício do poder familiar colidir o interesse dos pais com o do filho, a requerimento deste ou do Ministério Público o juiz lhe dará curador especial. -/
 def art_1_692 : Art :=
   { label := "1.692", num := 1692, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO II Do Direito Patrimonial", "SUBTÍTULO II Do Usufruto e da Administração dos Bens de Filhos Menores"],
@@ -421,6 +594,17 @@ def art_1_692 : Art :=
       words := "Sempre que no exercício do poder familiar colidir o interesse dos pais com o do filho, a requerimento deste ou do Ministério Público o juiz lhe dará curador especial.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO II Do Direito Patrimonial › SUBTÍTULO II Do Usufruto e da Administração dos Bens de Filhos Menores
+
+Art. 1.693. Excluem-se do usufruto e da administração dos pais:
+
+I - os bens adquiridos pelo filho havido fora do casamento, antes do reconhecimento;
+
+II - os valores auferidos pelo filho maior de dezesseis anos, no exercício de atividade profissional e os bens com tais recursos adquiridos;
+
+III - os bens deixados ou doados ao filho, sob a condição de não serem usufruídos, ou administrados, pelos pais;
+
+IV - os bens que aos filhos couberem na herança, quando os pais forem excluídos da sucessão. -/
 def art_1_693 : Art :=
   { label := "1.693", num := 1693, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO II Do Direito Patrimonial", "SUBTÍTULO II Do Usufruto e da Administração dos Bens de Filhos Menores"],
@@ -442,6 +626,13 @@ def art_1_693 : Art :=
       words := "os bens que aos filhos couberem na herança, quando os pais forem excluídos da sucessão.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO II Do Direito Patrimonial › SUBTÍTULO III Dos Alimentos
+
+Art. 1.694. Podem os parentes, os cônjuges ou companheiros pedir uns aos outros os alimentos de que necessitem para viver de modo compatível com a sua condição social, inclusive para atender às necessidades de sua educação.
+
+§ 1 o Os alimentos devem ser fixados na proporção das necessidades do reclamante e dos recursos da pessoa obrigada.
+
+§ 2 o Os alimentos serão apenas os indispensáveis à subsistência, quando a situação de necessidade resultar de culpa de quem os pleiteia. -/
 def art_1_694 : Art :=
   { label := "1.694", num := 1694, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO II Do Direito Patrimonial", "SUBTÍTULO III Dos Alimentos"],
@@ -457,6 +648,9 @@ def art_1_694 : Art :=
       words := "Os alimentos serão apenas os indispensáveis à subsistência, quando a situação de necessidade resultar de culpa de quem os pleiteia.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO II Do Direito Patrimonial › SUBTÍTULO III Dos Alimentos
+
+Art. 1.695. São devidos os alimentos quando quem os pretende não tem bens suficientes, nem pode prover, pelo seu trabalho, à própria mantença, e aquele, de quem se reclamam, pode fornecê-los, sem desfalque do necessário ao seu sustento. -/
 def art_1_695 : Art :=
   { label := "1.695", num := 1695, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO II Do Direito Patrimonial", "SUBTÍTULO III Dos Alimentos"],
@@ -466,6 +660,9 @@ def art_1_695 : Art :=
       words := "São devidos os alimentos quando quem os pretende não tem bens suficientes, nem pode prover, pelo seu trabalho, à própria mantença, e aquele, de quem se reclamam, pode fornecê-los, sem desfalque do necessário ao seu sustento.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO II Do Direito Patrimonial › SUBTÍTULO III Dos Alimentos
+
+Art. 1.696. O direito à prestação de alimentos é recíproco entre pais e filhos, e extensivo a todos os ascendentes, recaindo a obrigação nos mais próximos em grau, uns em falta de outros. -/
 def art_1_696 : Art :=
   { label := "1.696", num := 1696, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO II Do Direito Patrimonial", "SUBTÍTULO III Dos Alimentos"],
@@ -475,6 +672,9 @@ def art_1_696 : Art :=
       words := "O direito à prestação de alimentos é recíproco entre pais e filhos, e extensivo a todos os ascendentes, recaindo a obrigação nos mais próximos em grau, uns em falta de outros.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO II Do Direito Patrimonial › SUBTÍTULO III Dos Alimentos
+
+Art. 1.697. Na falta dos ascendentes cabe a obrigação aos descendentes, guardada a ordem de sucessão e, faltando estes, aos irmãos, assim germanos como unilaterais. -/
 def art_1_697 : Art :=
   { label := "1.697", num := 1697, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO II Do Direito Patrimonial", "SUBTÍTULO III Dos Alimentos"],
@@ -484,6 +684,9 @@ def art_1_697 : Art :=
       words := "Na falta dos ascendentes cabe a obrigação aos descendentes, guardada a ordem de sucessão e, faltando estes, aos irmãos, assim germanos como unilaterais.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO II Do Direito Patrimonial › SUBTÍTULO III Dos Alimentos
+
+Art. 1.698. Se o parente, que deve alimentos em primeiro lugar, não estiver em condições de suportar totalmente o encargo, serão chamados a concorrer os de grau imediato; sendo várias as pessoas obrigadas a prestar alimentos, todas devem concorrer na proporção dos respectivos recursos, e, intentada ação contra uma delas, poderão as demais ser chamadas a integrar a lide. -/
 def art_1_698 : Art :=
   { label := "1.698", num := 1698, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO II Do Direito Patrimonial", "SUBTÍTULO III Dos Alimentos"],
@@ -493,6 +696,9 @@ def art_1_698 : Art :=
       words := "Se o parente, que deve alimentos em primeiro lugar, não estiver em condições de suportar totalmente o encargo, serão chamados a concorrer os de grau imediato; sendo várias as pessoas obrigadas a prestar alimentos, todas devem concorrer na proporção dos respectivos recursos, e, intentada ação contra uma delas, poderão as demais ser chamadas a integrar a lide.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO II Do Direito Patrimonial › SUBTÍTULO III Dos Alimentos
+
+Art. 1.699. Se, fixados os alimentos, sobrevier mudança na situação financeira de quem os supre, ou na de quem os recebe, poderá o interessado reclamar ao juiz, conforme as circunstâncias, exoneração, redução ou majoração do encargo. -/
 def art_1_699 : Art :=
   { label := "1.699", num := 1699, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO II Do Direito Patrimonial", "SUBTÍTULO III Dos Alimentos"],
@@ -502,6 +708,9 @@ def art_1_699 : Art :=
       words := "Se, fixados os alimentos, sobrevier mudança na situação financeira de quem os supre, ou na de quem os recebe, poderá o interessado reclamar ao juiz, conforme as circunstâncias, exoneração, redução ou majoração do encargo.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO II Do Direito Patrimonial › SUBTÍTULO III Dos Alimentos
+
+Art. 1.700. A obrigação de prestar alimentos transmite-se aos herdeiros do devedor, na forma do art. 1.694. -/
 def art_1_700 : Art :=
   { label := "1.700", num := 1700, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO II Do Direito Patrimonial", "SUBTÍTULO III Dos Alimentos"],
@@ -511,6 +720,11 @@ def art_1_700 : Art :=
       words := "A obrigação de prestar alimentos transmite-se aos herdeiros do devedor, na forma do art. 1.694.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO II Do Direito Patrimonial › SUBTÍTULO III Dos Alimentos
+
+Art. 1.701. A pessoa obrigada a suprir alimentos poderá pensionar o alimentando, ou dar-lhe hospedagem e sustento, sem prejuízo do dever de prestar o necessário à sua educação, quando menor.
+
+Parágrafo único Compete ao juiz, se as circunstâncias o exigirem, fixar a forma do cumprimento da prestação. -/
 def art_1_701 : Art :=
   { label := "1.701", num := 1701, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO II Do Direito Patrimonial", "SUBTÍTULO III Dos Alimentos"],
@@ -523,6 +737,9 @@ def art_1_701 : Art :=
       words := "Compete ao juiz, se as circunstâncias o exigirem, fixar a forma do cumprimento da prestação.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO II Do Direito Patrimonial › SUBTÍTULO III Dos Alimentos
+
+Art. 1.702. Na separação judicial litigiosa, sendo um dos cônjuges inocente e desprovido de recursos, prestar-lhe-á o outro a pensão alimentícia que o juiz fixar, obedecidos os critérios estabelecidos no art. 1.694. -/
 def art_1_702 : Art :=
   { label := "1.702", num := 1702, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO II Do Direito Patrimonial", "SUBTÍTULO III Dos Alimentos"],
@@ -532,6 +749,9 @@ def art_1_702 : Art :=
       words := "Na separação judicial litigiosa, sendo um dos cônjuges inocente e desprovido de recursos, prestar-lhe-á o outro a pensão alimentícia que o juiz fixar, obedecidos os critérios estabelecidos no art. 1.694.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO II Do Direito Patrimonial › SUBTÍTULO III Dos Alimentos
+
+Art. 1.703. Para a manutenção dos filhos, os cônjuges separados judicialmente contribuirão na proporção de seus recursos. -/
 def art_1_703 : Art :=
   { label := "1.703", num := 1703, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO II Do Direito Patrimonial", "SUBTÍTULO III Dos Alimentos"],
@@ -541,6 +761,11 @@ def art_1_703 : Art :=
       words := "Para a manutenção dos filhos, os cônjuges separados judicialmente contribuirão na proporção de seus recursos.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO II Do Direito Patrimonial › SUBTÍTULO III Dos Alimentos
+
+Art. 1.704. Se um dos cônjuges separados judicialmente vier a necessitar de alimentos, será o outro obrigado a prestá-los mediante pensão a ser fixada pelo juiz, caso não tenha sido declarado culpado na ação de separação judicial.
+
+Parágrafo único Se o cônjuge declarado culpado vier a necessitar de alimentos, e não tiver parentes em condições de prestá-los, nem aptidão para o trabalho, o outro cônjuge será obrigado a assegurá-los, fixando o juiz o valor indispensável à sobrevivência. -/
 def art_1_704 : Art :=
   { label := "1.704", num := 1704, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO II Do Direito Patrimonial", "SUBTÍTULO III Dos Alimentos"],
@@ -553,6 +778,9 @@ def art_1_704 : Art :=
       words := "Se o cônjuge declarado culpado vier a necessitar de alimentos, e não tiver parentes em condições de prestá-los, nem aptidão para o trabalho, o outro cônjuge será obrigado a assegurá-los, fixando o juiz o valor indispensável à sobrevivência.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO II Do Direito Patrimonial › SUBTÍTULO III Dos Alimentos
+
+Art. 1.705. Para obter alimentos, o filho havido fora do casamento pode acionar o genitor, sendo facultado ao juiz determinar, a pedido de qualquer das partes, que a ação se processe em segredo de justiça. -/
 def art_1_705 : Art :=
   { label := "1.705", num := 1705, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO II Do Direito Patrimonial", "SUBTÍTULO III Dos Alimentos"],
@@ -562,6 +790,9 @@ def art_1_705 : Art :=
       words := "Para obter alimentos, o filho havido fora do casamento pode acionar o genitor, sendo facultado ao juiz determinar, a pedido de qualquer das partes, que a ação se processe em segredo de justiça.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO II Do Direito Patrimonial › SUBTÍTULO III Dos Alimentos
+
+Art. 1.706. Os alimentos provisionais serão fixados pelo juiz, nos termos da lei processual. -/
 def art_1_706 : Art :=
   { label := "1.706", num := 1706, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO II Do Direito Patrimonial", "SUBTÍTULO III Dos Alimentos"],
@@ -571,6 +802,9 @@ def art_1_706 : Art :=
       words := "Os alimentos provisionais serão fixados pelo juiz, nos termos da lei processual.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO II Do Direito Patrimonial › SUBTÍTULO III Dos Alimentos
+
+Art. 1.707. Pode o credor não exercer, porém lhe é vedado renunciar o direito a alimentos, sendo o respectivo crédito insuscetível de cessão, compensação ou penhora. -/
 def art_1_707 : Art :=
   { label := "1.707", num := 1707, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO II Do Direito Patrimonial", "SUBTÍTULO III Dos Alimentos"],
@@ -580,6 +814,11 @@ def art_1_707 : Art :=
       words := "Pode o credor não exercer, porém lhe é vedado renunciar o direito a alimentos, sendo o respectivo crédito insuscetível de cessão, compensação ou penhora.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO II Do Direito Patrimonial › SUBTÍTULO III Dos Alimentos
+
+Art. 1.708. Com o casamento, a união estável ou o concubinato do credor, cessa o dever de prestar alimentos.
+
+Parágrafo único Com relação ao credor cessa, também, o direito a alimentos, se tiver procedimento indigno em relação ao devedor. -/
 def art_1_708 : Art :=
   { label := "1.708", num := 1708, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO II Do Direito Patrimonial", "SUBTÍTULO III Dos Alimentos"],
@@ -592,6 +831,9 @@ def art_1_708 : Art :=
       words := "Com relação ao credor cessa, também, o direito a alimentos, se tiver procedimento indigno em relação ao devedor.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO II Do Direito Patrimonial › SUBTÍTULO III Dos Alimentos
+
+Art. 1.709. O novo casamento do cônjuge devedor não extingue a obrigação constante da sentença de divórcio. -/
 def art_1_709 : Art :=
   { label := "1.709", num := 1709, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO II Do Direito Patrimonial", "SUBTÍTULO III Dos Alimentos"],
@@ -601,6 +843,9 @@ def art_1_709 : Art :=
       words := "O novo casamento do cônjuge devedor não extingue a obrigação constante da sentença de divórcio.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO II Do Direito Patrimonial › SUBTÍTULO III Dos Alimentos
+
+Art. 1.710. As prestações alimentícias, de qualquer natureza, serão atualizadas segundo índice oficial regularmente estabelecido. -/
 def art_1_710 : Art :=
   { label := "1.710", num := 1710, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO II Do Direito Patrimonial", "SUBTÍTULO III Dos Alimentos"],
@@ -610,6 +855,11 @@ def art_1_710 : Art :=
       words := "As prestações alimentícias, de qualquer natureza, serão atualizadas segundo índice oficial regularmente estabelecido.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO II Do Direito Patrimonial › SUBTÍTULO IV Do Bem de Família
+
+Art. 1.711. Podem os cônjuges, ou a entidade familiar, mediante escritura pública ou testamento, destinar parte de seu patrimônio para instituir bem de família, desde que não ultrapasse um terço do patrimônio líquido existente ao tempo da instituição, mantidas as regras sobre a impenhorabilidade do imóvel residencial estabelecida em lei especial.
+
+Parágrafo único O terceiro poderá igualmente instituir bem de família por testamento ou doação, dependendo a eficácia do ato da aceitação expressa de ambos os cônjuges beneficiados ou da entidade familiar beneficiada. -/
 def art_1_711 : Art :=
   { label := "1.711", num := 1711, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO II Do Direito Patrimonial", "SUBTÍTULO IV Do Bem de Família"],
@@ -622,6 +872,9 @@ def art_1_711 : Art :=
       words := "O terceiro poderá igualmente instituir bem de família por testamento ou doação, dependendo a eficácia do ato da aceitação expressa de ambos os cônjuges beneficiados ou da entidade familiar beneficiada.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO II Do Direito Patrimonial › SUBTÍTULO IV Do Bem de Família
+
+Art. 1.712. O bem de família consistirá em prédio residencial urbano ou rural, com suas pertenças e acessórios, destinando-se em ambos os casos a domicílio familiar, e poderá abranger valores mobiliários, cuja renda será aplicada na conservação do imóvel e no sustento da família. -/
 def art_1_712 : Art :=
   { label := "1.712", num := 1712, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO II Do Direito Patrimonial", "SUBTÍTULO IV Do Bem de Família"],
@@ -631,6 +884,15 @@ def art_1_712 : Art :=
       words := "O bem de família consistirá em prédio residencial urbano ou rural, com suas pertenças e acessórios, destinando-se em ambos os casos a domicílio familiar, e poderá abranger valores mobiliários, cuja renda será aplicada na conservação do imóvel e no sustento da família.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO II Do Direito Patrimonial › SUBTÍTULO IV Do Bem de Família
+
+Art. 1.713. Os valores mobiliários, destinados aos fins previstos no artigo antecedente, não poderão exceder o valor do prédio instituído em bem de família, à época de sua instituição.
+
+§ 1 o Deverão os valores mobiliários ser devidamente individualizados no instrumento de instituição do bem de família.
+
+§ 2 o Se se tratar de títulos nominativos, a sua instituição como bem de família deverá constar dos respectivos livros de registro.
+
+§ 3 o O instituidor poderá determinar que a administração dos valores mobiliários seja confiada a instituição financeira, bem como disciplinar a forma de pagamento da respectiva renda aos beneficiários, caso em que a responsabilidade dos administradores obedecerá às regras do contrato de depósito. -/
 def art_1_713 : Art :=
   { label := "1.713", num := 1713, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO II Do Direito Patrimonial", "SUBTÍTULO IV Do Bem de Família"],
@@ -649,6 +911,9 @@ def art_1_713 : Art :=
       words := "O instituidor poderá determinar que a administração dos valores mobiliários seja confiada a instituição financeira, bem como disciplinar a forma de pagamento da respectiva renda aos beneficiários, caso em que a responsabilidade dos administradores obedecerá às regras do contrato de depósito.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO II Do Direito Patrimonial › SUBTÍTULO IV Do Bem de Família
+
+Art. 1.714. O bem de família, quer instituído pelos cônjuges ou por terceiro, constitui-se pelo registro de seu título no Registro de Imóveis. -/
 def art_1_714 : Art :=
   { label := "1.714", num := 1714, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO II Do Direito Patrimonial", "SUBTÍTULO IV Do Bem de Família"],
@@ -658,6 +923,11 @@ def art_1_714 : Art :=
       words := "O bem de família, quer instituído pelos cônjuges ou por terceiro, constitui-se pelo registro de seu título no Registro de Imóveis.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO II Do Direito Patrimonial › SUBTÍTULO IV Do Bem de Família
+
+Art. 1.715. O bem de família é isento de execução por dívidas posteriores à sua instituição, salvo as que provierem de tributos relativos ao prédio, ou de despesas de condomínio.
+
+Parágrafo único No caso de execução pelas dívidas referidas neste artigo, o saldo existente será aplicado em outro prédio, como bem de família, ou em títulos da dívida pública, para sustento familiar, salvo se motivos relevantes aconselharem outra solução, a critério do juiz. -/
 def art_1_715 : Art :=
   { label := "1.715", num := 1715, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO II Do Direito Patrimonial", "SUBTÍTULO IV Do Bem de Família"],
@@ -670,6 +940,9 @@ def art_1_715 : Art :=
       words := "No caso de execução pelas dívidas referidas neste artigo, o saldo existente será aplicado em outro prédio, como bem de família, ou em títulos da dívida pública, para sustento familiar, salvo se motivos relevantes aconselharem outra solução, a critério do juiz.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO II Do Direito Patrimonial › SUBTÍTULO IV Do Bem de Família
+
+Art. 1.716. A isenção de que trata o artigo antecedente durará enquanto viver um dos cônjuges, ou, na falta destes, até que os filhos completem a maioridade. -/
 def art_1_716 : Art :=
   { label := "1.716", num := 1716, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO II Do Direito Patrimonial", "SUBTÍTULO IV Do Bem de Família"],
@@ -679,6 +952,9 @@ def art_1_716 : Art :=
       words := "A isenção de que trata o artigo antecedente durará enquanto viver um dos cônjuges, ou, na falta destes, até que os filhos completem a maioridade.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO II Do Direito Patrimonial › SUBTÍTULO IV Do Bem de Família
+
+Art. 1.717. O prédio e os valores mobiliários, constituídos como bem da família, não podem ter destino diverso do previsto no art. 1.712 ou serem alienados sem o consentimento dos interessados e seus representantes legais, ouvido o Ministério Público. -/
 def art_1_717 : Art :=
   { label := "1.717", num := 1717, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO II Do Direito Patrimonial", "SUBTÍTULO IV Do Bem de Família"],
@@ -688,6 +964,9 @@ def art_1_717 : Art :=
       words := "O prédio e os valores mobiliários, constituídos como bem da família, não podem ter destino diverso do previsto no art. 1.712 ou serem alienados sem o consentimento dos interessados e seus representantes legais, ouvido o Ministério Público.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO II Do Direito Patrimonial › SUBTÍTULO IV Do Bem de Família
+
+Art. 1.718. Qualquer forma de liquidação da entidade administradora, a que se refere o § 3 o do art. 1.713, não atingirá os valores a ela confiados, ordenando o juiz a sua transferência para outra instituição semelhante, obedecendo-se, no caso de falência, ao disposto sobre pedido de restituição. -/
 def art_1_718 : Art :=
   { label := "1.718", num := 1718, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO II Do Direito Patrimonial", "SUBTÍTULO IV Do Bem de Família"],
@@ -697,6 +976,9 @@ def art_1_718 : Art :=
       words := "Qualquer forma de liquidação da entidade administradora, a que se refere o § 3 o do art. 1.713, não atingirá os valores a ela confiados, ordenando o juiz a sua transferência para outra instituição semelhante, obedecendo-se, no caso de falência, ao disposto sobre pedido de restituição.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO II Do Direito Patrimonial › SUBTÍTULO IV Do Bem de Família
+
+Art. 1.719. Comprovada a impossibilidade da manutenção do bem de família nas condições em que foi instituído, poderá o juiz, a requerimento dos interessados, extingui-lo ou autorizar a sub-rogação dos bens que o constituem em outros, ouvidos o instituidor e o Ministério Público. -/
 def art_1_719 : Art :=
   { label := "1.719", num := 1719, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO II Do Direito Patrimonial", "SUBTÍTULO IV Do Bem de Família"],
@@ -706,6 +988,11 @@ def art_1_719 : Art :=
       words := "Comprovada a impossibilidade da manutenção do bem de família nas condições em que foi instituído, poderá o juiz, a requerimento dos interessados, extingui-lo ou autorizar a sub-rogação dos bens que o constituem em outros, ouvidos o instituidor e o Ministério Público.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO II Do Direito Patrimonial › SUBTÍTULO IV Do Bem de Família
+
+Art. 1.720. Salvo disposição em contrário do ato de instituição, a administração do bem de família compete a ambos os cônjuges, resolvendo o juiz em caso de divergência.
+
+Parágrafo único Com o falecimento de ambos os cônjuges, a administração passará ao filho mais velho, se for maior, e, do contrário, a seu tutor. -/
 def art_1_720 : Art :=
   { label := "1.720", num := 1720, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO II Do Direito Patrimonial", "SUBTÍTULO IV Do Bem de Família"],
@@ -718,6 +1005,11 @@ def art_1_720 : Art :=
       words := "Com o falecimento de ambos os cônjuges, a administração passará ao filho mais velho, se for maior, e, do contrário, a seu tutor.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO II Do Direito Patrimonial › SUBTÍTULO IV Do Bem de Família
+
+Art. 1.721. A dissolução da sociedade conjugal não extingue o bem de família.
+
+Parágrafo único Dissolvida a sociedade conjugal pela morte de um dos cônjuges, o sobrevivente poderá pedir a extinção do bem de família, se for o único bem do casal. -/
 def art_1_721 : Art :=
   { label := "1.721", num := 1721, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO II Do Direito Patrimonial", "SUBTÍTULO IV Do Bem de Família"],
@@ -730,6 +1022,9 @@ def art_1_721 : Art :=
       words := "Dissolvida a sociedade conjugal pela morte de um dos cônjuges, o sobrevivente poderá pedir a extinção do bem de família, se for o único bem do casal.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO II Do Direito Patrimonial › SUBTÍTULO IV Do Bem de Família
+
+Art. 1.722. Extingue-se, igualmente, o bem de família com a morte de ambos os cônjuges e a maioridade dos filhos, desde que não sujeitos a curatela. -/
 def art_1_722 : Art :=
   { label := "1.722", num := 1722, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO II Do Direito Patrimonial", "SUBTÍTULO IV Do Bem de Família"],
@@ -739,6 +1034,13 @@ def art_1_722 : Art :=
       words := "Extingue-se, igualmente, o bem de família com a morte de ambos os cônjuges e a maioridade dos filhos, desde que não sujeitos a curatela.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO III DA UNIÃO ESTÁVEL
+
+Art. 1.723. É reconhecida como entidade familiar a união estável entre o homem e a mulher, configurada na convivência pública, contínua e duradoura e estabelecida com o objetivo de constituição de família.
+
+§ 1 o A união estável não se constituirá se ocorrerem os impedimentos do art. 1.521; não se aplicando a incidência do inciso VI no caso de a pessoa casada se achar separada de fato ou judicialmente.
+
+§ 2 o As causas suspensivas do art. 1.523 não impedirão a caracterização da união estável. -/
 def art_1_723 : Art :=
   { label := "1.723", num := 1723, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO III DA UNIÃO ESTÁVEL"],
@@ -754,6 +1056,9 @@ def art_1_723 : Art :=
       words := "As causas suspensivas do art. 1.523 não impedirão a caracterização da união estável.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO III DA UNIÃO ESTÁVEL
+
+Art. 1.724. As relações pessoais entre os companheiros obedecerão aos deveres de lealdade, respeito e assistência, e de guarda, sustento e educação dos filhos. -/
 def art_1_724 : Art :=
   { label := "1.724", num := 1724, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO III DA UNIÃO ESTÁVEL"],
@@ -763,6 +1068,9 @@ def art_1_724 : Art :=
       words := "As relações pessoais entre os companheiros obedecerão aos deveres de lealdade, respeito e assistência, e de guarda, sustento e educação dos filhos.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO III DA UNIÃO ESTÁVEL
+
+Art. 1.725. Na união estável, salvo contrato escrito entre os companheiros, aplica-se às relações patrimoniais, no que couber, o regime da comunhão parcial de bens. -/
 def art_1_725 : Art :=
   { label := "1.725", num := 1725, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO III DA UNIÃO ESTÁVEL"],
@@ -772,6 +1080,9 @@ def art_1_725 : Art :=
       words := "Na união estável, salvo contrato escrito entre os companheiros, aplica-se às relações patrimoniais, no que couber, o regime da comunhão parcial de bens.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO III DA UNIÃO ESTÁVEL
+
+Art. 1.726. A união estável poderá converter-se em casamento, mediante pedido dos companheiros ao juiz e assento no Registro Civil. -/
 def art_1_726 : Art :=
   { label := "1.726", num := 1726, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO III DA UNIÃO ESTÁVEL"],
@@ -781,6 +1092,9 @@ def art_1_726 : Art :=
       words := "A união estável poderá converter-se em casamento, mediante pedido dos companheiros ao juiz e assento no Registro Civil.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO III DA UNIÃO ESTÁVEL
+
+Art. 1.727. As relações não eventuais entre o homem e a mulher, impedidos de casar, constituem concubinato. -/
 def art_1_727 : Art :=
   { label := "1.727", num := 1727, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO III DA UNIÃO ESTÁVEL"],
@@ -790,6 +1104,13 @@ def art_1_727 : Art :=
       words := "As relações não eventuais entre o homem e a mulher, impedidos de casar, constituem concubinato.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO IV Da Tutela, da Curatela e da Tomada de Decisão Apoiada › CAPÍTULO I Da Tutela › Seção I Dos Tutores
+
+Art. 1.728. Os filhos menores são postos em tutela:
+
+I - com o falecimento dos pais, ou sendo estes julgados ausentes;
+
+II - em caso de os pais decaírem do poder familiar. -/
 def art_1_728 : Art :=
   { label := "1.728", num := 1728, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO IV Da Tutela, da Curatela e da Tomada de Decisão Apoiada", "CAPÍTULO I Da Tutela", "Seção I Dos Tutores"],
@@ -805,6 +1126,11 @@ def art_1_728 : Art :=
       words := "em caso de os pais decaírem do poder familiar.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO IV Da Tutela, da Curatela e da Tomada de Decisão Apoiada › CAPÍTULO I Da Tutela › Seção I Dos Tutores
+
+Art. 1.729. O direito de nomear tutor compete aos pais, em conjunto.
+
+Parágrafo único A nomeação deve constar de testamento ou de qualquer outro documento autêntico. -/
 def art_1_729 : Art :=
   { label := "1.729", num := 1729, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO IV Da Tutela, da Curatela e da Tomada de Decisão Apoiada", "CAPÍTULO I Da Tutela", "Seção I Dos Tutores"],
@@ -817,6 +1143,9 @@ def art_1_729 : Art :=
       words := "A nomeação deve constar de testamento ou de qualquer outro documento autêntico.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO IV Da Tutela, da Curatela e da Tomada de Decisão Apoiada › CAPÍTULO I Da Tutela › Seção I Dos Tutores
+
+Art. 1.730. É nula a nomeação de tutor pelo pai ou pela mãe que, ao tempo de sua morte, não tinha o poder familiar. -/
 def art_1_730 : Art :=
   { label := "1.730", num := 1730, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO IV Da Tutela, da Curatela e da Tomada de Decisão Apoiada", "CAPÍTULO I Da Tutela", "Seção I Dos Tutores"],
@@ -826,6 +1155,13 @@ def art_1_730 : Art :=
       words := "É nula a nomeação de tutor pelo pai ou pela mãe que, ao tempo de sua morte, não tinha o poder familiar.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO IV Da Tutela, da Curatela e da Tomada de Decisão Apoiada › CAPÍTULO I Da Tutela › Seção I Dos Tutores
+
+Art. 1.731. Em falta de tutor nomeado pelos pais incumbe a tutela aos parentes consangüíneos do menor, por esta ordem:
+
+I - aos ascendentes, preferindo o de grau mais próximo ao mais remoto;
+
+II - aos colaterais até o terceiro grau, preferindo os mais próximos aos mais remotos, e, no mesmo grau, os mais velhos aos mais moços; em qualquer dos casos, o juiz escolherá entre eles o mais apto a exercer a tutela em benefício do menor. -/
 def art_1_731 : Art :=
   { label := "1.731", num := 1731, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO IV Da Tutela, da Curatela e da Tomada de Decisão Apoiada", "CAPÍTULO I Da Tutela", "Seção I Dos Tutores"],
@@ -841,6 +1177,15 @@ def art_1_731 : Art :=
       words := "aos colaterais até o terceiro grau, preferindo os mais próximos aos mais remotos, e, no mesmo grau, os mais velhos aos mais moços; em qualquer dos casos, o juiz escolherá entre eles o mais apto a exercer a tutela em benefício do menor.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO IV Da Tutela, da Curatela e da Tomada de Decisão Apoiada › CAPÍTULO I Da Tutela › Seção I Dos Tutores
+
+Art. 1.732. O juiz nomeará tutor idôneo e residente no domicílio do menor:
+
+I - na falta de tutor testamentário ou legítimo;
+
+II - quando estes forem excluídos ou escusados da tutela;
+
+III - quando removidos por não idôneos o tutor legítimo e o testamentário. -/
 def art_1_732 : Art :=
   { label := "1.732", num := 1732, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO IV Da Tutela, da Curatela e da Tomada de Decisão Apoiada", "CAPÍTULO I Da Tutela", "Seção I Dos Tutores"],
@@ -859,6 +1204,13 @@ def art_1_732 : Art :=
       words := "quando removidos por não idôneos o tutor legítimo e o testamentário.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO IV Da Tutela, da Curatela e da Tomada de Decisão Apoiada › CAPÍTULO I Da Tutela › Seção I Dos Tutores
+
+Art. 1.733. Aos irmãos órfãos dar-se-á um só tutor.
+
+§ 1 o No caso de ser nomeado mais de um tutor por disposição testamentária sem indicação de precedência, entende-se que a tutela foi cometida ao primeiro, e que os outros lhe sucederão pela ordem de nomeação, se ocorrer morte, incapacidade, escusa ou qualquer outro impedimento.
+
+§ 2 o Quem institui um menor herdeiro, ou legatário seu, poderá nomear-lhe curador especial para os bens deixados, ainda que o beneficiário se encontre sob o poder familiar, ou tutela. -/
 def art_1_733 : Art :=
   { label := "1.733", num := 1733, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO IV Da Tutela, da Curatela e da Tomada de Decisão Apoiada", "CAPÍTULO I Da Tutela", "Seção I Dos Tutores"],
@@ -874,6 +1226,9 @@ def art_1_733 : Art :=
       words := "Quem institui um menor herdeiro, ou legatário seu, poderá nomear-lhe curador especial para os bens deixados, ainda que o beneficiário se encontre sob o poder familiar, ou tutela.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO IV Da Tutela, da Curatela e da Tomada de Decisão Apoiada › CAPÍTULO I Da Tutela › Seção I Dos Tutores
+
+Art. 1.734. As crianças e os adolescentes cujos pais forem desconhecidos, falecidos ou que tiverem sido suspensos ou destituídos do poder familiar terão tutores nomeados pelo Juiz ou serão incluídos em programa de colocação familiar, na forma prevista pela Lei n o 8.069, de 13 de julho de 1990 - Estatuto da Criança e do Adolescente. -/
 def art_1_734 : Art :=
   { label := "1.734", num := 1734, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO IV Da Tutela, da Curatela e da Tomada de Decisão Apoiada", "CAPÍTULO I Da Tutela", "Seção I Dos Tutores"],
@@ -883,6 +1238,21 @@ def art_1_734 : Art :=
       words := "As crianças e os adolescentes cujos pais forem desconhecidos, falecidos ou que tiverem sido suspensos ou destituídos do poder familiar terão tutores nomeados pelo Juiz ou serão incluídos em programa de colocação familiar, na forma prevista pela Lei n o 8.069, de 13 de julho de 1990 - Estatuto da Criança e do Adolescente.",
       notes := ["Redação dada pela Lei nº 12.010, de 2009", "Vigência"] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO IV Da Tutela, da Curatela e da Tomada de Decisão Apoiada › CAPÍTULO I Da Tutela › Seção II Dos Incapazes de Exercer a Tutela
+
+Art. 1.735. Não podem ser tutores e serão exonerados da tutela, caso a exerçam:
+
+I - aqueles que não tiverem a livre administração de seus bens;
+
+II - aqueles que, no momento de lhes ser deferida a tutela, se acharem constituídos em obrigação para com o menor, ou tiverem que fazer valer direitos contra este, e aqueles cujos pais, filhos ou cônjuges tiverem demanda contra o menor;
+
+III - os inimigos do menor, ou de seus pais, ou que tiverem sido por estes expressamente excluídos da tutela;
+
+IV - os condenados por crime de furto, roubo, estelionato, falsidade, contra a família ou os costumes, tenham ou não cumprido pena;
+
+V - as pessoas de mau procedimento, ou falhas em probidade, e as culpadas de abuso em tutorias anteriores;
+
+VI - aqueles que exercerem função pública incompatível com a boa administração da tutela. -/
 def art_1_735 : Art :=
   { label := "1.735", num := 1735, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO IV Da Tutela, da Curatela e da Tomada de Decisão Apoiada", "CAPÍTULO I Da Tutela", "Seção II Dos Incapazes de Exercer a Tutela"],
@@ -910,6 +1280,23 @@ def art_1_735 : Art :=
       words := "aqueles que exercerem função pública incompatível com a boa administração da tutela.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO IV Da Tutela, da Curatela e da Tomada de Decisão Apoiada › CAPÍTULO I Da Tutela › Seção III Da Escusa dos Tutores
+
+Art. 1.736. Podem escusar-se da tutela:
+
+I - mulheres casadas;
+
+II - maiores de sessenta anos;
+
+III - aqueles que tiverem sob sua autoridade mais de três filhos;
+
+IV - os impossibilitados por enfermidade;
+
+V - aqueles que habitarem longe do lugar onde se haja de exercer a tutela;
+
+VI - aqueles que já exercerem tutela ou curatela;
+
+VII - militares em serviço. -/
 def art_1_736 : Art :=
   { label := "1.736", num := 1736, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO IV Da Tutela, da Curatela e da Tomada de Decisão Apoiada", "CAPÍTULO I Da Tutela", "Seção III Da Escusa dos Tutores"],
@@ -940,6 +1327,9 @@ def art_1_736 : Art :=
       words := "militares em serviço.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO IV Da Tutela, da Curatela e da Tomada de Decisão Apoiada › CAPÍTULO I Da Tutela › Seção III Da Escusa dos Tutores
+
+Art. 1.737. Quem não for parente do menor não poderá ser obrigado a aceitar a tutela, se houver no lugar parente idôneo, consangüíneo ou afim, em condições de exercê-la. -/
 def art_1_737 : Art :=
   { label := "1.737", num := 1737, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO IV Da Tutela, da Curatela e da Tomada de Decisão Apoiada", "CAPÍTULO I Da Tutela", "Seção III Da Escusa dos Tutores"],
@@ -949,6 +1339,9 @@ def art_1_737 : Art :=
       words := "Quem não for parente do menor não poderá ser obrigado a aceitar a tutela, se houver no lugar parente idôneo, consangüíneo ou afim, em condições de exercê-la.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO IV Da Tutela, da Curatela e da Tomada de Decisão Apoiada › CAPÍTULO I Da Tutela › Seção III Da Escusa dos Tutores
+
+Art. 1.738. A escusa apresentar-se-á nos dez dias subseqüentes à designação, sob pena de entender-se renunciado o direito de alegá-la; se o motivo escusatório ocorrer depois de aceita a tutela, os dez dias contar-se-ão do em que ele sobrevier. -/
 def art_1_738 : Art :=
   { label := "1.738", num := 1738, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO IV Da Tutela, da Curatela e da Tomada de Decisão Apoiada", "CAPÍTULO I Da Tutela", "Seção III Da Escusa dos Tutores"],
@@ -958,6 +1351,9 @@ def art_1_738 : Art :=
       words := "A escusa apresentar-se-á nos dez dias subseqüentes à designação, sob pena de entender-se renunciado o direito de alegá-la; se o motivo escusatório ocorrer depois de aceita a tutela, os dez dias contar-se-ão do em que ele sobrevier.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO IV Da Tutela, da Curatela e da Tomada de Decisão Apoiada › CAPÍTULO I Da Tutela › Seção III Da Escusa dos Tutores
+
+Art. 1.739. Se o juiz não admitir a escusa, exercerá o nomeado a tutela, enquanto o recurso interposto não tiver provimento, e responderá desde logo pelas perdas e danos que o menor venha a sofrer. -/
 def art_1_739 : Art :=
   { label := "1.739", num := 1739, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO IV Da Tutela, da Curatela e da Tomada de Decisão Apoiada", "CAPÍTULO I Da Tutela", "Seção III Da Escusa dos Tutores"],
@@ -967,6 +1363,15 @@ def art_1_739 : Art :=
       words := "Se o juiz não admitir a escusa, exercerá o nomeado a tutela, enquanto o recurso interposto não tiver provimento, e responderá desde logo pelas perdas e danos que o menor venha a sofrer.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO IV Da Tutela, da Curatela e da Tomada de Decisão Apoiada › CAPÍTULO I Da Tutela › Seção IV Do Exercício da Tutela
+
+Art. 1.740. Incumbe ao tutor, quanto à pessoa do menor:
+
+I - dirigir-lhe a educação, defendê-lo e prestar-lhe alimentos, conforme os seus haveres e condição;
+
+II - reclamar do juiz que providencie, como houver por bem, quando o menor haja mister correção;
+
+III - adimplir os demais deveres que normalmente cabem aos pais, ouvida a opinião do menor, se este já contar doze anos de idade. -/
 def art_1_740 : Art :=
   { label := "1.740", num := 1740, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO IV Da Tutela, da Curatela e da Tomada de Decisão Apoiada", "CAPÍTULO I Da Tutela", "Seção IV Do Exercício da Tutela"],
@@ -985,6 +1390,9 @@ def art_1_740 : Art :=
       words := "adimplir os demais deveres que normalmente cabem aos pais, ouvida a opinião do menor, se este já contar doze anos de idade.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO IV Da Tutela, da Curatela e da Tomada de Decisão Apoiada › CAPÍTULO I Da Tutela › Seção IV Do Exercício da Tutela
+
+Art. 1.741. Incumbe ao tutor, sob a inspeção do juiz, administrar os bens do tutelado, em proveito deste, cumprindo seus deveres com zelo e boa-fé. -/
 def art_1_741 : Art :=
   { label := "1.741", num := 1741, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO IV Da Tutela, da Curatela e da Tomada de Decisão Apoiada", "CAPÍTULO I Da Tutela", "Seção IV Do Exercício da Tutela"],
@@ -994,6 +1402,9 @@ def art_1_741 : Art :=
       words := "Incumbe ao tutor, sob a inspeção do juiz, administrar os bens do tutelado, em proveito deste, cumprindo seus deveres com zelo e boa-fé.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO IV Da Tutela, da Curatela e da Tomada de Decisão Apoiada › CAPÍTULO I Da Tutela › Seção IV Do Exercício da Tutela
+
+Art. 1.742. Para fiscalização dos atos do tutor, pode o juiz nomear um protutor. -/
 def art_1_742 : Art :=
   { label := "1.742", num := 1742, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO IV Da Tutela, da Curatela e da Tomada de Decisão Apoiada", "CAPÍTULO I Da Tutela", "Seção IV Do Exercício da Tutela"],
@@ -1003,6 +1414,9 @@ def art_1_742 : Art :=
       words := "Para fiscalização dos atos do tutor, pode o juiz nomear um protutor.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO IV Da Tutela, da Curatela e da Tomada de Decisão Apoiada › CAPÍTULO I Da Tutela › Seção IV Do Exercício da Tutela
+
+Art. 1.743. Se os bens e interesses administrativos exigirem conhecimentos técnicos, forem complexos, ou realizados em lugares distantes do domicílio do tutor, poderá este, mediante aprovação judicial, delegar a outras pessoas físicas ou jurídicas o exercício parcial da tutela. -/
 def art_1_743 : Art :=
   { label := "1.743", num := 1743, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO IV Da Tutela, da Curatela e da Tomada de Decisão Apoiada", "CAPÍTULO I Da Tutela", "Seção IV Do Exercício da Tutela"],
@@ -1012,6 +1426,13 @@ def art_1_743 : Art :=
       words := "Se os bens e interesses administrativos exigirem conhecimentos técnicos, forem complexos, ou realizados em lugares distantes do domicílio do tutor, poderá este, mediante aprovação judicial, delegar a outras pessoas físicas ou jurídicas o exercício parcial da tutela.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO IV Da Tutela, da Curatela e da Tomada de Decisão Apoiada › CAPÍTULO I Da Tutela › Seção IV Do Exercício da Tutela
+
+Art. 1.744. A responsabilidade do juiz será:
+
+I - direta e pessoal, quando não tiver nomeado o tutor, ou não o houver feito oportunamente;
+
+II - subsidiária, quando não tiver exigido garantia legal do tutor, nem o removido, tanto que se tornou suspeito. -/
 def art_1_744 : Art :=
   { label := "1.744", num := 1744, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO IV Da Tutela, da Curatela e da Tomada de Decisão Apoiada", "CAPÍTULO I Da Tutela", "Seção IV Do Exercício da Tutela"],
@@ -1027,6 +1448,11 @@ def art_1_744 : Art :=
       words := "subsidiária, quando não tiver exigido garantia legal do tutor, nem o removido, tanto que se tornou suspeito.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO IV Da Tutela, da Curatela e da Tomada de Decisão Apoiada › CAPÍTULO I Da Tutela › Seção IV Do Exercício da Tutela
+
+Art. 1.745. Os bens do menor serão entregues ao tutor mediante termo especificado deles e seus valores, ainda que os pais o tenham dispensado.
+
+Parágrafo único Se o patrimônio do menor for de valor considerável, poderá o juiz condicionar o exercício da tutela à prestação de caução bastante, podendo dispensá-la se o tutor for de reconhecida idoneidade. -/
 def art_1_745 : Art :=
   { label := "1.745", num := 1745, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO IV Da Tutela, da Curatela e da Tomada de Decisão Apoiada", "CAPÍTULO I Da Tutela", "Seção IV Do Exercício da Tutela"],
@@ -1039,6 +1465,9 @@ def art_1_745 : Art :=
       words := "Se o patrimônio do menor for de valor considerável, poderá o juiz condicionar o exercício da tutela à prestação de caução bastante, podendo dispensá-la se o tutor for de reconhecida idoneidade.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO IV Da Tutela, da Curatela e da Tomada de Decisão Apoiada › CAPÍTULO I Da Tutela › Seção IV Do Exercício da Tutela
+
+Art. 1.746. Se o menor possuir bens, será sustentado e educado a expensas deles, arbitrando o juiz para tal fim as quantias que lhe pareçam necessárias, considerado o rendimento da fortuna do pupilo quando o pai ou a mãe não as houver fixado. -/
 def art_1_746 : Art :=
   { label := "1.746", num := 1746, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO IV Da Tutela, da Curatela e da Tomada de Decisão Apoiada", "CAPÍTULO I Da Tutela", "Seção IV Do Exercício da Tutela"],
@@ -1048,6 +1477,19 @@ def art_1_746 : Art :=
       words := "Se o menor possuir bens, será sustentado e educado a expensas deles, arbitrando o juiz para tal fim as quantias que lhe pareçam necessárias, considerado o rendimento da fortuna do pupilo quando o pai ou a mãe não as houver fixado.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO IV Da Tutela, da Curatela e da Tomada de Decisão Apoiada › CAPÍTULO I Da Tutela › Seção IV Do Exercício da Tutela
+
+Art. 1.747. Compete mais ao tutor:
+
+I - representar o menor, até os dezesseis anos, nos atos da vida civil, e assisti-lo, após essa idade, nos atos em que for parte;
+
+II - receber as rendas e pensões do menor, e as quantias a ele devidas;
+
+III - fazer-lhe as despesas de subsistência e educação, bem como as de administração, conservação e melhoramentos de seus bens;
+
+IV - alienar os bens do menor destinados a venda;
+
+V - promover-lhe, mediante preço conveniente, o arrendamento de bens de raiz. -/
 def art_1_747 : Art :=
   { label := "1.747", num := 1747, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO IV Da Tutela, da Curatela e da Tomada de Decisão Apoiada", "CAPÍTULO I Da Tutela", "Seção IV Do Exercício da Tutela"],
@@ -1072,6 +1514,21 @@ def art_1_747 : Art :=
       words := "promover-lhe, mediante preço conveniente, o arrendamento de bens de raiz.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO IV Da Tutela, da Curatela e da Tomada de Decisão Apoiada › CAPÍTULO I Da Tutela › Seção IV Do Exercício da Tutela
+
+Art. 1.748. Compete também ao tutor, com autorização do juiz:
+
+I - pagar as dívidas do menor;
+
+II - aceitar por ele heranças, legados ou doações, ainda que com encargos;
+
+III - transigir;
+
+IV - vender-lhe os bens móveis, cuja conservação não convier, e os imóveis nos casos em que for permitido;
+
+V - propor em juízo as ações, ou nelas assistir o menor, e promover todas as diligências a bem deste, assim como defendê-lo nos pleitos contra ele movidos.
+
+Parágrafo único No caso de falta de autorização, a eficácia de ato do tutor depende da aprovação ulterior do juiz. -/
 def art_1_748 : Art :=
   { label := "1.748", num := 1748, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO IV Da Tutela, da Curatela e da Tomada de Decisão Apoiada", "CAPÍTULO I Da Tutela", "Seção IV Do Exercício da Tutela"],
@@ -1099,6 +1556,15 @@ def art_1_748 : Art :=
       words := "No caso de falta de autorização, a eficácia de ato do tutor depende da aprovação ulterior do juiz.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO IV Da Tutela, da Curatela e da Tomada de Decisão Apoiada › CAPÍTULO I Da Tutela › Seção IV Do Exercício da Tutela
+
+Art. 1.749. Ainda com a autorização judicial, não pode o tutor, sob pena de nulidade:
+
+I - adquirir por si, ou por interposta pessoa, mediante contrato particular, bens móveis ou imóveis pertencentes ao menor;
+
+II - dispor dos bens do menor a título gratuito;
+
+III - constituir-se cessionário de crédito ou de direito, contra o menor. -/
 def art_1_749 : Art :=
   { label := "1.749", num := 1749, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO IV Da Tutela, da Curatela e da Tomada de Decisão Apoiada", "CAPÍTULO I Da Tutela", "Seção IV Do Exercício da Tutela"],
@@ -1117,6 +1583,9 @@ def art_1_749 : Art :=
       words := "constituir-se cessionário de crédito ou de direito, contra o menor.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO IV Da Tutela, da Curatela e da Tomada de Decisão Apoiada › CAPÍTULO I Da Tutela › Seção IV Do Exercício da Tutela
+
+Art. 1.750. Os imóveis pertencentes aos menores sob tutela somente podem ser vendidos quando houver manifesta vantagem, mediante prévia avaliação judicial e aprovação do juiz. -/
 def art_1_750 : Art :=
   { label := "1.750", num := 1750, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO IV Da Tutela, da Curatela e da Tomada de Decisão Apoiada", "CAPÍTULO I Da Tutela", "Seção IV Do Exercício da Tutela"],
@@ -1126,6 +1595,9 @@ def art_1_750 : Art :=
       words := "Os imóveis pertencentes aos menores sob tutela somente podem ser vendidos quando houver manifesta vantagem, mediante prévia avaliação judicial e aprovação do juiz.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO IV Da Tutela, da Curatela e da Tomada de Decisão Apoiada › CAPÍTULO I Da Tutela › Seção IV Do Exercício da Tutela
+
+Art. 1.751. Antes de assumir a tutela, o tutor declarará tudo o que o menor lhe deva, sob pena de não lhe poder cobrar, enquanto exerça a tutoria, salvo provando que não conhecia o débito quando a assumiu. -/
 def art_1_751 : Art :=
   { label := "1.751", num := 1751, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO IV Da Tutela, da Curatela e da Tomada de Decisão Apoiada", "CAPÍTULO I Da Tutela", "Seção IV Do Exercício da Tutela"],
@@ -1135,6 +1607,13 @@ def art_1_751 : Art :=
       words := "Antes de assumir a tutela, o tutor declarará tudo o que o menor lhe deva, sob pena de não lhe poder cobrar, enquanto exerça a tutoria, salvo provando que não conhecia o débito quando a assumiu.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO IV Da Tutela, da Curatela e da Tomada de Decisão Apoiada › CAPÍTULO I Da Tutela › Seção IV Do Exercício da Tutela
+
+Art. 1.752. O tutor responde pelos prejuízos que, por culpa, ou dolo, causar ao tutelado; mas tem direito a ser pago pelo que realmente despender no exercício da tutela, salvo no caso do art. 1.734, e a perceber remuneração proporcional à importância dos bens administrados.
+
+§ 1 o Ao protutor será arbitrada uma gratificação módica pela fiscalização efetuada.
+
+§ 2 o São solidariamente responsáveis pelos prejuízos as pessoas às quais competia fiscalizar a atividade do tutor, e as que concorreram para o dano. -/
 def art_1_752 : Art :=
   { label := "1.752", num := 1752, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO IV Da Tutela, da Curatela e da Tomada de Decisão Apoiada", "CAPÍTULO I Da Tutela", "Seção IV Do Exercício da Tutela"],
@@ -1150,6 +1629,15 @@ def art_1_752 : Art :=
       words := "São solidariamente responsáveis pelos prejuízos as pessoas às quais competia fiscalizar a atividade do tutor, e as que concorreram para o dano.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO IV Da Tutela, da Curatela e da Tomada de Decisão Apoiada › CAPÍTULO I Da Tutela › Seção V Dos Bens do Tutelado
+
+Art. 1.753. Os tutores não podem conservar em seu poder dinheiro dos tutelados, além do necessário para as despesas ordinárias com o seu sustento, a sua educação e a administração de seus bens.
+
+§ 1 o Se houver necessidade, os objetos de ouro e prata, pedras preciosas e móveis serão avaliados por pessoa idônea e, após autorização judicial, alienados, e o seu produto convertido em títulos, obrigações e letras de responsabilidade direta ou indireta da União ou dos Estados, atendendo-se preferentemente à rentabilidade, e recolhidos ao estabelecimento bancário oficial ou aplicado na aquisição de imóveis, conforme for determinado pelo juiz.
+
+§ 2 o O mesmo destino previsto no parágrafo antecedente terá o dinheiro proveniente de qualquer outra procedência.
+
+§ 3 o Os tutores respondem pela demora na aplicação dos valores acima referidos, pagando os juros legais desde o dia em que deveriam dar esse destino, o que não os exime da obrigação, que o juiz fará efetiva, da referida aplicação. -/
 def art_1_753 : Art :=
   { label := "1.753", num := 1753, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO IV Da Tutela, da Curatela e da Tomada de Decisão Apoiada", "CAPÍTULO I Da Tutela", "Seção V Dos Bens do Tutelado"],
@@ -1168,6 +1656,17 @@ def art_1_753 : Art :=
       words := "Os tutores respondem pela demora na aplicação dos valores acima referidos, pagando os juros legais desde o dia em que deveriam dar esse destino, o que não os exime da obrigação, que o juiz fará efetiva, da referida aplicação.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO IV Da Tutela, da Curatela e da Tomada de Decisão Apoiada › CAPÍTULO I Da Tutela › Seção V Dos Bens do Tutelado
+
+Art. 1.754. Os valores que existirem em estabelecimento bancário oficial, na forma do artigo antecedente, não se poderão retirar, senão mediante ordem do juiz, e somente:
+
+I - para as despesas com o sustento e educação do tutelado, ou a administração de seus bens;
+
+II - para se comprarem bens imóveis e títulos, obrigações ou letras, nas condições previstas no § 1 o do artigo antecedente;
+
+III - para se empregarem em conformidade com o disposto por quem os houver doado, ou deixado;
+
+IV - para se entregarem aos órfãos, quando emancipados, ou maiores, ou, mortos eles, aos seus herdeiros. -/
 def art_1_754 : Art :=
   { label := "1.754", num := 1754, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO IV Da Tutela, da Curatela e da Tomada de Decisão Apoiada", "CAPÍTULO I Da Tutela", "Seção V Dos Bens do Tutelado"],
@@ -1189,6 +1688,9 @@ def art_1_754 : Art :=
       words := "para se entregarem aos órfãos, quando emancipados, ou maiores, ou, mortos eles, aos seus herdeiros.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO IV Da Tutela, da Curatela e da Tomada de Decisão Apoiada › CAPÍTULO I Da Tutela › Seção VI Da Prestação de Contas
+
+Art. 1.755. Os tutores, embora o contrário tivessem disposto os pais dos tutelados, são obrigados a prestar contas da sua administração. -/
 def art_1_755 : Art :=
   { label := "1.755", num := 1755, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO IV Da Tutela, da Curatela e da Tomada de Decisão Apoiada", "CAPÍTULO I Da Tutela", "Seção VI Da Prestação de Contas"],
@@ -1198,6 +1700,9 @@ def art_1_755 : Art :=
       words := "Os tutores, embora o contrário tivessem disposto os pais dos tutelados, são obrigados a prestar contas da sua administração.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO IV Da Tutela, da Curatela e da Tomada de Decisão Apoiada › CAPÍTULO I Da Tutela › Seção VI Da Prestação de Contas
+
+Art. 1.756. No fim de cada ano de administração, os tutores submeterão ao juiz o balanço respectivo, que, depois de aprovado, se anexará aos autos do inventário. -/
 def art_1_756 : Art :=
   { label := "1.756", num := 1756, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO IV Da Tutela, da Curatela e da Tomada de Decisão Apoiada", "CAPÍTULO I Da Tutela", "Seção VI Da Prestação de Contas"],
@@ -1207,6 +1712,11 @@ def art_1_756 : Art :=
       words := "No fim de cada ano de administração, os tutores submeterão ao juiz o balanço respectivo, que, depois de aprovado, se anexará aos autos do inventário.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO IV Da Tutela, da Curatela e da Tomada de Decisão Apoiada › CAPÍTULO I Da Tutela › Seção VI Da Prestação de Contas
+
+Art. 1.757. Os tutores prestarão contas de dois em dois anos, e também quando, por qualquer motivo, deixarem o exercício da tutela ou toda vez que o juiz achar conveniente.
+
+Parágrafo único As contas serão prestadas em juízo, e julgadas depois da audiência dos interessados, recolhendo o tutor imediatamente a estabelecimento bancário oficial os saldos, ou adquirindo bens imóveis, ou títulos, obrigações ou letras, na forma do § 1 o do art. 1.753. -/
 def art_1_757 : Art :=
   { label := "1.757", num := 1757, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO IV Da Tutela, da Curatela e da Tomada de Decisão Apoiada", "CAPÍTULO I Da Tutela", "Seção VI Da Prestação de Contas"],

@@ -30,6 +30,21 @@ Deputados do Código como publicado no DOU (`camara-original.html`, de
 páginas do Planalto das leis alteradoras (Leis nºs 13.146/2015, 13.105/2015, 13.777/2018, 11.127/2005), a página do
 Planalto do Código com as redações anteriores riscadas, e o Código Civil de 1916 (`L3071.htm`).
 
+O projeto de reforma, PL nº 4/2025, vem da API de dados abertos do Senado (matéria 166998). Os dois textos revisados:
+
+```sh
+# o projeto como apresentado ("Projeto de Lei Ordinária", 31/1/2025)
+curl -L -o data/bill/pl4-2025-inicial.pdf \
+  https://legis.senado.leg.br/sdleg-getter/dadosabertos/documento/90974bb3-27e0-46af-976a-99a7ebe3584d
+# o avulso ("Avulso inicial da matéria", 7/2/2025)
+curl -L -o data/bill/pl4-2025-avulso.pdf \
+  https://legis.senado.leg.br/sdleg-getter/dadosabertos/documento/e5bd7def-215d-4fa1-a8c0-cde022119b5e
+# todos os documentos da matéria, para achar versões posteriores
+curl -H "Accept: application/json" https://legis.senado.leg.br/dadosabertos/materia/textos/166998
+```
+
+O `pdftotext` (poppler) lê os PDFs; o modo `-layout` é obrigatório (o modo simples reordena o art. 20 do projeto).
+
 ## 2. Regerar e compilar
 
 Python 3 (só a biblioteca padrão) e Lean 4.23.0 (fixado em `lean-toolchain`; instale com
@@ -50,6 +65,12 @@ que roda, em ordem:
 | defeitos e números por extenso | `tools/faults_gen.py` (+ `data/faults-curated.json`; a origem de cada defeito vem de `tools/verify_faults.py`) | `BrLaw/Faults.lean`, `BrLaw/Figures.lean`, `results/faults.*` |
 | auditoria de origem | `tools/verify_faults.py` (contra `data/source2/`) | `results/fault-origin.json`: a origem de cada defeito, e cada dispositivo conferido com a página e com o texto promulgado |
 | camada de normas | `tools/rules_gen.py` (de `review/rules/out/`) | `BrLaw/Rules/B*.lean` |
+| o projeto | `tools/bill_parse.py filed` / `avulso` | `data/bill/pl4.json`, `pl4-avulso.json`: instruções, Livro VI, revogações |
+| revisão do projeto | `tools/bill_lint.py filed` / `avulso` | `data/bill/lint*.json`, `amended*.json`, `refs*.json` (as listas esperadas) |
+| leitura do projeto, conferida | `tools/bill_verify.py` | `data/bill/verify.json`: os dispositivos de cada artigo lidos de novo dos dois PDFs |
+| achados do projeto | `tools/bill_faults.py` (+ `review/bill/`) | `results/bill-lint.*`, `results/bill-faults.json` |
+| o projeto em Lean | `tools/bill_gen.py` | `BrLaw/Bill/Data*.lean`, `BrLaw/Bill/Amended.lean`, `BrLaw/Bill/Lint/*.lean` |
+| índice | `tools/index.py` | `index/`, `docs/search.json` |
 | prova | `lake build BrLaw` | cada teorema verificado pelo núcleo |
 | auditoria | `tools/no_sorry.py`, `tools/axioms.lean` | nenhuma tática proibida; os axiomas de cada teorema principal |
 

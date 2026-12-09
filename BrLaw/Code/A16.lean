@@ -4,6 +4,9 @@ import BrLaw.Kernel.Basic
 
 namespace BrLaw.Code
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO X Do Penhor, da Hipoteca e da Anticrese › CAPÍTULO II Do Penhor › Seção VIII Do Penhor de Veículos
+
+Art. 1.464. Tem o credor direito a verificar o estado do veículo empenhado, inspecionando-o onde se achar, por si ou por pessoa que credenciar. -/
 def art_1_464 : Art :=
   { label := "1.464", num := 1464, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO X Do Penhor, da Hipoteca e da Anticrese", "CAPÍTULO II Do Penhor", "Seção VIII Do Penhor de Veículos"],
@@ -13,6 +16,9 @@ def art_1_464 : Art :=
       words := "Tem o credor direito a verificar o estado do veículo empenhado, inspecionando-o onde se achar, por si ou por pessoa que credenciar.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO X Do Penhor, da Hipoteca e da Anticrese › CAPÍTULO II Do Penhor › Seção VIII Do Penhor de Veículos
+
+Art. 1.465. A alienação, ou a mudança, do veículo empenhado sem prévia comunicação ao credor importa no vencimento antecipado do crédito pignoratício. -/
 def art_1_465 : Art :=
   { label := "1.465", num := 1465, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO X Do Penhor, da Hipoteca e da Anticrese", "CAPÍTULO II Do Penhor", "Seção VIII Do Penhor de Veículos"],
@@ -22,6 +28,9 @@ def art_1_465 : Art :=
       words := "A alienação, ou a mudança, do veículo empenhado sem prévia comunicação ao credor importa no vencimento antecipado do crédito pignoratício.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO X Do Penhor, da Hipoteca e da Anticrese › CAPÍTULO II Do Penhor › Seção VIII Do Penhor de Veículos
+
+Art. 1.466. O penhor de veículos só se pode convencionar pelo prazo máximo de dois anos, prorrogável até o limite de igual tempo, averbada a prorrogação à margem do registro respectivo. -/
 def art_1_466 : Art :=
   { label := "1.466", num := 1466, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO X Do Penhor, da Hipoteca e da Anticrese", "CAPÍTULO II Do Penhor", "Seção VIII Do Penhor de Veículos"],
@@ -31,6 +40,13 @@ def art_1_466 : Art :=
       words := "O penhor de veículos só se pode convencionar pelo prazo máximo de dois anos, prorrogável até o limite de igual tempo, averbada a prorrogação à margem do registro respectivo.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO X Do Penhor, da Hipoteca e da Anticrese › CAPÍTULO II Do Penhor › Seção IX Do Penhor Legal
+
+Art. 1.467. São credores pignoratícios, independentemente de convenção:
+
+I - os hospedeiros, ou fornecedores de pousada ou alimento, sobre as bagagens, móveis, jóias ou dinheiro que os seus consumidores ou fregueses tiverem consigo nas respectivas casas ou estabelecimentos, pelas despesas ou consumo que aí tiverem feito;
+
+II - o dono do prédio rústico ou urbano, sobre os bens móveis que o rendeiro ou inquilino tiver guarnecendo o mesmo prédio, pelos aluguéis ou rendas. -/
 def art_1_467 : Art :=
   { label := "1.467", num := 1467, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO X Do Penhor, da Hipoteca e da Anticrese", "CAPÍTULO II Do Penhor", "Seção IX Do Penhor Legal"],
@@ -46,6 +62,9 @@ def art_1_467 : Art :=
       words := "o dono do prédio rústico ou urbano, sobre os bens móveis que o rendeiro ou inquilino tiver guarnecendo o mesmo prédio, pelos aluguéis ou rendas.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO X Do Penhor, da Hipoteca e da Anticrese › CAPÍTULO II Do Penhor › Seção IX Do Penhor Legal
+
+Art. 1.468. A conta das dívidas enumeradas no inciso I do artigo antecedente será extraída conforme a tabela impressa, prévia e ostensivamente exposta na casa, dos preços de hospedagem, da pensão ou dos gêneros fornecidos, sob pena de nulidade do penhor. -/
 def art_1_468 : Art :=
   { label := "1.468", num := 1468, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO X Do Penhor, da Hipoteca e da Anticrese", "CAPÍTULO II Do Penhor", "Seção IX Do Penhor Legal"],
@@ -55,6 +74,9 @@ def art_1_468 : Art :=
       words := "A conta das dívidas enumeradas no inciso I do artigo antecedente será extraída conforme a tabela impressa, prévia e ostensivamente exposta na casa, dos preços de hospedagem, da pensão ou dos gêneros fornecidos, sob pena de nulidade do penhor.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO X Do Penhor, da Hipoteca e da Anticrese › CAPÍTULO II Do Penhor › Seção IX Do Penhor Legal
+
+Art. 1.469. Em cada um dos casos do art. 1.467, o credor poderá tomar em garantia um ou mais objetos até o valor da dívida. -/
 def art_1_469 : Art :=
   { label := "1.469", num := 1469, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO X Do Penhor, da Hipoteca e da Anticrese", "CAPÍTULO II Do Penhor", "Seção IX Do Penhor Legal"],
@@ -64,6 +86,9 @@ def art_1_469 : Art :=
       words := "Em cada um dos casos do art. 1.467, o credor poderá tomar em garantia um ou mais objetos até o valor da dívida.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO X Do Penhor, da Hipoteca e da Anticrese › CAPÍTULO II Do Penhor › Seção IX Do Penhor Legal
+
+Art. 1.470. Os credores, compreendidos no art. 1.467, podem fazer efetivo o penhor, antes de recorrerem à autoridade judiciária, sempre que haja perigo na demora, dando aos devedores comprovante dos bens de que se apossarem. -/
 def art_1_470 : Art :=
   { label := "1.470", num := 1470, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO X Do Penhor, da Hipoteca e da Anticrese", "CAPÍTULO II Do Penhor", "Seção IX Do Penhor Legal"],
@@ -73,6 +98,9 @@ def art_1_470 : Art :=
       words := "Os credores, compreendidos no art. 1.467, podem fazer efetivo o penhor, antes de recorrerem à autoridade judiciária, sempre que haja perigo na demora, dando aos devedores comprovante dos bens de que se apossarem.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO X Do Penhor, da Hipoteca e da Anticrese › CAPÍTULO II Do Penhor › Seção IX Do Penhor Legal
+
+Art. 1.471. Tomado o penhor, requererá o credor, ato contínuo, a sua homologação judicial. -/
 def art_1_471 : Art :=
   { label := "1.471", num := 1471, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO X Do Penhor, da Hipoteca e da Anticrese", "CAPÍTULO II Do Penhor", "Seção IX Do Penhor Legal"],
@@ -82,6 +110,9 @@ def art_1_471 : Art :=
       words := "Tomado o penhor, requererá o credor, ato contínuo, a sua homologação judicial.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO X Do Penhor, da Hipoteca e da Anticrese › CAPÍTULO II Do Penhor › Seção IX Do Penhor Legal
+
+Art. 1.472. Pode o locatário impedir a constituição do penhor mediante caução idônea. -/
 def art_1_472 : Art :=
   { label := "1.472", num := 1472, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO X Do Penhor, da Hipoteca e da Anticrese", "CAPÍTULO II Do Penhor", "Seção IX Do Penhor Legal"],
@@ -91,6 +122,35 @@ def art_1_472 : Art :=
       words := "Pode o locatário impedir a constituição do penhor mediante caução idônea.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO X Do Penhor, da Hipoteca e da Anticrese › CAPÍTULO III Da Hipoteca › Seção I Disposições Gerais
+
+Art. 1.473. Podem ser objeto de hipoteca:
+
+I - os imóveis e os acessórios dos imóveis conjuntamente com eles;
+
+II - o domínio direto;
+
+III - o domínio útil;
+
+IV - as estradas de ferro;
+
+V - os recursos naturais a que se refere o art. 1.230, independentemente do solo onde se acham;
+
+VI - os navios;
+
+VII - as aeronaves.
+
+VIII - o direito de uso especial para fins de moradia;
+
+IX - o direito real de uso;
+
+X - a propriedade superficiária;
+
+XI - os direitos oriundos da imissão provisória na posse, quando concedida à União, aos Estados, ao Distrito Federal, aos Municípios ou às suas entidades delegadas e a respectiva cessão e promessa de cessão.
+
+§ 1º A hipoteca dos navios e das aeronaves reger-se-á pelo disposto em lei especial.
+
+§ 2º Os direitos de garantia instituídos nas hipóteses dos incisos IX e X do caput deste artigo ficam limitados à duração da concessão ou direito de superfície, caso tenham sido transferidos por período determinado. -/
 def art_1_473 : Art :=
   { label := "1.473", num := 1473, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO X Do Penhor, da Hipoteca e da Anticrese", "CAPÍTULO III Da Hipoteca", "Seção I Disposições Gerais"],
@@ -139,6 +199,9 @@ def art_1_473 : Art :=
       words := "Os direitos de garantia instituídos nas hipóteses dos incisos IX e X do caput deste artigo ficam limitados à duração da concessão ou direito de superfície, caso tenham sido transferidos por período determinado.",
       notes := ["Incluído pela Lei nº 11.481, de 2007"] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO X Do Penhor, da Hipoteca e da Anticrese › CAPÍTULO III Da Hipoteca › Seção I Disposições Gerais
+
+Art. 1.474. A hipoteca abrange todas as acessões, melhoramentos ou construções do imóvel. Subsistem os ônus reais constituídos e registrados, anteriormente à hipoteca, sobre o mesmo imóvel. -/
 def art_1_474 : Art :=
   { label := "1.474", num := 1474, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO X Do Penhor, da Hipoteca e da Anticrese", "CAPÍTULO III Da Hipoteca", "Seção I Disposições Gerais"],
@@ -148,6 +211,11 @@ def art_1_474 : Art :=
       words := "A hipoteca abrange todas as acessões, melhoramentos ou construções do imóvel. Subsistem os ônus reais constituídos e registrados, anteriormente à hipoteca, sobre o mesmo imóvel.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO X Do Penhor, da Hipoteca e da Anticrese › CAPÍTULO III Da Hipoteca › Seção I Disposições Gerais
+
+Art. 1.475. É nula a cláusula que proíbe ao proprietário alienar imóvel hipotecado.
+
+Parágrafo único Pode convencionar-se que vencerá o crédito hipotecário, se o imóvel for alienado. -/
 def art_1_475 : Art :=
   { label := "1.475", num := 1475, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO X Do Penhor, da Hipoteca e da Anticrese", "CAPÍTULO III Da Hipoteca", "Seção I Disposições Gerais"],
@@ -160,6 +228,9 @@ def art_1_475 : Art :=
       words := "Pode convencionar-se que vencerá o crédito hipotecário, se o imóvel for alienado.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO X Do Penhor, da Hipoteca e da Anticrese › CAPÍTULO III Da Hipoteca › Seção I Disposições Gerais
+
+Art. 1.476. O dono do imóvel hipotecado pode constituir outra hipoteca sobre ele, mediante novo título, em favor do mesmo ou de outro credor. -/
 def art_1_476 : Art :=
   { label := "1.476", num := 1476, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO X Do Penhor, da Hipoteca e da Anticrese", "CAPÍTULO III Da Hipoteca", "Seção I Disposições Gerais"],
@@ -169,6 +240,13 @@ def art_1_476 : Art :=
       words := "O dono do imóvel hipotecado pode constituir outra hipoteca sobre ele, mediante novo título, em favor do mesmo ou de outro credor.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO X Do Penhor, da Hipoteca e da Anticrese › CAPÍTULO III Da Hipoteca › Seção I Disposições Gerais
+
+Art. 1.477. Salvo o caso de insolvência do devedor, o credor da segunda hipoteca, embora vencida, não poderá executar o imóvel antes de vencida a primeira.
+
+§ 1º Não se considera insolvente o devedor por faltar ao pagamento das obrigações garantidas por hipotecas posteriores à primeira.
+
+§ 2º O inadimplemento da obrigação garantida por hipoteca faculta ao credor declarar vencidas as demais obrigações de que for titular garantidas pelo mesmo imóvel. -/
 def art_1_477 : Art :=
   { label := "1.477", num := 1477, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO X Do Penhor, da Hipoteca e da Anticrese", "CAPÍTULO III Da Hipoteca", "Seção I Disposições Gerais"],
@@ -184,6 +262,11 @@ def art_1_477 : Art :=
       words := "O inadimplemento da obrigação garantida por hipoteca faculta ao credor declarar vencidas as demais obrigações de que for titular garantidas pelo mesmo imóvel.",
       notes := ["Incluído pela Lei nº 14.711, de 2023"] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO X Do Penhor, da Hipoteca e da Anticrese › CAPÍTULO III Da Hipoteca › Seção I Disposições Gerais
+
+Art. 1.478. O credor hipotecário que efetuar o pagamento, a qualquer tempo, das dívidas garantidas pelas hipotecas anteriores sub-rogar-se-á nos seus direitos, sem prejuízo dos que lhe competirem contra o devedor comum.
+
+Parágrafo único Se o primeiro credor estiver promovendo a execução da hipoteca, o credor da segunda depositará a importância do débito e as despesas judiciais. -/
 def art_1_478 : Art :=
   { label := "1.478", num := 1478, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO X Do Penhor, da Hipoteca e da Anticrese", "CAPÍTULO III Da Hipoteca", "Seção I Disposições Gerais"],
@@ -196,6 +279,9 @@ def art_1_478 : Art :=
       words := "Se o primeiro credor estiver promovendo a execução da hipoteca, o credor da segunda depositará a importância do débito e as despesas judiciais.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO X Do Penhor, da Hipoteca e da Anticrese › CAPÍTULO III Da Hipoteca › Seção I Disposições Gerais
+
+Art. 1.479. O adquirente do imóvel hipotecado, desde que não se tenha obrigado pessoalmente a pagar as dívidas aos credores hipotecários, poderá exonerar-se da hipoteca, abandonando-lhes o imóvel. -/
 def art_1_479 : Art :=
   { label := "1.479", num := 1479, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO X Do Penhor, da Hipoteca e da Anticrese", "CAPÍTULO III Da Hipoteca", "Seção I Disposições Gerais"],
@@ -205,6 +291,11 @@ def art_1_479 : Art :=
       words := "O adquirente do imóvel hipotecado, desde que não se tenha obrigado pessoalmente a pagar as dívidas aos credores hipotecários, poderá exonerar-se da hipoteca, abandonando-lhes o imóvel.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO X Do Penhor, da Hipoteca e da Anticrese › CAPÍTULO III Da Hipoteca › Seção I Disposições Gerais
+
+Art. 1.480. O adquirente notificará o vendedor e os credores hipotecários, deferindo-lhes, conjuntamente, a posse do imóvel, ou o depositará em juízo.
+
+Parágrafo único Poderá o adquirente exercer a faculdade de abandonar o imóvel hipotecado, até as vinte e quatro horas subseqüentes à citação, com que se inicia o procedimento executivo. -/
 def art_1_480 : Art :=
   { label := "1.480", num := 1480, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO X Do Penhor, da Hipoteca e da Anticrese", "CAPÍTULO III Da Hipoteca", "Seção I Disposições Gerais"],
@@ -217,6 +308,17 @@ def art_1_480 : Art :=
       words := "Poderá o adquirente exercer a faculdade de abandonar o imóvel hipotecado, até as vinte e quatro horas subseqüentes à citação, com que se inicia o procedimento executivo.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO X Do Penhor, da Hipoteca e da Anticrese › CAPÍTULO III Da Hipoteca › Seção I Disposições Gerais
+
+Art. 1.481. Dentro em trinta dias, contados do registro do título aquisitivo, tem o adquirente do imóvel hipotecado o direito de remi-lo, citando os credores hipotecários e propondo importância não inferior ao preço por que o adquiriu.
+
+§ 1 o Se o credor impugnar o preço da aquisição ou a importância oferecida, realizar-se-á licitação, efetuando-se a venda judicial a quem oferecer maior preço, assegurada preferência ao adquirente do imóvel.
+
+§ 2 o Não impugnado pelo credor, o preço da aquisição ou o preço proposto pelo adquirente, haver-se-á por definitivamente fixado para a remissão do imóvel, que ficará livre de hipoteca, uma vez pago ou depositado o preço.
+
+§ 3 o Se o adquirente deixar de remir o imóvel, sujeitando-o a execução, ficará obrigado a ressarcir os credores hipotecários da desvalorização que, por sua culpa, o mesmo vier a sofrer, além das despesas judiciais da execução.
+
+§ 4 o Disporá de ação regressiva contra o vendedor o adquirente que ficar privado do imóvel em conseqüência de licitação ou penhora, o que pagar a hipoteca, o que, por causa de adjudicação ou licitação, desembolsar com o pagamento da hipoteca importância excedente à da compra e o que suportar custas e despesas judiciais. -/
 def art_1_481 : Art :=
   { label := "1.481", num := 1481, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO X Do Penhor, da Hipoteca e da Anticrese", "CAPÍTULO III Da Hipoteca", "Seção I Disposições Gerais"],
@@ -238,6 +340,9 @@ def art_1_481 : Art :=
       words := "Disporá de ação regressiva contra o vendedor o adquirente que ficar privado do imóvel em conseqüência de licitação ou penhora, o que pagar a hipoteca, o que, por causa de adjudicação ou licitação, desembolsar com o pagamento da hipoteca importância excedente à da compra e o que suportar custas e despesas judiciais.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO X Do Penhor, da Hipoteca e da Anticrese › CAPÍTULO III Da Hipoteca › Seção I Disposições Gerais
+
+Art. 1.482. (Revogado) -/
 def art_1_482 : Art :=
   { label := "1.482", num := 1482, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO X Do Penhor, da Hipoteca e da Anticrese", "CAPÍTULO III Da Hipoteca", "Seção I Disposições Gerais"],
@@ -247,6 +352,9 @@ def art_1_482 : Art :=
       words := "",
       notes := ["Revogado pela Lei n º 13.105, de 2015", "Vigência"] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO X Do Penhor, da Hipoteca e da Anticrese › CAPÍTULO III Da Hipoteca › Seção I Disposições Gerais
+
+Art. 1.483. (Revogado) -/
 def art_1_483 : Art :=
   { label := "1.483", num := 1483, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO X Do Penhor, da Hipoteca e da Anticrese", "CAPÍTULO III Da Hipoteca", "Seção I Disposições Gerais"],
@@ -256,6 +364,9 @@ def art_1_483 : Art :=
       words := "",
       notes := ["Revogado pela Lei n º 13.105, de 2015", "Vigência"] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO X Do Penhor, da Hipoteca e da Anticrese › CAPÍTULO III Da Hipoteca › Seção I Disposições Gerais
+
+Art. 1.484. É lícito aos interessados fazer constar das escrituras o valor entre si ajustado dos imóveis hipotecados, o qual, devidamente atualizado, será a base para as arrematações, adjudicações e remições, dispensada a avaliação. -/
 def art_1_484 : Art :=
   { label := "1.484", num := 1484, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO X Do Penhor, da Hipoteca e da Anticrese", "CAPÍTULO III Da Hipoteca", "Seção I Disposições Gerais"],
@@ -265,6 +376,9 @@ def art_1_484 : Art :=
       words := "É lícito aos interessados fazer constar das escrituras o valor entre si ajustado dos imóveis hipotecados, o qual, devidamente atualizado, será a base para as arrematações, adjudicações e remições, dispensada a avaliação.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO X Do Penhor, da Hipoteca e da Anticrese › CAPÍTULO III Da Hipoteca › Seção I Disposições Gerais
+
+Art. 1.485. Mediante simples averbação, requerida por ambas as partes, poderá prorrogar-se a hipoteca, até 30 (trinta) anos da data do contrato. Desde que perfaça esse prazo, só poderá subsistir o contrato de hipoteca reconstituindo-se por novo título e novo registro; e, nesse caso, lhe será mantida a precedência, que então lhe competir. -/
 def art_1_485 : Art :=
   { label := "1.485", num := 1485, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO X Do Penhor, da Hipoteca e da Anticrese", "CAPÍTULO III Da Hipoteca", "Seção I Disposições Gerais"],
@@ -274,6 +388,9 @@ def art_1_485 : Art :=
       words := "Mediante simples averbação, requerida por ambas as partes, poderá prorrogar-se a hipoteca, até 30 (trinta) anos da data do contrato. Desde que perfaça esse prazo, só poderá subsistir o contrato de hipoteca reconstituindo-se por novo título e novo registro; e, nesse caso, lhe será mantida a precedência, que então lhe competir.",
       notes := ["Redação dada pela Lei nº 10.931, de 2004"] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO X Do Penhor, da Hipoteca e da Anticrese › CAPÍTULO III Da Hipoteca › Seção I Disposições Gerais
+
+Art. 1.486. Podem o credor e o devedor, no ato constitutivo da hipoteca, autorizar a emissão da correspondente cédula hipotecária, na forma e para os fins previstos em lei especial. -/
 def art_1_486 : Art :=
   { label := "1.486", num := 1486, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO X Do Penhor, da Hipoteca e da Anticrese", "CAPÍTULO III Da Hipoteca", "Seção I Disposições Gerais"],
@@ -283,6 +400,13 @@ def art_1_486 : Art :=
       words := "Podem o credor e o devedor, no ato constitutivo da hipoteca, autorizar a emissão da correspondente cédula hipotecária, na forma e para os fins previstos em lei especial.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO X Do Penhor, da Hipoteca e da Anticrese › CAPÍTULO III Da Hipoteca › Seção I Disposições Gerais
+
+Art. 1.487. A hipoteca pode ser constituída para garantia de dívida futura ou condicionada, desde que determinado o valor máximo do crédito a ser garantido.
+
+§ 1 o Nos casos deste artigo, a execução da hipoteca dependerá de prévia e expressa concordância do devedor quanto à verificação da condição, ou ao montante da dívida.
+
+§ 2 o Havendo divergência entre o credor e o devedor, caberá àquele fazer prova de seu crédito. Reconhecido este, o devedor responderá, inclusive, por perdas e danos, em razão da superveniente desvalorização do imóvel. -/
 def art_1_487 : Art :=
   { label := "1.487", num := 1487, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO X Do Penhor, da Hipoteca e da Anticrese", "CAPÍTULO III Da Hipoteca", "Seção I Disposições Gerais"],
@@ -298,6 +422,19 @@ def art_1_487 : Art :=
       words := "Havendo divergência entre o credor e o devedor, caberá àquele fazer prova de seu crédito. Reconhecido este, o devedor responderá, inclusive, por perdas e danos, em razão da superveniente desvalorização do imóvel.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO X Do Penhor, da Hipoteca e da Anticrese › CAPÍTULO III Da Hipoteca › Seção I Disposições Gerais
+
+Art. 1.487-A. A hipoteca poderá, por requerimento do proprietário, ser posteriormente estendida para garantir novas obrigações em favor do mesmo credor, mantidos o registro e a publicidade originais, mas respeitada, em relação à extensão, a prioridade de direitos contraditórios ingressos na matrícula do imóvel.
+
+§ 1º A extensão da hipoteca não poderá exceder ao prazo e ao valor máximo garantido constantes da especialização da garantia original.
+
+§ 2º A extensão da hipoteca será objeto de averbação subsequente na matrícula do imóvel, assegurada a preferência creditória em favor da:
+
+I - obrigação inicial, em relação às obrigações alcançadas pela extensão da hipoteca;
+
+II - obrigação mais antiga, considerando-se o tempo da averbação, no caso de mais de uma extensão de hipoteca.
+
+§ 3º Na hipótese de superveniente multiplicidade de credores garantidos pela mesma hipoteca estendida, apenas o credor titular do crédito mais prioritário, conforme estabelecido no § 2º deste artigo, poderá promover a execução judicial ou extrajudicial da garantia, exceto se convencionado de modo diverso por todos os credores. -/
 def art_1_487_A : Art :=
   { label := "1.487-A", num := 1487, suffix := "A", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO X Do Penhor, da Hipoteca e da Anticrese", "CAPÍTULO III Da Hipoteca", "Seção I Disposições Gerais"],
@@ -322,6 +459,15 @@ def art_1_487_A : Art :=
       words := "Na hipótese de superveniente multiplicidade de credores garantidos pela mesma hipoteca estendida, apenas o credor titular do crédito mais prioritário, conforme estabelecido no § 2º deste artigo, poderá promover a execução judicial ou extrajudicial da garantia, exceto se convencionado de modo diverso por todos os credores.",
       notes := ["Incluído pela Lei nº 14.711, de 2023"] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO X Do Penhor, da Hipoteca e da Anticrese › CAPÍTULO III Da Hipoteca › Seção I Disposições Gerais
+
+Art. 1.488. Se o imóvel, dado em garantia hipotecária, vier a ser loteado, ou se nele se constituir condomínio edilício, poderá o ônus ser dividido, gravando cada lote ou unidade autônoma, se o requererem ao juiz o credor, o devedor ou os donos, obedecida a proporção entre o valor de cada um deles e o crédito.
+
+§ 1 o O credor só poderá se opor ao pedido de desmembramento do ônus, provando que o mesmo importa em diminuição de sua garantia.
+
+§ 2 o Salvo convenção em contrário, todas as despesas judiciais ou extrajudiciais necessárias ao desmembramento do ônus correm por conta de quem o requerer.
+
+§ 3 o O desmembramento do ônus não exonera o devedor originário da responsabilidade a que se refere o art. 1.430, salvo anuência do credor. -/
 def art_1_488 : Art :=
   { label := "1.488", num := 1488, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO X Do Penhor, da Hipoteca e da Anticrese", "CAPÍTULO III Da Hipoteca", "Seção I Disposições Gerais"],
@@ -340,6 +486,19 @@ def art_1_488 : Art :=
       words := "O desmembramento do ônus não exonera o devedor originário da responsabilidade a que se refere o art. 1.430, salvo anuência do credor.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO X Do Penhor, da Hipoteca e da Anticrese › CAPÍTULO III Da Hipoteca › Seção II Da Hipoteca Legal
+
+Art. 1.489. A lei confere hipoteca:
+
+I - às pessoas de direito público interno (art. 41) sobre os imóveis pertencentes aos encarregados da cobrança, guarda ou administração dos respectivos fundos e rendas;
+
+II - aos filhos, sobre os imóveis do pai ou da mãe que passar a outras núpcias, antes de fazer o inventário do casal anterior;
+
+III - ao ofendido, ou aos seus herdeiros, sobre os imóveis do delinqüente, para satisfação do dano causado pelo delito e pagamento das despesas judiciais;
+
+IV - ao co-herdeiro, para garantia do seu quinhão ou torna da partilha, sobre o imóvel adjudicado ao herdeiro reponente;
+
+V - ao credor sobre o imóvel arrematado, para garantia do pagamento do restante do preço da arrematação. -/
 def art_1_489 : Art :=
   { label := "1.489", num := 1489, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO X Do Penhor, da Hipoteca e da Anticrese", "CAPÍTULO III Da Hipoteca", "Seção II Da Hipoteca Legal"],
@@ -364,6 +523,9 @@ def art_1_489 : Art :=
       words := "ao credor sobre o imóvel arrematado, para garantia do pagamento do restante do preço da arrematação.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO X Do Penhor, da Hipoteca e da Anticrese › CAPÍTULO III Da Hipoteca › Seção II Da Hipoteca Legal
+
+Art. 1.490. O credor da hipoteca legal, ou quem o represente, poderá, provando a insuficiência dos imóveis especializados, exigir do devedor que seja reforçado com outros. -/
 def art_1_490 : Art :=
   { label := "1.490", num := 1490, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO X Do Penhor, da Hipoteca e da Anticrese", "CAPÍTULO III Da Hipoteca", "Seção II Da Hipoteca Legal"],
@@ -373,6 +535,9 @@ def art_1_490 : Art :=
       words := "O credor da hipoteca legal, ou quem o represente, poderá, provando a insuficiência dos imóveis especializados, exigir do devedor que seja reforçado com outros.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO X Do Penhor, da Hipoteca e da Anticrese › CAPÍTULO III Da Hipoteca › Seção II Da Hipoteca Legal
+
+Art. 1.491. A hipoteca legal pode ser substituída por caução de títulos da dívida pública federal ou estadual, recebidos pelo valor de sua cotação mínima no ano corrente; ou por outra garantia, a critério do juiz, a requerimento do devedor. -/
 def art_1_491 : Art :=
   { label := "1.491", num := 1491, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO X Do Penhor, da Hipoteca e da Anticrese", "CAPÍTULO III Da Hipoteca", "Seção II Da Hipoteca Legal"],
@@ -382,6 +547,11 @@ def art_1_491 : Art :=
       words := "A hipoteca legal pode ser substituída por caução de títulos da dívida pública federal ou estadual, recebidos pelo valor de sua cotação mínima no ano corrente; ou por outra garantia, a critério do juiz, a requerimento do devedor.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO X Do Penhor, da Hipoteca e da Anticrese › CAPÍTULO III Da Hipoteca › Seção III Do Registro da Hipoteca
+
+Art. 1.492. As hipotecas serão registradas no cartório do lugar do imóvel, ou no de cada um deles, se o título se referir a mais de um.
+
+Parágrafo único Compete aos interessados, exibido o título, requerer o registro da hipoteca. -/
 def art_1_492 : Art :=
   { label := "1.492", num := 1492, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO X Do Penhor, da Hipoteca e da Anticrese", "CAPÍTULO III Da Hipoteca", "Seção III Do Registro da Hipoteca"],
@@ -394,6 +564,11 @@ def art_1_492 : Art :=
       words := "Compete aos interessados, exibido o título, requerer o registro da hipoteca.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO X Do Penhor, da Hipoteca e da Anticrese › CAPÍTULO III Da Hipoteca › Seção III Do Registro da Hipoteca
+
+Art. 1.493. Os registros e averbações seguirão a ordem em que forem requeridas, verificando-se ela pela da sua numeração sucessiva no protocolo.
+
+Parágrafo único O número de ordem determina a prioridade, e esta a preferência entre as hipotecas. -/
 def art_1_493 : Art :=
   { label := "1.493", num := 1493, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO X Do Penhor, da Hipoteca e da Anticrese", "CAPÍTULO III Da Hipoteca", "Seção III Do Registro da Hipoteca"],
@@ -406,6 +581,9 @@ def art_1_493 : Art :=
       words := "O número de ordem determina a prioridade, e esta a preferência entre as hipotecas.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO X Do Penhor, da Hipoteca e da Anticrese › CAPÍTULO III Da Hipoteca › Seção III Do Registro da Hipoteca
+
+Art. 1.494. (Revogado) -/
 def art_1_494 : Art :=
   { label := "1.494", num := 1494, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO X Do Penhor, da Hipoteca e da Anticrese", "CAPÍTULO III Da Hipoteca", "Seção III Do Registro da Hipoteca"],
@@ -415,6 +593,9 @@ def art_1_494 : Art :=
       words := "",
       notes := ["Revogado pela Lei nº 14.382, de 2022"] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO X Do Penhor, da Hipoteca e da Anticrese › CAPÍTULO III Da Hipoteca › Seção III Do Registro da Hipoteca
+
+Art. 1.495. Quando se apresentar ao oficial do registro título de hipoteca que mencione a constituição de anterior, não registrada, sobrestará ele na inscrição da nova, depois de a prenotar, até trinta dias, aguardando que o interessado inscreva a precedente; esgotado o prazo, sem que se requeira a inscrição desta, a hipoteca ulterior será registrada e obterá preferência. -/
 def art_1_495 : Art :=
   { label := "1.495", num := 1495, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO X Do Penhor, da Hipoteca e da Anticrese", "CAPÍTULO III Da Hipoteca", "Seção III Do Registro da Hipoteca"],
@@ -424,6 +605,9 @@ def art_1_495 : Art :=
       words := "Quando se apresentar ao oficial do registro título de hipoteca que mencione a constituição de anterior, não registrada, sobrestará ele na inscrição da nova, depois de a prenotar, até trinta dias, aguardando que o interessado inscreva a precedente; esgotado o prazo, sem que se requeira a inscrição desta, a hipoteca ulterior será registrada e obterá preferência.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO X Do Penhor, da Hipoteca e da Anticrese › CAPÍTULO III Da Hipoteca › Seção III Do Registro da Hipoteca
+
+Art. 1.496. Se tiver dúvida sobre a legalidade do registro requerido, o oficial fará, ainda assim, a prenotação do pedido. Se a dúvida, dentro em noventa dias, for julgada improcedente, o registro efetuar-se-á com o mesmo número que teria na data da prenotação; no caso contrário, cancelada esta, receberá o registro o número correspondente à data em que se tornar a requerer. -/
 def art_1_496 : Art :=
   { label := "1.496", num := 1496, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO X Do Penhor, da Hipoteca e da Anticrese", "CAPÍTULO III Da Hipoteca", "Seção III Do Registro da Hipoteca"],
@@ -433,6 +617,13 @@ def art_1_496 : Art :=
       words := "Se tiver dúvida sobre a legalidade do registro requerido, o oficial fará, ainda assim, a prenotação do pedido. Se a dúvida, dentro em noventa dias, for julgada improcedente, o registro efetuar-se-á com o mesmo número que teria na data da prenotação; no caso contrário, cancelada esta, receberá o registro o número correspondente à data em que se tornar a requerer.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO X Do Penhor, da Hipoteca e da Anticrese › CAPÍTULO III Da Hipoteca › Seção III Do Registro da Hipoteca
+
+Art. 1.497. As hipotecas legais, de qualquer natureza, deverão ser registradas e especializadas.
+
+§ 1 o O registro e a especialização das hipotecas legais incumbem a quem está obrigado a prestar a garantia, mas os interessados podem promover a inscrição delas, ou solicitar ao Ministério Público que o faça.
+
+§ 2 o As pessoas, às quais incumbir o registro e a especialização das hipotecas legais, estão sujeitas a perdas e danos pela omissão. -/
 def art_1_497 : Art :=
   { label := "1.497", num := 1497, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO X Do Penhor, da Hipoteca e da Anticrese", "CAPÍTULO III Da Hipoteca", "Seção III Do Registro da Hipoteca"],
@@ -448,6 +639,9 @@ def art_1_497 : Art :=
       words := "As pessoas, às quais incumbir o registro e a especialização das hipotecas legais, estão sujeitas a perdas e danos pela omissão.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO X Do Penhor, da Hipoteca e da Anticrese › CAPÍTULO III Da Hipoteca › Seção III Do Registro da Hipoteca
+
+Art. 1.498. Vale o registro da hipoteca, enquanto a obrigação perdurar; mas a especialização, em completando vinte anos, deve ser renovada. -/
 def art_1_498 : Art :=
   { label := "1.498", num := 1498, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO X Do Penhor, da Hipoteca e da Anticrese", "CAPÍTULO III Da Hipoteca", "Seção III Do Registro da Hipoteca"],
@@ -457,6 +651,21 @@ def art_1_498 : Art :=
       words := "Vale o registro da hipoteca, enquanto a obrigação perdurar; mas a especialização, em completando vinte anos, deve ser renovada.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO X Do Penhor, da Hipoteca e da Anticrese › CAPÍTULO III Da Hipoteca › Seção IV Da Extinção da Hipoteca
+
+Art. 1.499. A hipoteca extingue-se:
+
+I - pela extinção da obrigação principal;
+
+II - pelo perecimento da coisa;
+
+III - pela resolução da propriedade;
+
+IV - pela renúncia do credor;
+
+V - pela remição;
+
+VI - pela arrematação ou adjudicação. -/
 def art_1_499 : Art :=
   { label := "1.499", num := 1499, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO X Do Penhor, da Hipoteca e da Anticrese", "CAPÍTULO III Da Hipoteca", "Seção IV Da Extinção da Hipoteca"],
@@ -484,6 +693,9 @@ def art_1_499 : Art :=
       words := "pela arrematação ou adjudicação.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO X Do Penhor, da Hipoteca e da Anticrese › CAPÍTULO III Da Hipoteca › Seção IV Da Extinção da Hipoteca
+
+Art. 1.500. Extingue-se ainda a hipoteca com a averbação, no Registro de Imóveis, do cancelamento do registro, à vista da respectiva prova. -/
 def art_1_500 : Art :=
   { label := "1.500", num := 1500, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO X Do Penhor, da Hipoteca e da Anticrese", "CAPÍTULO III Da Hipoteca", "Seção IV Da Extinção da Hipoteca"],
@@ -493,6 +705,9 @@ def art_1_500 : Art :=
       words := "Extingue-se ainda a hipoteca com a averbação, no Registro de Imóveis, do cancelamento do registro, à vista da respectiva prova.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO X Do Penhor, da Hipoteca e da Anticrese › CAPÍTULO III Da Hipoteca › Seção IV Da Extinção da Hipoteca
+
+Art. 1.501. Não extinguirá a hipoteca, devidamente registrada, a arrematação ou adjudicação, sem que tenham sido notificados judicialmente os respectivos credores hipotecários, que não forem de qualquer modo partes na execução. -/
 def art_1_501 : Art :=
   { label := "1.501", num := 1501, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO X Do Penhor, da Hipoteca e da Anticrese", "CAPÍTULO III Da Hipoteca", "Seção IV Da Extinção da Hipoteca"],
@@ -502,6 +717,9 @@ def art_1_501 : Art :=
       words := "Não extinguirá a hipoteca, devidamente registrada, a arrematação ou adjudicação, sem que tenham sido notificados judicialmente os respectivos credores hipotecários, que não forem de qualquer modo partes na execução.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO X Do Penhor, da Hipoteca e da Anticrese › CAPÍTULO III Da Hipoteca › Seção V Da Hipoteca de Vias Férreas
+
+Art. 1.502. As hipotecas sobre as estradas de ferro serão registradas no Município da estação inicial da respectiva linha. -/
 def art_1_502 : Art :=
   { label := "1.502", num := 1502, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO X Do Penhor, da Hipoteca e da Anticrese", "CAPÍTULO III Da Hipoteca", "Seção V Da Hipoteca de Vias Férreas"],
@@ -511,6 +729,9 @@ def art_1_502 : Art :=
       words := "As hipotecas sobre as estradas de ferro serão registradas no Município da estação inicial da respectiva linha.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO X Do Penhor, da Hipoteca e da Anticrese › CAPÍTULO III Da Hipoteca › Seção V Da Hipoteca de Vias Férreas
+
+Art. 1.503. Os credores hipotecários não podem embaraçar a exploração da linha, nem contrariar as modificações, que a administração deliberar, no leito da estrada, em suas dependências, ou no seu material. -/
 def art_1_503 : Art :=
   { label := "1.503", num := 1503, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO X Do Penhor, da Hipoteca e da Anticrese", "CAPÍTULO III Da Hipoteca", "Seção V Da Hipoteca de Vias Férreas"],
@@ -520,6 +741,9 @@ def art_1_503 : Art :=
       words := "Os credores hipotecários não podem embaraçar a exploração da linha, nem contrariar as modificações, que a administração deliberar, no leito da estrada, em suas dependências, ou no seu material.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO X Do Penhor, da Hipoteca e da Anticrese › CAPÍTULO III Da Hipoteca › Seção V Da Hipoteca de Vias Férreas
+
+Art. 1.504. A hipoteca será circunscrita à linha ou às linhas especificadas na escritura e ao respectivo material de exploração, no estado em que ao tempo da execução estiverem; mas os credores hipotecários poderão opor-se à venda da estrada, à de suas linhas, de seus ramais ou de parte considerável do material de exploração; bem como à fusão com outra empresa, sempre que com isso a garantia do débito enfraquecer. -/
 def art_1_504 : Art :=
   { label := "1.504", num := 1504, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO X Do Penhor, da Hipoteca e da Anticrese", "CAPÍTULO III Da Hipoteca", "Seção V Da Hipoteca de Vias Férreas"],
@@ -529,6 +753,9 @@ def art_1_504 : Art :=
       words := "A hipoteca será circunscrita à linha ou às linhas especificadas na escritura e ao respectivo material de exploração, no estado em que ao tempo da execução estiverem; mas os credores hipotecários poderão opor-se à venda da estrada, à de suas linhas, de seus ramais ou de parte considerável do material de exploração; bem como à fusão com outra empresa, sempre que com isso a garantia do débito enfraquecer.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO X Do Penhor, da Hipoteca e da Anticrese › CAPÍTULO III Da Hipoteca › Seção V Da Hipoteca de Vias Férreas
+
+Art. 1.505. Na execução das hipotecas será intimado o representante da União ou do Estado, para, dentro em quinze dias, remir a estrada de ferro hipotecada, pagando o preço da arrematação ou da adjudicação. -/
 def art_1_505 : Art :=
   { label := "1.505", num := 1505, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO X Do Penhor, da Hipoteca e da Anticrese", "CAPÍTULO III Da Hipoteca", "Seção V Da Hipoteca de Vias Férreas"],
@@ -538,6 +765,13 @@ def art_1_505 : Art :=
       words := "Na execução das hipotecas será intimado o representante da União ou do Estado, para, dentro em quinze dias, remir a estrada de ferro hipotecada, pagando o preço da arrematação ou da adjudicação.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO X Do Penhor, da Hipoteca e da Anticrese › CAPÍTULO IV Da Anticrese
+
+Art. 1.506. Pode o devedor ou outrem por ele, com a entrega do imóvel ao credor, ceder-lhe o direito de perceber, em compensação da dívida, os frutos e rendimentos.
+
+§ 1 o É permitido estipular que os frutos e rendimentos do imóvel sejam percebidos pelo credor à conta de juros, mas se o seu valor ultrapassar a taxa máxima permitida em lei para as operações financeiras, o remanescente será imputado ao capital.
+
+§ 2 o Quando a anticrese recair sobre bem imóvel, este poderá ser hipotecado pelo devedor ao credor anticrético, ou a terceiros, assim como o imóvel hipotecado poderá ser dado em anticrese. -/
 def art_1_506 : Art :=
   { label := "1.506", num := 1506, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO X Do Penhor, da Hipoteca e da Anticrese", "CAPÍTULO IV Da Anticrese"],
@@ -553,6 +787,13 @@ def art_1_506 : Art :=
       words := "Quando a anticrese recair sobre bem imóvel, este poderá ser hipotecado pelo devedor ao credor anticrético, ou a terceiros, assim como o imóvel hipotecado poderá ser dado em anticrese.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO X Do Penhor, da Hipoteca e da Anticrese › CAPÍTULO IV Da Anticrese
+
+Art. 1.507. O credor anticrético pode administrar os bens dados em anticrese e fruir seus frutos e utilidades, mas deverá apresentar anualmente balanço, exato e fiel, de sua administração.
+
+§ 1 o Se o devedor anticrético não concordar com o que se contém no balanço, por ser inexato, ou ruinosa a administração, poderá impugná-lo, e, se o quiser, requerer a transformação em arrendamento, fixando o juiz o valor mensal do aluguel, o qual poderá ser corrigido anualmente.
+
+§ 2 o O credor anticrético pode, salvo pacto em sentido contrário, arrendar os bens dados em anticrese a terceiro, mantendo, até ser pago, direito de retenção do imóvel, embora o aluguel desse arrendamento não seja vinculativo para o devedor. -/
 def art_1_507 : Art :=
   { label := "1.507", num := 1507, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO X Do Penhor, da Hipoteca e da Anticrese", "CAPÍTULO IV Da Anticrese"],
@@ -568,6 +809,9 @@ def art_1_507 : Art :=
       words := "O credor anticrético pode, salvo pacto em sentido contrário, arrendar os bens dados em anticrese a terceiro, mantendo, até ser pago, direito de retenção do imóvel, embora o aluguel desse arrendamento não seja vinculativo para o devedor.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO X Do Penhor, da Hipoteca e da Anticrese › CAPÍTULO IV Da Anticrese
+
+Art. 1.508. O credor anticrético responde pelas deteriorações que, por culpa sua, o imóvel vier a sofrer, e pelos frutos e rendimentos que, por sua negligência, deixar de perceber. -/
 def art_1_508 : Art :=
   { label := "1.508", num := 1508, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO X Do Penhor, da Hipoteca e da Anticrese", "CAPÍTULO IV Da Anticrese"],
@@ -577,6 +821,13 @@ def art_1_508 : Art :=
       words := "O credor anticrético responde pelas deteriorações que, por culpa sua, o imóvel vier a sofrer, e pelos frutos e rendimentos que, por sua negligência, deixar de perceber.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO X Do Penhor, da Hipoteca e da Anticrese › CAPÍTULO IV Da Anticrese
+
+Art. 1.509. O credor anticrético pode vindicar os seus direitos contra o adquirente dos bens, os credores quirografários e os hipotecários posteriores ao registro da anticrese.
+
+§ 1 o Se executar os bens por falta de pagamento da dívida, ou permitir que outro credor o execute, sem opor o seu direito de retenção ao exeqüente, não terá preferência sobre o preço.
+
+§ 2 o O credor anticrético não terá preferência sobre a indenização do seguro, quando o prédio seja destruído, nem, se forem desapropriados os bens, com relação à desapropriação. -/
 def art_1_509 : Art :=
   { label := "1.509", num := 1509, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO X Do Penhor, da Hipoteca e da Anticrese", "CAPÍTULO IV Da Anticrese"],
@@ -592,6 +843,9 @@ def art_1_509 : Art :=
       words := "O credor anticrético não terá preferência sobre a indenização do seguro, quando o prédio seja destruído, nem, se forem desapropriados os bens, com relação à desapropriação.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO X Do Penhor, da Hipoteca e da Anticrese › CAPÍTULO IV Da Anticrese
+
+Art. 1.510. O adquirente dos bens dados em anticrese poderá remi-los, antes do vencimento da dívida, pagando a sua totalidade à data do pedido de remição e imitir-se-á, se for o caso, na sua posse. -/
 def art_1_510 : Art :=
   { label := "1.510", num := 1510, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO X Do Penhor, da Hipoteca e da Anticrese", "CAPÍTULO IV Da Anticrese"],
@@ -601,6 +855,21 @@ def art_1_510 : Art :=
       words := "O adquirente dos bens dados em anticrese poderá remi-los, antes do vencimento da dívida, pagando a sua totalidade à data do pedido de remição e imitir-se-á, se for o caso, na sua posse.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO XI DA LAJE
+
+Art. 1.510-A. O proprietário de uma construção-base poderá ceder a superfície superior ou inferior de sua construção a fim de que o titular da laje mantenha unidade distinta daquela originalmente construída sobre o solo.
+
+§ 1 o O direito real de laje contempla o espaço aéreo ou o subsolo de terrenos públicos ou privados, tomados em projeção vertical, como unidade imobiliária autônoma, não contemplando as demais áreas edificadas ou não pertencentes ao proprietário da construção-base.
+
+§ 2 o O titular do direito real de laje responderá pelos encargos e tributos que incidirem sobre a sua unidade.
+
+§ 3 o Os titulares da laje, unidade imobiliária autônoma constituída em matrícula própria, poderão dela usar, gozar e dispor.
+
+§ 4 o A instituição do direito real de laje não implica a atribuição de fração ideal de terreno ao titular da laje ou a participação proporcional em áreas já edificadas.
+
+§ 5 o Os Municípios e o Distrito Federal poderão dispor sobre posturas edilícias e urbanísticas associadas ao direito real de laje.
+
+§ 6 o O titular da laje poderá ceder a superfície de sua construção para a instituição de um sucessivo direito real de laje, desde que haja autorização expressa dos titulares da construção-base e das demais lajes, respeitadas as posturas edilícias e urbanísticas vigentes. -/
 def art_1_510_A : Art :=
   { label := "1.510-A", num := 1510, suffix := "A", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO XI DA LAJE"],
@@ -628,6 +897,9 @@ def art_1_510_A : Art :=
       words := "O titular da laje poderá ceder a superfície de sua construção para a instituição de um sucessivo direito real de laje, desde que haja autorização expressa dos titulares da construção-base e das demais lajes, respeitadas as posturas edilícias e urbanísticas vigentes.",
       notes := ["Incluído pela Lei nº 13.465, de 2017"] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO XI DA LAJE
+
+Art. 1.510-B. É expressamente vedado ao titular da laje prejudicar com obras novas ou com falta de reparação a segurança, a linha arquitetônica ou o arranjo estético do edifício, observadas as posturas previstas em legislação local. -/
 def art_1_510_B : Art :=
   { label := "1.510-B", num := 1510, suffix := "B", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO XI DA LAJE"],
@@ -637,6 +909,21 @@ def art_1_510_B : Art :=
       words := "É expressamente vedado ao titular da laje prejudicar com obras novas ou com falta de reparação a segurança, a linha arquitetônica ou o arranjo estético do edifício, observadas as posturas previstas em legislação local.",
       notes := ["Incluído pela Lei nº 13.465, de 2017"] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO XI DA LAJE
+
+Art. 1.510-C. Sem prejuízo, no que couber, das normas aplicáveis aos condomínios edilícios, para fins do direito real de laje, as despesas necessárias à conservação e fruição das partes que sirvam a todo o edifício e ao pagamento de serviços de interesse comum serão partilhadas entre o proprietário da construção-base e o titular da laje, na proporção que venha a ser estipulada em contrato.
+
+§ 1 o São partes que servem a todo o edifício:
+
+I - os alicerces, colunas, pilares, paredes-mestras e todas as partes restantes que constituam a estrutura do prédio;
+
+II - o telhado ou os terraços de cobertura, ainda que destinados ao uso exclusivo do titular da laje;
+
+III - as instalações gerais de água, esgoto, eletricidade, aquecimento, ar condicionado, gás, comunicações e semelhantes que sirvam a todo o edifício; e
+
+IV - em geral, as coisas que sejam afetadas ao uso de todo o edifício.
+
+§ 2 o É assegurado, em qualquer caso, o direito de qualquer interessado em promover reparações urgentes na construção na forma do parágrafo único do art. 249 deste Código. -/
 def art_1_510_C : Art :=
   { label := "1.510-C", num := 1510, suffix := "C", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO XI DA LAJE"],
@@ -664,6 +951,13 @@ def art_1_510_C : Art :=
       words := "É assegurado, em qualquer caso, o direito de qualquer interessado em promover reparações urgentes na construção na forma do parágrafo único do art. 249 deste Código.",
       notes := ["Incluído pela Lei nº 13.465, de 2017"] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO XI DA LAJE
+
+Art. 1.510-D. Em caso de alienação de qualquer das unidades sobrepostas, terão direito de preferência, em igualdade de condições com terceiros, os titulares da construção-base e da laje, nessa ordem, que serão cientificados por escrito para que se manifestem no prazo de trinta dias, salvo se o contrato dispuser de modo diverso.
+
+§ 1 o O titular da construção-base ou da laje a quem não se der conhecimento da alienação poderá, mediante depósito do respectivo preço, haver para si a parte alienada a terceiros, se o requerer no prazo decadencial de cento e oitenta dias, contado da data de alienação.
+
+§ 2 o Se houver mais de uma laje, terá preferência, sucessivamente, o titular das lajes ascendentes e o titular das lajes descendentes, assegurada a prioridade para a laje mais próxima à unidade sobreposta a ser alienada. -/
 def art_1_510_D : Art :=
   { label := "1.510-D", num := 1510, suffix := "D", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO XI DA LAJE"],
@@ -679,6 +973,15 @@ def art_1_510_D : Art :=
       words := "Se houver mais de uma laje, terá preferência, sucessivamente, o titular das lajes ascendentes e o titular das lajes descendentes, assegurada a prioridade para a laje mais próxima à unidade sobreposta a ser alienada.",
       notes := ["Incluído pela Lei nº 13.465, de 2017"] }] }
 
+/-- PARTE ESPECIAL › LIVRO III Do Direito das Coisas › TÍTULO XI DA LAJE
+
+Art. 1.510-E. A ruína da construção-base implica extinção do direito real de laje, salvo:
+
+I - se este tiver sido instituído sobre o subsolo;
+
+II - se a construção-base for reconstruída no prazo de 5 (cinco) anos.
+
+Parágrafo único O disposto neste artigo não afasta o direito a eventual reparação civil contra o culpado pela ruína. -/
 def art_1_510_E : Art :=
   { label := "1.510-E", num := 1510, suffix := "E", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO III Do Direito das Coisas", "TÍTULO XI DA LAJE"],
@@ -697,6 +1000,9 @@ def art_1_510_E : Art :=
       words := "O disposto neste artigo não afasta o direito a eventual reparação civil contra o culpado pela ruína.",
       notes := ["Incluído pela Lei nº 13.465, de 2017"] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO I Do Direito Pessoal › SUBTÍTULO I Do Casamento › CAPÍTULO I Disposições Gerais
+
+Art. 1.511. O casamento estabelece comunhão plena de vida, com base na igualdade de direitos e deveres dos cônjuges. -/
 def art_1_511 : Art :=
   { label := "1.511", num := 1511, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO I Do Direito Pessoal", "SUBTÍTULO I Do Casamento", "CAPÍTULO I Disposições Gerais"],
@@ -706,6 +1012,11 @@ def art_1_511 : Art :=
       words := "O casamento estabelece comunhão plena de vida, com base na igualdade de direitos e deveres dos cônjuges.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO I Do Direito Pessoal › SUBTÍTULO I Do Casamento › CAPÍTULO I Disposições Gerais
+
+Art. 1.512. O casamento é civil e gratuita a sua celebração.
+
+Parágrafo único A habilitação para o casamento, o registro e a primeira certidão serão isentos de selos, emolumentos e custas, para as pessoas cuja pobreza for declarada, sob as penas da lei. -/
 def art_1_512 : Art :=
   { label := "1.512", num := 1512, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO I Do Direito Pessoal", "SUBTÍTULO I Do Casamento", "CAPÍTULO I Disposições Gerais"],
@@ -718,6 +1029,9 @@ def art_1_512 : Art :=
       words := "A habilitação para o casamento, o registro e a primeira certidão serão isentos de selos, emolumentos e custas, para as pessoas cuja pobreza for declarada, sob as penas da lei.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO I Do Direito Pessoal › SUBTÍTULO I Do Casamento › CAPÍTULO I Disposições Gerais
+
+Art. 1.513. É defeso a qualquer pessoa, de direito público ou privado, interferir na comunhão de vida instituída pela família. -/
 def art_1_513 : Art :=
   { label := "1.513", num := 1513, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO I Do Direito Pessoal", "SUBTÍTULO I Do Casamento", "CAPÍTULO I Disposições Gerais"],
@@ -727,6 +1041,9 @@ def art_1_513 : Art :=
       words := "É defeso a qualquer pessoa, de direito público ou privado, interferir na comunhão de vida instituída pela família.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO I Do Direito Pessoal › SUBTÍTULO I Do Casamento › CAPÍTULO I Disposições Gerais
+
+Art. 1.514. O casamento se realiza no momento em que o homem e a mulher manifestam, perante o juiz, a sua vontade de estabelecer vínculo conjugal, e o juiz os declara casados. -/
 def art_1_514 : Art :=
   { label := "1.514", num := 1514, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO I Do Direito Pessoal", "SUBTÍTULO I Do Casamento", "CAPÍTULO I Disposições Gerais"],
@@ -736,6 +1053,9 @@ def art_1_514 : Art :=
       words := "O casamento se realiza no momento em que o homem e a mulher manifestam, perante o juiz, a sua vontade de estabelecer vínculo conjugal, e o juiz os declara casados.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO I Do Direito Pessoal › SUBTÍTULO I Do Casamento › CAPÍTULO I Disposições Gerais
+
+Art. 1.515. O casamento religioso, que atender às exigências da lei para a validade do casamento civil, equipara-se a este, desde que registrado no registro próprio, produzindo efeitos a partir da data de sua celebração. -/
 def art_1_515 : Art :=
   { label := "1.515", num := 1515, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO I Do Direito Pessoal", "SUBTÍTULO I Do Casamento", "CAPÍTULO I Disposições Gerais"],
@@ -745,6 +1065,15 @@ def art_1_515 : Art :=
       words := "O casamento religioso, que atender às exigências da lei para a validade do casamento civil, equipara-se a este, desde que registrado no registro próprio, produzindo efeitos a partir da data de sua celebração.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO I Do Direito Pessoal › SUBTÍTULO I Do Casamento › CAPÍTULO I Disposições Gerais
+
+Art. 1.516. O registro do casamento religioso submete-se aos mesmos requisitos exigidos para o casamento civil.
+
+§ 1 o O registro civil do casamento religioso deverá ser promovido dentro de noventa dias de sua realização, mediante comunicação do celebrante ao ofício competente, ou por iniciativa de qualquer interessado, desde que haja sido homologada previamente a habilitação regulada neste Código. Após o referido prazo, o registro dependerá de nova habilitação.
+
+§ 2 o O casamento religioso, celebrado sem as formalidades exigidas neste Código, terá efeitos civis se, a requerimento do casal, for registrado, a qualquer tempo, no registro civil, mediante prévia habilitação perante a autoridade competente e observado o prazo do art. 1.532.
+
+§ 3 o Será nulo o registro civil do casamento religioso se, antes dele, qualquer dos consorciados houver contraído com outrem casamento civil. -/
 def art_1_516 : Art :=
   { label := "1.516", num := 1516, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO I Do Direito Pessoal", "SUBTÍTULO I Do Casamento", "CAPÍTULO I Disposições Gerais"],
@@ -763,6 +1092,11 @@ def art_1_516 : Art :=
       words := "Será nulo o registro civil do casamento religioso se, antes dele, qualquer dos consorciados houver contraído com outrem casamento civil.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO I Do Direito Pessoal › SUBTÍTULO I Do Casamento › CAPÍTULO II Da Capacidade PARA O CASAMENTO
+
+Art. 1.517. O homem e a mulher com dezesseis anos podem casar, exigindo-se autorização de ambos os pais, ou de seus representantes legais, enquanto não atingida a maioridade civil.
+
+Parágrafo único Se houver divergência entre os pais, aplica-se o disposto no parágrafo único do art. 1.631. -/
 def art_1_517 : Art :=
   { label := "1.517", num := 1517, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO I Do Direito Pessoal", "SUBTÍTULO I Do Casamento", "CAPÍTULO II Da Capacidade PARA O CASAMENTO"],
@@ -775,6 +1109,9 @@ def art_1_517 : Art :=
       words := "Se houver divergência entre os pais, aplica-se o disposto no parágrafo único do art. 1.631.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO I Do Direito Pessoal › SUBTÍTULO I Do Casamento › CAPÍTULO II Da Capacidade PARA O CASAMENTO
+
+Art. 1.518. Até a celebração do casamento podem os pais ou tutores revogar a autorização. -/
 def art_1_518 : Art :=
   { label := "1.518", num := 1518, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO I Do Direito Pessoal", "SUBTÍTULO I Do Casamento", "CAPÍTULO II Da Capacidade PARA O CASAMENTO"],
@@ -784,6 +1121,9 @@ def art_1_518 : Art :=
       words := "Até a celebração do casamento podem os pais ou tutores revogar a autorização.",
       notes := ["Redação dada pela Lei nº 13.146, de 2015", "Vigência"] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO I Do Direito Pessoal › SUBTÍTULO I Do Casamento › CAPÍTULO II Da Capacidade PARA O CASAMENTO
+
+Art. 1.519. A denegação do consentimento, quando injusta, pode ser suprida pelo juiz. -/
 def art_1_519 : Art :=
   { label := "1.519", num := 1519, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO I Do Direito Pessoal", "SUBTÍTULO I Do Casamento", "CAPÍTULO II Da Capacidade PARA O CASAMENTO"],
@@ -793,6 +1133,9 @@ def art_1_519 : Art :=
       words := "A denegação do consentimento, quando injusta, pode ser suprida pelo juiz.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO I Do Direito Pessoal › SUBTÍTULO I Do Casamento › CAPÍTULO II Da Capacidade PARA O CASAMENTO
+
+Art. 1.520. Não será permitido, em qualquer caso, o casamento de quem não atingiu a idade núbil, observado o disposto no art. 1.517 deste Código. -/
 def art_1_520 : Art :=
   { label := "1.520", num := 1520, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO I Do Direito Pessoal", "SUBTÍTULO I Do Casamento", "CAPÍTULO II Da Capacidade PARA O CASAMENTO"],
@@ -802,6 +1145,23 @@ def art_1_520 : Art :=
       words := "Não será permitido, em qualquer caso, o casamento de quem não atingiu a idade núbil, observado o disposto no art. 1.517 deste Código.",
       notes := ["Redação dada pela Lei nº 13.811, de 2019"] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO I Do Direito Pessoal › SUBTÍTULO I Do Casamento › CAPÍTULO III Dos Impedimentos
+
+Art. 1.521. Não podem casar:
+
+I - os ascendentes com os descendentes, seja o parentesco natural ou civil;
+
+II - os afins em linha reta;
+
+III - o adotante com quem foi cônjuge do adotado e o adotado com quem o foi do adotante;
+
+IV - os irmãos, unilaterais ou bilaterais, e demais colaterais, até o terceiro grau inclusive;
+
+V - o adotado com o filho do adotante;
+
+VI - as pessoas casadas;
+
+VII - o cônjuge sobrevivente com o condenado por homicídio ou tentativa de homicídio contra o seu consorte. -/
 def art_1_521 : Art :=
   { label := "1.521", num := 1521, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO I Do Direito Pessoal", "SUBTÍTULO I Do Casamento", "CAPÍTULO III Dos Impedimentos"],
@@ -832,6 +1192,11 @@ def art_1_521 : Art :=
       words := "o cônjuge sobrevivente com o condenado por homicídio ou tentativa de homicídio contra o seu consorte.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO I Do Direito Pessoal › SUBTÍTULO I Do Casamento › CAPÍTULO III Dos Impedimentos
+
+Art. 1.522. Os impedimentos podem ser opostos, até o momento da celebração do casamento, por qualquer pessoa capaz.
+
+Parágrafo único Se o juiz, ou o oficial de registro, tiver conhecimento da existência de algum impedimento, será obrigado a declará-lo. -/
 def art_1_522 : Art :=
   { label := "1.522", num := 1522, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO I Do Direito Pessoal", "SUBTÍTULO I Do Casamento", "CAPÍTULO III Dos Impedimentos"],
@@ -844,6 +1209,19 @@ def art_1_522 : Art :=
       words := "Se o juiz, ou o oficial de registro, tiver conhecimento da existência de algum impedimento, será obrigado a declará-lo.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO I Do Direito Pessoal › SUBTÍTULO I Do Casamento › CAPÍTULO IV Das causas suspensivas
+
+Art. 1.523. Não devem casar:
+
+I - o viúvo ou a viúva que tiver filho do cônjuge falecido, enquanto não fizer inventário dos bens do casal e der partilha aos herdeiros;
+
+II - a viúva, ou a mulher cujo casamento se desfez por ser nulo ou ter sido anulado, até dez meses depois do começo da viuvez, ou da dissolução da sociedade conjugal;
+
+III - o divorciado, enquanto não houver sido homologada ou decidida a partilha dos bens do casal;
+
+IV - o tutor ou o curador e os seus descendentes, ascendentes, irmãos, cunhados ou sobrinhos, com a pessoa tutelada ou curatelada, enquanto não cessar a tutela ou curatela, e não estiverem saldadas as respectivas contas.
+
+Parágrafo único É permitido aos nubentes solicitar ao juiz que não lhes sejam aplicadas as causas suspensivas previstas nos incisos I, III e IV deste artigo, provando-se a inexistência de prejuízo, respectivamente, para o herdeiro, para o ex-cônjuge e para a pessoa tutelada ou curatelada; no caso do inciso II, a nubente deverá provar nascimento de filho, ou inexistência de gravidez, na fluência do prazo. -/
 def art_1_523 : Art :=
   { label := "1.523", num := 1523, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO I Do Direito Pessoal", "SUBTÍTULO I Do Casamento", "CAPÍTULO IV Das causas suspensivas"],
@@ -868,6 +1246,9 @@ def art_1_523 : Art :=
       words := "É permitido aos nubentes solicitar ao juiz que não lhes sejam aplicadas as causas suspensivas previstas nos incisos I, III e IV deste artigo, provando-se a inexistência de prejuízo, respectivamente, para o herdeiro, para o ex-cônjuge e para a pessoa tutelada ou curatelada; no caso do inciso II, a nubente deverá provar nascimento de filho, ou inexistência de gravidez, na fluência do prazo.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO I Do Direito Pessoal › SUBTÍTULO I Do Casamento › CAPÍTULO IV Das causas suspensivas
+
+Art. 1.524. As causas suspensivas da celebração do casamento podem ser argüidas pelos parentes em linha reta de um dos nubentes, sejam consangüíneos ou afins, e pelos colaterais em segundo grau, sejam também consangüíneos ou afins. -/
 def art_1_524 : Art :=
   { label := "1.524", num := 1524, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO I Do Direito Pessoal", "SUBTÍTULO I Do Casamento", "CAPÍTULO IV Das causas suspensivas"],
@@ -877,6 +1258,19 @@ def art_1_524 : Art :=
       words := "As causas suspensivas da celebração do casamento podem ser argüidas pelos parentes em linha reta de um dos nubentes, sejam consangüíneos ou afins, e pelos colaterais em segundo grau, sejam também consangüíneos ou afins.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO I Do Direito Pessoal › SUBTÍTULO I Do Casamento › CAPÍTULO V Do Processo de Habilitação PARA O CASAMENTO
+
+Art. 1.525. O requerimento de habilitação para o casamento será firmado por ambos os nubentes, de próprio punho, ou, a seu pedido, por procurador, e deve ser instruído com os seguintes documentos:
+
+I - certidão de nascimento ou documento equivalente;
+
+II - autorização por escrito das pessoas sob cuja dependência legal estiverem, ou ato judicial que a supra;
+
+III - declaração de duas testemunhas maiores, parentes ou não, que atestem conhecê-los e afirmem não existir impedimento que os iniba de casar;
+
+IV - declaração do estado civil, do domicílio e da residência atual dos contraentes e de seus pais, se forem conhecidos;
+
+V - certidão de óbito do cônjuge falecido, de sentença declaratória de nulidade ou de anulação de casamento, transitada em julgado, ou do registro da sentença de divórcio. -/
 def art_1_525 : Art :=
   { label := "1.525", num := 1525, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO I Do Direito Pessoal", "SUBTÍTULO I Do Casamento", "CAPÍTULO V Do Processo de Habilitação PARA O CASAMENTO"],
@@ -901,6 +1295,11 @@ def art_1_525 : Art :=
       words := "certidão de óbito do cônjuge falecido, de sentença declaratória de nulidade ou de anulação de casamento, transitada em julgado, ou do registro da sentença de divórcio.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO I Do Direito Pessoal › SUBTÍTULO I Do Casamento › CAPÍTULO V Do Processo de Habilitação PARA O CASAMENTO
+
+Art. 1.526. A habilitação será feita pessoalmente perante o oficial do Registro Civil, com a audiência do Ministério Público.
+
+Parágrafo único Caso haja impugnação do oficial, do Ministério Público ou de terceiro, a habilitação será submetida ao juiz. -/
 def art_1_526 : Art :=
   { label := "1.526", num := 1526, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO I Do Direito Pessoal", "SUBTÍTULO I Do Casamento", "CAPÍTULO V Do Processo de Habilitação PARA O CASAMENTO"],
@@ -913,6 +1312,11 @@ def art_1_526 : Art :=
       words := "Caso haja impugnação do oficial, do Ministério Público ou de terceiro, a habilitação será submetida ao juiz.",
       notes := ["Incluído pela Lei nº 12.133, de 2009", "Vigência"] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO I Do Direito Pessoal › SUBTÍTULO I Do Casamento › CAPÍTULO V Do Processo de Habilitação PARA O CASAMENTO
+
+Art. 1.527. Estando em ordem a documentação, o oficial extrairá o edital, que se afixará durante quinze dias nas circunscrições do Registro Civil de ambos os nubentes, e, obrigatoriamente, se publicará na imprensa local, se houver.
+
+Parágrafo único A autoridade competente, havendo urgência, poderá dispensar a publicação. -/
 def art_1_527 : Art :=
   { label := "1.527", num := 1527, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO I Do Direito Pessoal", "SUBTÍTULO I Do Casamento", "CAPÍTULO V Do Processo de Habilitação PARA O CASAMENTO"],
@@ -925,6 +1329,9 @@ def art_1_527 : Art :=
       words := "A autoridade competente, havendo urgência, poderá dispensar a publicação.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO I Do Direito Pessoal › SUBTÍTULO I Do Casamento › CAPÍTULO V Do Processo de Habilitação PARA O CASAMENTO
+
+Art. 1.528. É dever do oficial do registro esclarecer os nubentes a respeito dos fatos que podem ocasionar a invalidade do casamento, bem como sobre os diversos regimes de bens. -/
 def art_1_528 : Art :=
   { label := "1.528", num := 1528, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO I Do Direito Pessoal", "SUBTÍTULO I Do Casamento", "CAPÍTULO V Do Processo de Habilitação PARA O CASAMENTO"],
@@ -934,6 +1341,9 @@ def art_1_528 : Art :=
       words := "É dever do oficial do registro esclarecer os nubentes a respeito dos fatos que podem ocasionar a invalidade do casamento, bem como sobre os diversos regimes de bens.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO I Do Direito Pessoal › SUBTÍTULO I Do Casamento › CAPÍTULO V Do Processo de Habilitação PARA O CASAMENTO
+
+Art. 1.529. Tanto os impedimentos quanto as causas suspensivas serão opostos em declaração escrita e assinada, instruída com as provas do fato alegado, ou com a indicação do lugar onde possam ser obtidas. -/
 def art_1_529 : Art :=
   { label := "1.529", num := 1529, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO I Do Direito Pessoal", "SUBTÍTULO I Do Casamento", "CAPÍTULO V Do Processo de Habilitação PARA O CASAMENTO"],
@@ -943,6 +1353,11 @@ def art_1_529 : Art :=
       words := "Tanto os impedimentos quanto as causas suspensivas serão opostos em declaração escrita e assinada, instruída com as provas do fato alegado, ou com a indicação do lugar onde possam ser obtidas.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO I Do Direito Pessoal › SUBTÍTULO I Do Casamento › CAPÍTULO V Do Processo de Habilitação PARA O CASAMENTO
+
+Art. 1.530. O oficial do registro dará aos nubentes ou a seus representantes nota da oposição, indicando os fundamentos, as provas e o nome de quem a ofereceu.
+
+Parágrafo único Podem os nubentes requerer prazo razoável para fazer prova contrária aos fatos alegados, e promover as ações civis e criminais contra o oponente de má-fé. -/
 def art_1_530 : Art :=
   { label := "1.530", num := 1530, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO I Do Direito Pessoal", "SUBTÍTULO I Do Casamento", "CAPÍTULO V Do Processo de Habilitação PARA O CASAMENTO"],
@@ -955,6 +1370,9 @@ def art_1_530 : Art :=
       words := "Podem os nubentes requerer prazo razoável para fazer prova contrária aos fatos alegados, e promover as ações civis e criminais contra o oponente de má-fé.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO I Do Direito Pessoal › SUBTÍTULO I Do Casamento › CAPÍTULO V Do Processo de Habilitação PARA O CASAMENTO
+
+Art. 1.531. Cumpridas as formalidades dos arts. 1.526 e 1.527 e verificada a inexistência de fato obstativo, o oficial do registro extrairá o certificado de habilitação. -/
 def art_1_531 : Art :=
   { label := "1.531", num := 1531, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO I Do Direito Pessoal", "SUBTÍTULO I Do Casamento", "CAPÍTULO V Do Processo de Habilitação PARA O CASAMENTO"],
@@ -964,6 +1382,9 @@ def art_1_531 : Art :=
       words := "Cumpridas as formalidades dos arts. 1.526 e 1.527 e verificada a inexistência de fato obstativo, o oficial do registro extrairá o certificado de habilitação.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO I Do Direito Pessoal › SUBTÍTULO I Do Casamento › CAPÍTULO V Do Processo de Habilitação PARA O CASAMENTO
+
+Art. 1.532. A eficácia da habilitação será de noventa dias, a contar da data em que foi extraído o certificado. -/
 def art_1_532 : Art :=
   { label := "1.532", num := 1532, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO I Do Direito Pessoal", "SUBTÍTULO I Do Casamento", "CAPÍTULO V Do Processo de Habilitação PARA O CASAMENTO"],
@@ -973,6 +1394,9 @@ def art_1_532 : Art :=
       words := "A eficácia da habilitação será de noventa dias, a contar da data em que foi extraído o certificado.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO I Do Direito Pessoal › SUBTÍTULO I Do Casamento › CAPÍTULO VI Da Celebração do Casamento
+
+Art. 1.533. Celebrar-se-á o casamento, no dia, hora e lugar previamente designados pela autoridade que houver de presidir o ato, mediante petição dos contraentes, que se mostrem habilitados com a certidão do art. 1.531. -/
 def art_1_533 : Art :=
   { label := "1.533", num := 1533, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO I Do Direito Pessoal", "SUBTÍTULO I Do Casamento", "CAPÍTULO VI Da Celebração do Casamento"],
@@ -982,6 +1406,13 @@ def art_1_533 : Art :=
       words := "Celebrar-se-á o casamento, no dia, hora e lugar previamente designados pela autoridade que houver de presidir o ato, mediante petição dos contraentes, que se mostrem habilitados com a certidão do art. 1.531.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO I Do Direito Pessoal › SUBTÍTULO I Do Casamento › CAPÍTULO VI Da Celebração do Casamento
+
+Art. 1.534. A solenidade realizar-se-á na sede do cartório, com toda publicidade, a portas abertas, presentes pelo menos duas testemunhas, parentes ou não dos contraentes, ou, querendo as partes e consentindo a autoridade celebrante, noutro edifício público ou particular.
+
+§ 1 o Quando o casamento for em edifício particular, ficará este de portas abertas durante o ato.
+
+§ 2 o Serão quatro as testemunhas na hipótese do parágrafo anterior e se algum dos contraentes não souber ou não puder escrever. -/
 def art_1_534 : Art :=
   { label := "1.534", num := 1534, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO I Do Direito Pessoal", "SUBTÍTULO I Do Casamento", "CAPÍTULO VI Da Celebração do Casamento"],
@@ -997,6 +1428,9 @@ def art_1_534 : Art :=
       words := "Serão quatro as testemunhas na hipótese do parágrafo anterior e se algum dos contraentes não souber ou não puder escrever.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO I Do Direito Pessoal › SUBTÍTULO I Do Casamento › CAPÍTULO VI Da Celebração do Casamento
+
+Art. 1.535. Presentes os contraentes, em pessoa ou por procurador especial, juntamente com as testemunhas e o oficial do registro, o presidente do ato, ouvida aos nubentes a afirmação de que pretendem casar por livre e espontânea vontade, declarará efetuado o casamento, nestes termos:"De acordo com a vontade que ambos acabais de afirmar perante mim, de vos receberdes por marido e mulher, eu, em nome da lei, vos declaro casados." -/
 def art_1_535 : Art :=
   { label := "1.535", num := 1535, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO I Do Direito Pessoal", "SUBTÍTULO I Do Casamento", "CAPÍTULO VI Da Celebração do Casamento"],
@@ -1006,6 +1440,23 @@ def art_1_535 : Art :=
       words := "Presentes os contraentes, em pessoa ou por procurador especial, juntamente com as testemunhas e o oficial do registro, o presidente do ato, ouvida aos nubentes a afirmação de que pretendem casar por livre e espontânea vontade, declarará efetuado o casamento, nestes termos:\"De acordo com a vontade que ambos acabais de afirmar perante mim, de vos receberdes por marido e mulher, eu, em nome da lei, vos declaro casados.\"",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO I Do Direito Pessoal › SUBTÍTULO I Do Casamento › CAPÍTULO VI Da Celebração do Casamento
+
+Art. 1.536. Do casamento, logo depois de celebrado, lavrar-se-á o assento no livro de registro. No assento, assinado pelo presidente do ato, pelos cônjuges, as testemunhas, e o oficial do registro, serão exarados:
+
+I - os prenomes, sobrenomes, datas de nascimento, profissão, domicílio e residência atual dos cônjuges;
+
+II - os prenomes, sobrenomes, datas de nascimento ou de morte, domicílio e residência atual dos pais;
+
+III - o prenome e sobrenome do cônjuge precedente e a data da dissolução do casamento anterior;
+
+IV - a data da publicação dos proclamas e da celebração do casamento;
+
+V - a relação dos documentos apresentados ao oficial do registro;
+
+VI - o prenome, sobrenome, profissão, domicílio e residência atual das testemunhas;
+
+VII - o regime do casamento, com a declaração da data e do cartório em cujas notas foi lavrada a escritura antenupcial, quando o regime não for o da comunhão parcial, ou o obrigatoriamente estabelecido. -/
 def art_1_536 : Art :=
   { label := "1.536", num := 1536, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO I Do Direito Pessoal", "SUBTÍTULO I Do Casamento", "CAPÍTULO VI Da Celebração do Casamento"],
@@ -1036,6 +1487,9 @@ def art_1_536 : Art :=
       words := "o regime do casamento, com a declaração da data e do cartório em cujas notas foi lavrada a escritura antenupcial, quando o regime não for o da comunhão parcial, ou o obrigatoriamente estabelecido.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO I Do Direito Pessoal › SUBTÍTULO I Do Casamento › CAPÍTULO VI Da Celebração do Casamento
+
+Art. 1.537. O instrumento da autorização para casar transcrever-se-á integralmente na escritura antenupcial. -/
 def art_1_537 : Art :=
   { label := "1.537", num := 1537, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO I Do Direito Pessoal", "SUBTÍTULO I Do Casamento", "CAPÍTULO VI Da Celebração do Casamento"],
@@ -1045,6 +1499,17 @@ def art_1_537 : Art :=
       words := "O instrumento da autorização para casar transcrever-se-á integralmente na escritura antenupcial.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO I Do Direito Pessoal › SUBTÍTULO I Do Casamento › CAPÍTULO VI Da Celebração do Casamento
+
+Art. 1.538. A celebração do casamento será imediatamente suspensa se algum dos contraentes:
+
+I - recusar a solene afirmação da sua vontade;
+
+II - declarar que esta não é livre e espontânea;
+
+III - manifestar-se arrependido.
+
+Parágrafo único O nubente que, por algum dos fatos mencionados neste artigo, der causa à suspensão do ato, não será admitido a retratar-se no mesmo dia. -/
 def art_1_538 : Art :=
   { label := "1.538", num := 1538, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO I Do Direito Pessoal", "SUBTÍTULO I Do Casamento", "CAPÍTULO VI Da Celebração do Casamento"],
@@ -1066,6 +1531,13 @@ def art_1_538 : Art :=
       words := "O nubente que, por algum dos fatos mencionados neste artigo, der causa à suspensão do ato, não será admitido a retratar-se no mesmo dia.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO I Do Direito Pessoal › SUBTÍTULO I Do Casamento › CAPÍTULO VI Da Celebração do Casamento
+
+Art. 1.539. No caso de moléstia grave de um dos nubentes, o presidente do ato irá celebrá-lo onde se encontrar o impedido, sendo urgente, ainda que à noite, perante duas testemunhas que saibam ler e escrever.
+
+§ 1 o A falta ou impedimento da autoridade competente para presidir o casamento suprir-se-á por qualquer dos seus substitutos legais, e a do oficial do Registro Civil por outro ad hoc, nomeado pelo presidente do ato.
+
+§ 2 o O termo avulso, lavrado pelo oficial ad hoc, será registrado no respectivo registro dentro em cinco dias, perante duas testemunhas, ficando arquivado. -/
 def art_1_539 : Art :=
   { label := "1.539", num := 1539, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO I Do Direito Pessoal", "SUBTÍTULO I Do Casamento", "CAPÍTULO VI Da Celebração do Casamento"],
@@ -1081,6 +1553,9 @@ def art_1_539 : Art :=
       words := "O termo avulso, lavrado pelo oficial ad hoc, será registrado no respectivo registro dentro em cinco dias, perante duas testemunhas, ficando arquivado.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO I Do Direito Pessoal › SUBTÍTULO I Do Casamento › CAPÍTULO VI Da Celebração do Casamento
+
+Art. 1.540. Quando algum dos contraentes estiver em iminente risco de vida, não obtendo a presença da autoridade à qual incumba presidir o ato, nem a de seu substituto, poderá o casamento ser celebrado na presença de seis testemunhas, que com os nubentes não tenham parentesco em linha reta, ou, na colateral, até segundo grau. -/
 def art_1_540 : Art :=
   { label := "1.540", num := 1540, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO I Do Direito Pessoal", "SUBTÍTULO I Do Casamento", "CAPÍTULO VI Da Celebração do Casamento"],
@@ -1090,6 +1565,25 @@ def art_1_540 : Art :=
       words := "Quando algum dos contraentes estiver em iminente risco de vida, não obtendo a presença da autoridade à qual incumba presidir o ato, nem a de seu substituto, poderá o casamento ser celebrado na presença de seis testemunhas, que com os nubentes não tenham parentesco em linha reta, ou, na colateral, até segundo grau.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO I Do Direito Pessoal › SUBTÍTULO I Do Casamento › CAPÍTULO VI Da Celebração do Casamento
+
+Art. 1.541. Realizado o casamento, devem as testemunhas comparecer perante a autoridade judicial mais próxima, dentro em dez dias, pedindo que lhes tome por termo a declaração de:
+
+I - que foram convocadas por parte do enfermo;
+
+II - que este parecia em perigo de vida, mas em seu juízo;
+
+III - que, em sua presença, declararam os contraentes, livre e espontaneamente, receber-se por marido e mulher.
+
+§ 1 o Autuado o pedido e tomadas as declarações, o juiz procederá às diligências necessárias para verificar se os contraentes podiam ter-se habilitado, na forma ordinária, ouvidos os interessados que o requererem, dentro em quinze dias.
+
+§ 2 o Verificada a idoneidade dos cônjuges para o casamento, assim o decidirá a autoridade competente, com recurso voluntário às partes.
+
+§ 3 o Se da decisão não se tiver recorrido, ou se ela passar em julgado, apesar dos recursos interpostos, o juiz mandará registrá-la no livro do Registro dos Casamentos.
+
+§ 4 o O assento assim lavrado retrotrairá os efeitos do casamento, quanto ao estado dos cônjuges, à data da celebração.
+
+§ 5 o Serão dispensadas as formalidades deste e do artigo antecedente, se o enfermo convalescer e puder ratificar o casamento na presença da autoridade competente e do oficial do registro. -/
 def art_1_541 : Art :=
   { label := "1.541", num := 1541, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO I Do Direito Pessoal", "SUBTÍTULO I Do Casamento", "CAPÍTULO VI Da Celebração do Casamento"],
@@ -1123,6 +1617,17 @@ def art_1_541 : Art :=
       words := "Serão dispensadas as formalidades deste e do artigo antecedente, se o enfermo convalescer e puder ratificar o casamento na presença da autoridade competente e do oficial do registro.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO I Do Direito Pessoal › SUBTÍTULO I Do Casamento › CAPÍTULO VI Da Celebração do Casamento
+
+Art. 1.542. O casamento pode celebrar-se mediante procuração, por instrumento público, com poderes especiais.
+
+§ 1 o A revogação do mandato não necessita chegar ao conhecimento do mandatário; mas, celebrado o casamento sem que o mandatário ou o outro contraente tivessem ciência da revogação, responderá o mandante por perdas e danos.
+
+§ 2 o O nubente que não estiver em iminente risco de vida poderá fazer-se representar no casamento nuncupativo.
+
+§ 3 o A eficácia do mandato não ultrapassará noventa dias.
+
+§ 4 o Só por instrumento público se poderá revogar o mandato. -/
 def art_1_542 : Art :=
   { label := "1.542", num := 1542, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO I Do Direito Pessoal", "SUBTÍTULO I Do Casamento", "CAPÍTULO VI Da Celebração do Casamento"],
@@ -1144,6 +1649,11 @@ def art_1_542 : Art :=
       words := "Só por instrumento público se poderá revogar o mandato.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO I Do Direito Pessoal › SUBTÍTULO I Do Casamento › CAPÍTULO VII Das Provas do Casamento
+
+Art. 1.543. O casamento celebrado no Brasil prova-se pela certidão do registro.
+
+Parágrafo único Justificada a falta ou perda do registro civil, é admissível qualquer outra espécie de prova. -/
 def art_1_543 : Art :=
   { label := "1.543", num := 1543, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO I Do Direito Pessoal", "SUBTÍTULO I Do Casamento", "CAPÍTULO VII Das Provas do Casamento"],
@@ -1156,6 +1666,9 @@ def art_1_543 : Art :=
       words := "Justificada a falta ou perda do registro civil, é admissível qualquer outra espécie de prova.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO I Do Direito Pessoal › SUBTÍTULO I Do Casamento › CAPÍTULO VII Das Provas do Casamento
+
+Art. 1.544. O casamento de brasileiro, celebrado no estrangeiro, perante as respectivas autoridades ou os cônsules brasileiros, deverá ser registrado em cento e oitenta dias, a contar da volta de um ou de ambos os cônjuges ao Brasil, no cartório do respectivo domicílio, ou, em sua falta, no 1 o Ofício da Capital do Estado em que passarem a residir. -/
 def art_1_544 : Art :=
   { label := "1.544", num := 1544, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO I Do Direito Pessoal", "SUBTÍTULO I Do Casamento", "CAPÍTULO VII Das Provas do Casamento"],
@@ -1165,6 +1678,9 @@ def art_1_544 : Art :=
       words := "O casamento de brasileiro, celebrado no estrangeiro, perante as respectivas autoridades ou os cônsules brasileiros, deverá ser registrado em cento e oitenta dias, a contar da volta de um ou de ambos os cônjuges ao Brasil, no cartório do respectivo domicílio, ou, em sua falta, no 1 o Ofício da Capital do Estado em que passarem a residir.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO I Do Direito Pessoal › SUBTÍTULO I Do Casamento › CAPÍTULO VII Das Provas do Casamento
+
+Art. 1.545. O casamento de pessoas que, na posse do estado de casadas, não possam manifestar vontade, ou tenham falecido, não se pode contestar em prejuízo da prole comum, salvo mediante certidão do Registro Civil que prove que já era casada alguma delas, quando contraiu o casamento impugnado. -/
 def art_1_545 : Art :=
   { label := "1.545", num := 1545, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO I Do Direito Pessoal", "SUBTÍTULO I Do Casamento", "CAPÍTULO VII Das Provas do Casamento"],
@@ -1174,6 +1690,9 @@ def art_1_545 : Art :=
       words := "O casamento de pessoas que, na posse do estado de casadas, não possam manifestar vontade, ou tenham falecido, não se pode contestar em prejuízo da prole comum, salvo mediante certidão do Registro Civil que prove que já era casada alguma delas, quando contraiu o casamento impugnado.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO I Do Direito Pessoal › SUBTÍTULO I Do Casamento › CAPÍTULO VII Das Provas do Casamento
+
+Art. 1.546. Quando a prova da celebração legal do casamento resultar de processo judicial, o registro da sentença no livro do Registro Civil produzirá, tanto no que toca aos cônjuges como no que respeita aos filhos, todos os efeitos civis desde a data do casamento. -/
 def art_1_546 : Art :=
   { label := "1.546", num := 1546, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO I Do Direito Pessoal", "SUBTÍTULO I Do Casamento", "CAPÍTULO VII Das Provas do Casamento"],
@@ -1183,6 +1702,9 @@ def art_1_546 : Art :=
       words := "Quando a prova da celebração legal do casamento resultar de processo judicial, o registro da sentença no livro do Registro Civil produzirá, tanto no que toca aos cônjuges como no que respeita aos filhos, todos os efeitos civis desde a data do casamento.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO I Do Direito Pessoal › SUBTÍTULO I Do Casamento › CAPÍTULO VII Das Provas do Casamento
+
+Art. 1.547. Na dúvida entre as provas favoráveis e contrárias, julgar-se-á pelo casamento, se os cônjuges, cujo casamento se impugna, viverem ou tiverem vivido na posse do estado de casados. -/
 def art_1_547 : Art :=
   { label := "1.547", num := 1547, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO I Do Direito Pessoal", "SUBTÍTULO I Do Casamento", "CAPÍTULO VII Das Provas do Casamento"],
@@ -1192,6 +1714,13 @@ def art_1_547 : Art :=
       words := "Na dúvida entre as provas favoráveis e contrárias, julgar-se-á pelo casamento, se os cônjuges, cujo casamento se impugna, viverem ou tiverem vivido na posse do estado de casados.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO I Do Direito Pessoal › SUBTÍTULO I Do Casamento › CAPÍTULO VIII Da Invalidade do Casamento
+
+Art. 1.548. É nulo o casamento contraído:
+
+I - (Revogado)
+
+II - por infringência de impedimento. -/
 def art_1_548 : Art :=
   { label := "1.548", num := 1548, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO I Do Direito Pessoal", "SUBTÍTULO I Do Casamento", "CAPÍTULO VIII Da Invalidade do Casamento"],
@@ -1207,6 +1736,9 @@ def art_1_548 : Art :=
       words := "por infringência de impedimento.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO I Do Direito Pessoal › SUBTÍTULO I Do Casamento › CAPÍTULO VIII Da Invalidade do Casamento
+
+Art. 1.549. A decretação de nulidade de casamento, pelos motivos previstos no artigo antecedente, pode ser promovida mediante ação direta, por qualquer interessado, ou pelo Ministério Público. -/
 def art_1_549 : Art :=
   { label := "1.549", num := 1549, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO I Do Direito Pessoal", "SUBTÍTULO I Do Casamento", "CAPÍTULO VIII Da Invalidade do Casamento"],
@@ -1216,6 +1748,25 @@ def art_1_549 : Art :=
       words := "A decretação de nulidade de casamento, pelos motivos previstos no artigo antecedente, pode ser promovida mediante ação direta, por qualquer interessado, ou pelo Ministério Público.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO I Do Direito Pessoal › SUBTÍTULO I Do Casamento › CAPÍTULO VIII Da Invalidade do Casamento
+
+Art. 1.550. É anulável o casamento:
+
+I - de quem não completou a idade mínima para casar;
+
+II - do menor em idade núbil, quando não autorizado por seu representante legal;
+
+III - por vício da vontade, nos termos dos arts. 1.556 a 1.558;
+
+IV - do incapaz de consentir ou manifestar, de modo inequívoco, o consentimento;
+
+V - realizado pelo mandatário, sem que ele ou o outro contraente soubesse da revogação do mandato, e não sobrevindo coabitação entre os cônjuges;
+
+VI - por incompetência da autoridade celebrante.
+
+§ 1 o. Equipara-se à revogação a invalidade do mandato judicialmente decretada.
+
+§ 2 o A pessoa com deficiência mental ou intelectual em idade núbia poderá contrair matrimônio, expressando sua vontade diretamente ou por meio de seu responsável ou curador. -/
 def art_1_550 : Art :=
   { label := "1.550", num := 1550, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO I Do Direito Pessoal", "SUBTÍTULO I Do Casamento", "CAPÍTULO VIII Da Invalidade do Casamento"],
@@ -1249,6 +1800,9 @@ def art_1_550 : Art :=
       words := "A pessoa com deficiência mental ou intelectual em idade núbia poderá contrair matrimônio, expressando sua vontade diretamente ou por meio de seu responsável ou curador.",
       notes := ["Incluído pela Lei nº 13.146, de 2015", "Vigência"] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO I Do Direito Pessoal › SUBTÍTULO I Do Casamento › CAPÍTULO VIII Da Invalidade do Casamento
+
+Art. 1.551. Não se anulará, por motivo de idade, o casamento de que resultou gravidez. -/
 def art_1_551 : Art :=
   { label := "1.551", num := 1551, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO I Do Direito Pessoal", "SUBTÍTULO I Do Casamento", "CAPÍTULO VIII Da Invalidade do Casamento"],
@@ -1258,6 +1812,15 @@ def art_1_551 : Art :=
       words := "Não se anulará, por motivo de idade, o casamento de que resultou gravidez.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO I Do Direito Pessoal › SUBTÍTULO I Do Casamento › CAPÍTULO VIII Da Invalidade do Casamento
+
+Art. 1.552. A anulação do casamento dos menores de dezesseis anos será requerida:
+
+I - pelo próprio cônjuge menor;
+
+II - por seus representantes legais;
+
+III - por seus ascendentes. -/
 def art_1_552 : Art :=
   { label := "1.552", num := 1552, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO I Do Direito Pessoal", "SUBTÍTULO I Do Casamento", "CAPÍTULO VIII Da Invalidade do Casamento"],
@@ -1276,6 +1839,9 @@ def art_1_552 : Art :=
       words := "por seus ascendentes.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO I Do Direito Pessoal › SUBTÍTULO I Do Casamento › CAPÍTULO VIII Da Invalidade do Casamento
+
+Art. 1.553. O menor que não atingiu a idade núbil poderá, depois de completá-la, confirmar seu casamento, com a autorização de seus representantes legais, se necessária, ou com suprimento judicial. -/
 def art_1_553 : Art :=
   { label := "1.553", num := 1553, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO I Do Direito Pessoal", "SUBTÍTULO I Do Casamento", "CAPÍTULO VIII Da Invalidade do Casamento"],
@@ -1285,6 +1851,9 @@ def art_1_553 : Art :=
       words := "O menor que não atingiu a idade núbil poderá, depois de completá-la, confirmar seu casamento, com a autorização de seus representantes legais, se necessária, ou com suprimento judicial.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO I Do Direito Pessoal › SUBTÍTULO I Do Casamento › CAPÍTULO VIII Da Invalidade do Casamento
+
+Art. 1.554. Subsiste o casamento celebrado por aquele que, sem possuir a competência exigida na lei, exercer publicamente as funções de juiz de casamentos e, nessa qualidade, tiver registrado o ato no Registro Civil. -/
 def art_1_554 : Art :=
   { label := "1.554", num := 1554, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO I Do Direito Pessoal", "SUBTÍTULO I Do Casamento", "CAPÍTULO VIII Da Invalidade do Casamento"],
@@ -1294,6 +1863,13 @@ def art_1_554 : Art :=
       words := "Subsiste o casamento celebrado por aquele que, sem possuir a competência exigida na lei, exercer publicamente as funções de juiz de casamentos e, nessa qualidade, tiver registrado o ato no Registro Civil.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO I Do Direito Pessoal › SUBTÍTULO I Do Casamento › CAPÍTULO VIII Da Invalidade do Casamento
+
+Art. 1.555. O casamento do menor em idade núbil, quando não autorizado por seu representante legal, só poderá ser anulado se a ação for proposta em cento e oitenta dias, por iniciativa do incapaz, ao deixar de sê-lo, de seus representantes legais ou de seus herdeiros necessários.
+
+§ 1 o O prazo estabelecido neste artigo será contado do dia em que cessou a incapacidade, no primeiro caso; a partir do casamento, no segundo; e, no terceiro, da morte do incapaz.
+
+§ 2 o Não se anulará o casamento quando à sua celebração houverem assistido os representantes legais do incapaz, ou tiverem, por qualquer modo, manifestado sua aprovação. -/
 def art_1_555 : Art :=
   { label := "1.555", num := 1555, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO I Do Direito Pessoal", "SUBTÍTULO I Do Casamento", "CAPÍTULO VIII Da Invalidade do Casamento"],
@@ -1309,6 +1885,9 @@ def art_1_555 : Art :=
       words := "Não se anulará o casamento quando à sua celebração houverem assistido os representantes legais do incapaz, ou tiverem, por qualquer modo, manifestado sua aprovação.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO I Do Direito Pessoal › SUBTÍTULO I Do Casamento › CAPÍTULO VIII Da Invalidade do Casamento
+
+Art. 1.556. O casamento pode ser anulado por vício da vontade, se houve por parte de um dos nubentes, ao consentir, erro essencial quanto à pessoa do outro. -/
 def art_1_556 : Art :=
   { label := "1.556", num := 1556, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO I Do Direito Pessoal", "SUBTÍTULO I Do Casamento", "CAPÍTULO VIII Da Invalidade do Casamento"],
@@ -1318,6 +1897,17 @@ def art_1_556 : Art :=
       words := "O casamento pode ser anulado por vício da vontade, se houve por parte de um dos nubentes, ao consentir, erro essencial quanto à pessoa do outro.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO IV Do Direito de Família › TÍTULO I Do Direito Pessoal › SUBTÍTULO I Do Casamento › CAPÍTULO VIII Da Invalidade do Casamento
+
+Art. 1.557. Considera-se erro essencial sobre a pessoa do outro cônjuge:
+
+I - o que diz respeito à sua identidade, sua honra e boa fama, sendo esse erro tal que o seu conhecimento ulterior torne insuportável a vida em comum ao cônjuge enganado;
+
+II - a ignorância de crime, anterior ao casamento, que, por sua natureza, torne insuportável a vida conjugal;
+
+III - a ignorância, anterior ao casamento, de defeito físico irremediável que não caracterize deficiência ou de moléstia grave e transmissível, por contágio ou por herança, capaz de pôr em risco a saúde do outro cônjuge ou de sua descendência;
+
+IV - (Revogado) -/
 def art_1_557 : Art :=
   { label := "1.557", num := 1557, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO IV Do Direito de Família", "TÍTULO I Do Direito Pessoal", "SUBTÍTULO I Do Casamento", "CAPÍTULO VIII Da Invalidade do Casamento"],

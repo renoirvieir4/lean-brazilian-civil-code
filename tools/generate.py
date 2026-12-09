@@ -40,13 +40,24 @@ def ctx_list(a):
     return "[" + ", ".join(lstr((c["head"] + " " + c["title"]).strip()) for c in a["ctx"]) + "]"
 
 
+def art_doc(a):
+    """The article's text as a docstring, so `#print`, hover and documentation tools show the law itself."""
+    lines = []
+    for u in a["units"]:
+        w = u["words"] if u["status"] == "inForce" else "(%s)" % ("Revogado" if u["status"] == "revoked" else "VETADO")
+        lines.append((u["printed"] + " " + w).strip())
+    ctx = " › ".join((c["head"] + " " + c["title"]).strip() for c in a.get("ctx", []))
+    body = "\n\n".join(lines).replace("-/", "- /")
+    return "/-- " + (ctx + "\n\n" if ctx else "") + body + " -/\n"
+
+
 def art_lean(a):
     units = []
     for u in a["units"]:
         units.append("{ path := %s, status := %s, printed := %s,\n      words := %s,\n      notes := [%s] }" % (
             lstr(u["path"]), status(u["status"]), lstr(u["printed"]), lstr(u["words"]),
             ", ".join(lstr(n) for n in u["notes"])))
-    return ("def %s : Art :=\n  { label := %s, num := %d, suffix := %s, ordinal := %s, artDot := %s,\n"
+    return art_doc(a) + ("def %s : Art :=\n  { label := %s, num := %d, suffix := %s, ordinal := %s, artDot := %s,\n"
             "    ctx := %s,\n    status := %s,\n    units := [\n    %s] }\n") % (
         ident(a["label"]), lstr(a["label"]), a["num"], lstr(a["suffix"]), str(a["ordinal"]).lower(),
         str(a["artDot"]).lower(), ctx_list(a), status(a["status"]), ",\n    ".join(units))
@@ -103,6 +114,10 @@ def to_roman(n):
 
 
 def seg_of(s):
+    m = re.fullmatch(r"(.+)-([A-Z])", s)
+    if m:  # a lettered unit added between two others ("IV-A", "p2-A"): its base, then the letter
+        k, n = seg_of(m.group(1))
+        return ("lettered", (k, n, ord(m.group(2)) - 64)) if k != "bad" else ("bad", 0)
     if s == "pu":
         return ("unique", 0)
     m = re.fullmatch(r"p(\d+)", s)
@@ -118,6 +133,9 @@ def seg_of(s):
 
 def pred_seg(s):
     k, n = seg_of(s)
+    if k == "lettered":
+        base = s.rsplit("-", 1)[0]
+        return base if n[2] == 1 else base + "-" + chr(64 + n[2] - 1)
     if n <= 1:
         return None
     return {"par": "p%d" % (n - 1), "inciso": to_roman(n - 1) if k == "inciso" else None,
@@ -154,6 +172,9 @@ def bad_segs_in(a):
         ok = True
         for s in u["path"].split("/"):
             k, n = seg_of(s)
+            if k == "lettered":
+                k, n = n[0], n[1]
+                s = s.rsplit("-", 1)[0]
             if k == "bad" or (k == "inciso" and not (n < 400 and to_roman(n) == s)):
                 ok = False
         if not ok:
@@ -162,7 +183,14 @@ def bad_segs_in(a):
 
 
 def next_suffix(s):
-    return "A" if s == "" else (chr(ord(s) + 1) if len(s) == 1 else "")
+    """The letter after a suffix, as LC 95/1998, art. 12, III, b counts them: "" A, A B, ..., Z AA, AZ BA."""
+    if s == "":
+        return "A"
+    if len(s) == 1:
+        return chr(ord(s) + 1) if s != "Z" else "AA"
+    if len(s) == 2:
+        return s[0] + chr(ord(s[1]) + 1) if s[1] != "Z" else chr(ord(s[0]) + 1) + "A"
+    return ""
 
 
 def seq_faults():

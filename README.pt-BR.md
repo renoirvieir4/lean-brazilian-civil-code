@@ -39,6 +39,35 @@ Um erro a mais, "Art 1.636." sem o ponto de "Art.", está só na compilação do
 parte. A lista completa, com as palavras, a evidência e a lei que introduziu cada defeito, está abaixo e em
 [results/faults.csv](results/faults.csv).
 
+## O projeto de reforma, PL nº 4/2025, revisado
+
+O projeto que reescreveria o Código (PL nº 4/2025, como apresentado ao Senado em 31 de janeiro de 2025: 900 artigos
+reescritos, 303 acrescidos, 202 dispositivos revogados) foi revisado como a Lexifina revisou um projeto no Congresso
+americano: suas instruções são aplicadas ao Código **em Lean**, e o núcleo prova o que o resultado quebra. Duas leituras
+leem então cada artigo que ele escreve. **224 achados**, cada um conferido com o PDF do próprio projeto e com o avulso que o
+Senado publicou uma semana depois ([results/bill-lint.csv](results/bill-lint.csv); detalhes em
+[Revisão do PL nº 4/2025](#revisão-do-pl-nº-42025-o-projeto-de-reforma)):
+
+- **Provados em Lean (87), e um contado:** 30 artigos ou dispositivos cujo número revogado ou vetado o projeto reaproveita, contra a
+  LC nº 95/1998, art. 12, III, c (22 deles artigos de seguro que a Lei nº 15.040/2024 revogou antes da apresentação do
+  projeto); 11 remissões que, aplicado o projeto, apontariam para nada ou para norma fora de vigor (o art. 1.560, III
+  remete ao art. 1.557, que o mesmo projeto revoga); 20 artigos com "parágrafo único" ao lado de parágrafos numerados;
+  6 designações saltadas e 2 repetidas; 15 designações mal impressas ("Ar. 609-D."); uma linha pontilhada que mantém
+  dispositivo inexistente; os 86 artigos do novo Livro VI impressos sem número ("Art. ."); e nenhum "(NR)" nos 900
+  artigos reescritos, que a LC nº 95/1998, art. 12, III, d exige (contado nos dois PDFs).
+- **Lidos, com duas leituras de acordo (136):** 44 palavras erradas, 34 erros de pontuação, 25 palavras faltando ou
+  sobrando, 12 remissões desviadas (o art. 20 do projeto manda os novos agrupamentos do Livro IV para o "art. 1º desta
+  Lei", que não tem nenhum), 6 contradições, 4 lacunas e 11 outros defeitos lógicos.
+- **Os dois textos publicados diferem.** O avulso corrige em silêncio 12 dos achados (numera o Livro VI de 2.027-A a
+  2.027-CH, corrige "Ar. 609-D." e três designações saltadas ou repetidas); os outros 212 estão nos dois.
+
+## Busca no Código
+
+Cada artigo, norma, defeito e alteração proposta está indexado e pode ser buscado, em texto e em Lean:
+**[página de busca](https://renoirvieir4.github.io/lean-brazilian-civil-code/)** · `python3 tools/search.py usucapiao` · `#eval BrLaw.Index.search "usucapiao"` · uma
+página por artigo em [index/artigos/](index/artigos/) ([sumário](index/codigo-civil.md)). Ver
+[Busca e índice](#busca-e-índice).
+
 ## Propósito
 
 As leis são alteradas por décadas, por mãos diferentes, e o texto se desencontra: uma remissão fica apontando para
@@ -100,7 +129,7 @@ python3 -c "import json; [print(r['art'], r['path'], r['what']) for r in map(jso
   if r['kind'] == 'prohibition' and 1511 <= int(r['art'].split('-')[0].replace('.', '')) <= 1783]"
 ```
 
-**Use em Lean.** Compile uma vez (`lake build BrLaw`, cerca de um minuto e meio) e importe:
+**Use em Lean.** Compile uma vez (`lake build BrLaw`, menos de dois minutos) e importe:
 
 ```lean
 import BrLaw
@@ -114,6 +143,22 @@ open BrLaw
 Mais em [examples/Use.lean](examples/Use.lean) (`lake env lean examples/Use.lean`). Para enunciar e provar um fato
 novo sobre o Código, escreva um teorema sobre `code` e prove-o com `decide +kernel`, como faz `BrLaw/Checks.lean`;
 para modelar uma disposição, siga `BrLaw/Logic/`, ligando cada definição às suas palavras com `says`.
+
+**Busca.** A [página de busca](https://renoirvieir4.github.io/lean-brazilian-civil-code/) busca cada dispositivo no navegador (acentos e maiúsculas ignorados), pelo
+texto em vigor, pelas normas tipadas, pelos defeitos ou pelo texto proposto pelo projeto. Na linha de comando:
+
+```sh
+python3 tools/search.py usucapiao                         # o texto do Código, acentos ignorados
+python3 tools/search.py companheiro --in 'heading:"LIVRO V"'
+python3 tools/search.py prohibition --field rules          # normas tipadas
+python3 tools/search.py convivente --field bill            # o que o PL nº 4/2025 escreveria
+python3 tools/search.py --art 1.829                        # tudo sobre um artigo
+sqlite3 index/codigo-civil.sqlite "SELECT id FROM units_fts WHERE units_fts MATCH 'usucapiao'"
+```
+
+Em Lean, `BrLaw.Index` ([BrLaw/Index.lean](BrLaw/Index.lean)): `search`, `searchIn`, `show!`, `cites`, `citedBy`,
+`rulesOf`, `rulesOfKind`, `faultsOf`, `billOf` (exemplos em [examples/Search.lean](examples/Search.lean)). O valor de
+cada artigo traz seu texto como docstring: passar o mouse sobre `art_1_829`, ou `#print`, mostra a lei.
 
 **Rode de novo numa nova versão do Código.** Baixe a compilação outra vez e rode `sh tools/build-all.sh`
 ([REPRODUCE.md](REPRODUCE.md)). Estrutura, remissões, numeração, números por extenso e defeitos de remissão são
@@ -137,6 +182,12 @@ Notação dos caminhos (`path`): `""` o caput, `"I"` inciso I do caput, `"I/a"` 
 | `data/source2/` | as fontes independentes com que cada defeito foi conferido: o texto promulgado, as leis alteradoras, o Código de 1916 |
 | `review/` | especificações, entradas, codificações e registros dos leitores: tudo o que está por trás da camada de normas e do censo de remissões |
 | `results/` | listas e contagens geradas, e o registro da compilação |
+| `BrLaw/Bill/` | PL nº 4/2025: os tipos das instruções e `amend` (Basic), o projeto como dados (Data), o Código como o projeto o deixaria (Amended) e os teoremas da revisão (Lint) |
+| `BrLaw/Index.lean` | funções de busca e consulta sobre o Código, suas normas, defeitos e o projeto |
+| `data/bill/` | os dois PDFs do projeto (o apresentado e o avulso), sua leitura, o Código alterado, os dados da revisão |
+| `review/bill/` | a revisão por leitura do projeto: especificação, entradas, achados da primeira leitura, veredictos da segunda |
+| `index/` | o índice em texto: uma página por artigo, o sumário, a página de achados do projeto, `search.jsonl`, `codigo-civil.sqlite` |
+| `docs/` | a página de busca (GitHub Pages) e seus dados |
 
 ## O que foi formalizado
 
@@ -387,20 +438,101 @@ Provados sobre pequenos modelos das disposições, cada um ligado às suas palav
   dão ficam aquém da herança sempre que houver tais bens (`caput_reading_leaves_goods_to_no_one`).
 - **Prescrição (arts. 205, 206).** O § n do art. 206 fixa n anos, de 1 a 5, cada um menor que os dez do art. 205.
 
+## Revisão do PL nº 4/2025 (o projeto de reforma)
+
+**O quê.** O PL nº 4/2025 ("Dispõe sobre a atualização da Lei nº 10.406 ... (Código Civil)"), do Senador Rodrigo
+Pacheco, com o texto da comissão de juristas do Senado, apresentado em 31 de janeiro de 2025 e ainda em comissão no
+Senado em dezembro de 2026. Seu art. 2º cita 1.117 artigos do Código (900 reescritos, 217 acrescidos), mais 86 de um novo
+Livro VI (Do Direito Civil Digital); seu art. 20 revoga 202 dispositivos; 3.286 dispositivos ao todo. Fonte: a API de
+dados abertos do Senado, dois PDFs: o projeto como apresentado ("Projeto de Lei Ordinária") e o avulso publicado em 7 de
+fevereiro de 2025 ("Avulso inicial da matéria"), ambos em [data/bill/](data/bill/). A revisão é do projeto **como
+apresentado**, como a Lexifina revisou o H.R. 930 como apresentado; cada achado diz se o avulso ainda o tem. O
+relatório da comissão de 3 de dezembro de 2026 (588 páginas, com substitutivo) não foi revisado.
+
+**Como.** Como fez a Lexifina, as instruções são aplicadas ao texto oficial em Lean:
+
+1. `tools/bill_parse.py` lê o projeto em instruções: para cada artigo citado, seus dispositivos em ordem, cada um
+   mantido (linha pontilhada), reescrito ou revogado; e as revogações do art. 20, XI.
+2. `BrLaw/Bill/Basic.lean` define `amend`: as instruções intercaladas ao Código na ordem dos artigos; uma instrução com
+   linha pontilhada altera em parte (os dispositivos que ela não menciona ficam), uma sem linha pontilhada reescreve o
+   artigo inteiro (LC nº 95/1998, art. 12, III, d); depois as revogações. `BrLaw/Bill/Amended.lean`: `amended := amend
+   code instrs revs`, o Código como o projeto o deixaria, **calculado pelo Lean**.
+3. `BrLaw/Bill/Lint/` prova, cada verificação em seu próprio módulo, a lista exata de achados: cada instrução contra o
+   Código em vigor (linha pontilhada que não acha dispositivo; texto novo para número revogado ou vetado, LC nº 95/1998,
+   art. 12, III, c); cada revogação (nenhuma revoga dispositivo inexistente ou já revogado, nenhuma revoga dispositivo
+   que o projeto reescreve); a numeração de `amended` e do Livro VI (sequência, saltos, repetições, LC nº 95/1998, art.
+   10); as designações impressas; e cada uma das 672 remissões lidas no texto do Código alterado (`badRefs` sobre
+   `amended ++ livroVI`).
+4. Leitura: o Claude Haiku 5.5 leu cada artigo que o projeto escreve em busca de defeitos que a estrutura não mostra
+   ([review/bill/SPEC.md](review/bill/SPEC.md)); o Claude Opus 5.5 julgou cada um dos 273 candidatos, ambos em esforço
+   extra-alto. 136 foram confirmados e estão listados; 137 foram rejeitados (em geral uma regra e sua exceção especial,
+   ou português correto como impresso).
+
+**O achado é do projeto ou nosso?** Conferido como os defeitos do Código:
+
+- O analisador foi conferido com uma leitura nova dos dois PDFs que não o usa (`tools/bill_verify.py`): em todos os
+  1.203 artigos do projeto apresentado, os dispositivos que ele leu são exatamente os que uma varredura simples do
+  texto encontra. Montar essa conferência achou e corrigiu antes sete falhas do analisador (um inciso depois de "…; e"
+  descartado, dispositivos com letra "IV-A" e "§ 2º-A" lidos como IV e § 2º, uma linha pontilhada solta colada ao
+  dispositivo anterior, uma remissão "§ 1º" no início da linha tomada por parágrafo, um caput pontilhado terminado em
+  ":" não reconhecido, o erro "Ar. 609-D." do projeto); e a extração simples do PDF foi trocada pela de layout, porque
+  reordena o art. 20.
+- As palavras de cada achado por leitura ocorrem no projeto apresentado lido de novo (136 de 136); cada achado
+  mecânico é recalculado pelo núcleo.
+- Os dois textos foram comparados página a página: o avulso foi recomposto e corrige alguns erros (as imagens das
+  páginas confirmam: o projeto apresentado imprime art. 1.536, VI, onde o avulso imprime V).
+
+**Achados** ([results/bill-lint.csv](results/bill-lint.csv), [results/bill-lint.json](results/bill-lint.json), por
+artigo em [index/pl-4-2025.md](index/pl-4-2025.md)):
+
+| achado | evidência | quantidade | ainda no avulso |
+|---|---|---|---|
+| texto novo para número revogado ou vetado (LC nº 95/1998, art. 12, III, c): arts. 3º, I–II; 10, III; 206, § 1º, II; 757 a 801 (seguro, revogados pela Lei nº 15.040/2024) | provado | 30 | 30 |
+| remissão que falha aplicado o projeto: 9 no texto do próprio projeto (arts. 592, II; 1.057; 1.560, III ×3; 1.781; 1.832 ×3), 2 no texto que ele mantém (arts. 1.087, 2.029) | provado | 11 | 11 |
+| "parágrafo único" ao lado de parágrafos numerados (o projeto acrescenta §§ e não trata o p.u.) | provado | 20 | 20 |
+| designação saltada (arts. 206, § 3º; 801; 1.080-A; 1.240-A ×2; 1.536) ou repetida (art. 1.801, V; Livro VI) | provado | 8 | 4 |
+| designação impressa fora das formas do Código ("Ar. 609-D.", "Art. 1052-A.", "Art. 1.512–A.") | provado | 15 | 11 |
+| linha pontilhada mantendo dispositivo inexistente (art. 1.080-A, § 1º); § 1º sozinho (art. 1.240-A) | provado | 2 | 2 |
+| Livro VI: 86 artigos sem número | provado | 1 | corrigido |
+| nenhum "(NR)" nos artigos reescritos (LC nº 95/1998, art. 12, III, d) | contado | 1 | 1 |
+| palavra errada, faltando ou sobrando; pontuação | lido | 103 | 100 |
+| remissão desviada (inclusive o art. 20, p.u., do projeto, e o art. 1.368-E citando a Lei nº 11.105 pela lei de falências, 11.101) | lido | 12 | 12 |
+| contradição (arts. 787, 831, 985, 1.795, 1.872, 2.015), lacuna (arts. 1.521, VII; 1.653-A; 1.783-D; 1.868), números conflitantes (1.822-A; 1.868, IV), circularidade (1.072, § 7º), condição vazia (1.633), definição conflitante, outros | lido | 21 | 21 |
+
+## Busca e índice
+
+Tudo o que está acima, pesquisável ([index/README.md](index/README.md)):
+
+- **Texto.** Uma página Markdown por artigo em [index/artigos/](index/artigos/) (2.395 páginas: os 2.092 artigos do
+  Código e os 303 que o projeto acrescentaria): título, cada dispositivo com situação e notas de alteração, o que cita e
+  o que o cita, suas normas tipadas, seus defeitos com a origem, e o que o PL nº 4/2025 escreveria ali, com os achados da
+  revisão. Um sumário, [index/codigo-civil.md](index/codigo-civil.md), e a página de achados do projeto,
+  [index/pl-4-2025.md](index/pl-4-2025.md). A busca do próprio GitHub os indexa.
+- **Registros.** [index/search.jsonl](index/search.jsonl): um registro JSON por dispositivo (4.783), e
+  [index/codigo-civil.sqlite](index/codigo-civil.sqlite): os mesmos em SQLite com índice de texto completo (FTS5, acentos
+  ignorados), consultado por `tools/search.py` ou qualquer cliente SQLite.
+- **Web.** [A página de busca](https://renoirvieir4.github.io/lean-brazilian-civil-code/) (GitHub Pages, `docs/`): busca no navegador, com links para as páginas dos artigos.
+- **Lean.** `BrLaw.Index`: busca e consulta sobre os mesmos dados que o núcleo verifica, e o texto de cada artigo como
+  docstring do seu valor.
+
 ## Compilação
 
 É preciso Lean 4.23.0 (fixado em `lean-toolchain`) e Python 3 (só a biblioteca padrão).
 
 ```sh
 lake build BrLaw          # cada teorema, verificado pelo núcleo
-sh tools/build-all.sh     # regera tudo a partir da página-fonte, compila e audita
+sh tools/build-all.sh     # regera tudo (Código, projeto, índice) a partir das fontes, compila e audita
 ```
+
+A biblioteca inteira, o Código, suas normas, a revisão do projeto e o índice, compila a partir do zero em menos de dois
+minutos em 24 núcleos, com 8,6 GB de memória no pico (a verificação mais pesada são as 672 remissões do projeto, cerca
+de 40 segundos).
 
 Nenhum `sorry`, `native_decide` ou `admit` (`tools/no_sorry.py` verifica). Cada teorema sobre os dados é provado por
 `decide +kernel`, que o núcleo verifica por avaliação: a maioria não depende de axioma algum, os demais só de
 `propext`. Os teoremas dos modelos usam `omega` e `simp`, que usam os axiomas padrão do Lean (`propext`,
 `Quot.sound`, `Classical.choice`). `tools/axioms.lean` imprime os axiomas de cada teorema principal; a compilação
-limpa que vale, cerca de um minuto e meio e 6,6 GB de memória no pico, está registrada em
+limpa que vale, menos de dois minutos e 8,6 GB de memória no pico, está registrada em
 [results/build-log.txt](results/build-log.txt).
 
 ## Reprodução a partir da fonte oficial
@@ -456,6 +588,11 @@ Ver [REPRODUCE.md](REPRODUCE.md).
   foi construída uma tabela completa das decisões do Supremo sobre o Código.
 - **Os modelos são pequenos.** `BrLaw/Logic/` modela poucas disposições. Cada modelo é uma leitura ligada às
   palavras por uma citação provada; seus teoremas são provas sobre o modelo, não sobre a lei além dele.
-- **Não feito, na fila:** revisar o projeto de reforma do Código (PL nº 4/2025, no Senado) como a Lexifina revisou o
-  H.R. 930; uma terceira leitura completa da camada de normas; rastrear cada defeito por todo o histórico de leis
+- **A revisão do projeto.** É do projeto como apresentado; o avulso é revisado só para comparar, e o relatório da
+  comissão de dezembro de 2026 não é revisado. As alterações do projeto a outras leis (seus arts. 3º a 10) não são
+  conferidas com essas leis. O sentido dado a um dispositivo que a instrução não menciona (fica, quando a instrução
+  mantém algo com linha pontilhada; sai, quando reescreve o artigo inteiro) é a convenção de redação, não algo que o
+  projeto diga; os 321 dispositivos nessa situação estão listados em `data/bill/lint.json`. A revisão por leitura
+  achou o que dois leitores confirmaram; não é uma revisão completa de um projeto de 269 páginas.
+- **Não feito, na fila:** uma terceira leitura completa da camada de normas; revisar o substitutivo da comissão; rastrear cada defeito por todo o histórico de leis
   alteradoras além das notas da compilação; o mesmo trabalho para o Código de Processo Civil e a Constituição.

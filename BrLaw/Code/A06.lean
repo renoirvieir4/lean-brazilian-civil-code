@@ -4,6 +4,19 @@ import BrLaw.Kernel.Basic
 
 namespace BrLaw.Code
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO I Da Compra e Venda › Seção I Disposições Gerais
+
+Art. 497. Sob pena de nulidade, não podem ser comprados, ainda que em hasta pública:
+
+I - pelos tutores, curadores, testamenteiros e administradores, os bens confiados à sua guarda ou administração;
+
+II - pelos servidores públicos, em geral, os bens ou direitos da pessoa jurídica a que servirem, ou que estejam sob sua administração direta ou indireta;
+
+III - pelos juízes, secretários de tribunais, arbitradores, peritos e outros serventuários ou auxiliares da justiça, os bens ou direitos sobre que se litigar em tribunal, juízo ou conselho, no lugar onde servirem, ou a que se estender a sua autoridade;
+
+IV - pelos leiloeiros e seus prepostos, os bens de cuja venda estejam encarregados.
+
+Parágrafo único As proibições deste artigo estendem-se à cessão de crédito. -/
 def art_497 : Art :=
   { label := "497", num := 497, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO I Da Compra e Venda", "Seção I Disposições Gerais"],
@@ -28,6 +41,9 @@ def art_497 : Art :=
       words := "As proibições deste artigo estendem-se à cessão de crédito.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO I Da Compra e Venda › Seção I Disposições Gerais
+
+Art. 498. A proibição contida no inciso III do artigo antecedente, não compreende os casos de compra e venda ou cessão entre co-herdeiros, ou em pagamento de dívida, ou para garantia de bens já pertencentes a pessoas designadas no referido inciso. -/
 def art_498 : Art :=
   { label := "498", num := 498, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO I Da Compra e Venda", "Seção I Disposições Gerais"],
@@ -37,6 +53,9 @@ def art_498 : Art :=
       words := "A proibição contida no inciso III do artigo antecedente, não compreende os casos de compra e venda ou cessão entre co-herdeiros, ou em pagamento de dívida, ou para garantia de bens já pertencentes a pessoas designadas no referido inciso.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO I Da Compra e Venda › Seção I Disposições Gerais
+
+Art. 499. É lícita a compra e venda entre cônjuges, com relação a bens excluídos da comunhão. -/
 def art_499 : Art :=
   { label := "499", num := 499, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO I Da Compra e Venda", "Seção I Disposições Gerais"],
@@ -46,6 +65,15 @@ def art_499 : Art :=
       words := "É lícita a compra e venda entre cônjuges, com relação a bens excluídos da comunhão.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO I Da Compra e Venda › Seção I Disposições Gerais
+
+Art. 500. Se, na venda de um imóvel, se estipular o preço por medida de extensão, ou se determinar a respectiva área, e esta não corresponder, em qualquer dos casos, às dimensões dadas, o comprador terá o direito de exigir o complemento da área, e, não sendo isso possível, o de reclamar a resolução do contrato ou abatimento proporcional ao preço.
+
+§ 1 o Presume-se que a referência às dimensões foi simplesmente enunciativa, quando a diferença encontrada não exceder de um vigésimo da área total enunciada, ressalvado ao comprador o direito de provar que, em tais circunstâncias, não teria realizado o negócio.
+
+§ 2 o Se em vez de falta houver excesso, e o vendedor provar que tinha motivos para ignorar a medida exata da área vendida, caberá ao comprador, à sua escolha, completar o valor correspondente ao preço ou devolver o excesso.
+
+§ 3 o Não haverá complemento de área, nem devolução de excesso, se o imóvel for vendido como coisa certa e discriminada, tendo sido apenas enunciativa a referência às suas dimensões, ainda que não conste, de modo expresso, ter sido a venda ad corpus. -/
 def art_500 : Art :=
   { label := "500", num := 500, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO I Da Compra e Venda", "Seção I Disposições Gerais"],
@@ -64,6 +92,11 @@ def art_500 : Art :=
       words := "Não haverá complemento de área, nem devolução de excesso, se o imóvel for vendido como coisa certa e discriminada, tendo sido apenas enunciativa a referência às suas dimensões, ainda que não conste, de modo expresso, ter sido a venda ad corpus.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO I Da Compra e Venda › Seção I Disposições Gerais
+
+Art. 501. Decai do direito de propor as ações previstas no artigo antecedente o vendedor ou o comprador que não o fizer no prazo de um ano, a contar do registro do título.
+
+Parágrafo único Se houver atraso na imissão de posse no imóvel, atribuível ao alienante, a partir dela fluirá o prazo de decadência. -/
 def art_501 : Art :=
   { label := "501", num := 501, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO I Da Compra e Venda", "Seção I Disposições Gerais"],
@@ -76,6 +109,9 @@ def art_501 : Art :=
       words := "Se houver atraso na imissão de posse no imóvel, atribuível ao alienante, a partir dela fluirá o prazo de decadência.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO I Da Compra e Venda › Seção I Disposições Gerais
+
+Art. 502. O vendedor, salvo convenção em contrário, responde por todos os débitos que gravem a coisa até o momento da tradição. -/
 def art_502 : Art :=
   { label := "502", num := 502, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO I Da Compra e Venda", "Seção I Disposições Gerais"],
@@ -85,6 +121,9 @@ def art_502 : Art :=
       words := "O vendedor, salvo convenção em contrário, responde por todos os débitos que gravem a coisa até o momento da tradição.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO I Da Compra e Venda › Seção I Disposições Gerais
+
+Art. 503. Nas coisas vendidas conjuntamente, o defeito oculto de uma não autoriza a rejeição de todas. -/
 def art_503 : Art :=
   { label := "503", num := 503, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO I Da Compra e Venda", "Seção I Disposições Gerais"],
@@ -94,6 +133,11 @@ def art_503 : Art :=
       words := "Nas coisas vendidas conjuntamente, o defeito oculto de uma não autoriza a rejeição de todas.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO I Da Compra e Venda › Seção I Disposições Gerais
+
+Art. 504. Não pode um condômino em coisa indivisível vender a sua parte a estranhos, se outro consorte a quiser, tanto por tanto. O condômino, a quem não se der conhecimento da venda, poderá, depositando o preço, haver para si a parte vendida a estranhos, se o requerer no prazo de cento e oitenta dias, sob pena de decadência.
+
+Parágrafo único Sendo muitos os condôminos, preferirá o que tiver benfeitorias de maior valor e, na falta de benfeitorias, o de quinhão maior. Se as partes forem iguais, haverão a parte vendida os comproprietários, que a quiserem, depositando previamente o preço. -/
 def art_504 : Art :=
   { label := "504", num := 504, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO I Da Compra e Venda", "Seção I Disposições Gerais"],
@@ -106,6 +150,9 @@ def art_504 : Art :=
       words := "Sendo muitos os condôminos, preferirá o que tiver benfeitorias de maior valor e, na falta de benfeitorias, o de quinhão maior. Se as partes forem iguais, haverão a parte vendida os comproprietários, que a quiserem, depositando previamente o preço.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO I Da Compra e Venda › Seção II Das Cláusulas Especiais à Compra e Venda › Subseção I Da Retrovenda
+
+Art. 505. O vendedor de coisa imóvel pode reservar-se o direito de recobrá-la no prazo máximo de decadência de três anos, restituindo o preço recebido e reembolsando as despesas do comprador, inclusive as que, durante o período de resgate, se efetuaram com a sua autorização escrita, ou para a realização de benfeitorias necessárias. -/
 def art_505 : Art :=
   { label := "505", num := 505, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO I Da Compra e Venda", "Seção II Das Cláusulas Especiais à Compra e Venda", "Subseção I Da Retrovenda"],
@@ -115,6 +162,11 @@ def art_505 : Art :=
       words := "O vendedor de coisa imóvel pode reservar-se o direito de recobrá-la no prazo máximo de decadência de três anos, restituindo o preço recebido e reembolsando as despesas do comprador, inclusive as que, durante o período de resgate, se efetuaram com a sua autorização escrita, ou para a realização de benfeitorias necessárias.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO I Da Compra e Venda › Seção II Das Cláusulas Especiais à Compra e Venda › Subseção I Da Retrovenda
+
+Art. 506. Se o comprador se recusar a receber as quantias a que faz jus, o vendedor, para exercer o direito de resgate, as depositará judicialmente.
+
+Parágrafo único Verificada a insuficiência do depósito judicial, não será o vendedor restituído no domínio da coisa, até e enquanto não for integralmente pago o comprador. -/
 def art_506 : Art :=
   { label := "506", num := 506, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO I Da Compra e Venda", "Seção II Das Cláusulas Especiais à Compra e Venda", "Subseção I Da Retrovenda"],
@@ -127,6 +179,9 @@ def art_506 : Art :=
       words := "Verificada a insuficiência do depósito judicial, não será o vendedor restituído no domínio da coisa, até e enquanto não for integralmente pago o comprador.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO I Da Compra e Venda › Seção II Das Cláusulas Especiais à Compra e Venda › Subseção I Da Retrovenda
+
+Art. 507. O direito de retrato, que é cessível e transmissível a herdeiros e legatários, poderá ser exercido contra o terceiro adquirente. -/
 def art_507 : Art :=
   { label := "507", num := 507, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO I Da Compra e Venda", "Seção II Das Cláusulas Especiais à Compra e Venda", "Subseção I Da Retrovenda"],
@@ -136,6 +191,9 @@ def art_507 : Art :=
       words := "O direito de retrato, que é cessível e transmissível a herdeiros e legatários, poderá ser exercido contra o terceiro adquirente.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO I Da Compra e Venda › Seção II Das Cláusulas Especiais à Compra e Venda › Subseção I Da Retrovenda
+
+Art. 508. Se a duas ou mais pessoas couber o direito de retrato sobre o mesmo imóvel, e só uma o exercer, poderá o comprador intimar as outras para nele acordarem, prevalecendo o pacto em favor de quem haja efetuado o depósito, contanto que seja integral. -/
 def art_508 : Art :=
   { label := "508", num := 508, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO I Da Compra e Venda", "Seção II Das Cláusulas Especiais à Compra e Venda", "Subseção I Da Retrovenda"],
@@ -145,6 +203,9 @@ def art_508 : Art :=
       words := "Se a duas ou mais pessoas couber o direito de retrato sobre o mesmo imóvel, e só uma o exercer, poderá o comprador intimar as outras para nele acordarem, prevalecendo o pacto em favor de quem haja efetuado o depósito, contanto que seja integral.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO I Da Compra e Venda › Seção II Das Cláusulas Especiais à Compra e Venda › Subseção II Da Venda a Contento e da Sujeita a Prova
+
+Art. 509. A venda feita a contento do comprador entende-se realizada sob condição suspensiva, ainda que a coisa lhe tenha sido entregue; e não se reputará perfeita, enquanto o adquirente não manifestar seu agrado. -/
 def art_509 : Art :=
   { label := "509", num := 509, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO I Da Compra e Venda", "Seção II Das Cláusulas Especiais à Compra e Venda", "Subseção II Da Venda a Contento e da Sujeita a Prova"],
@@ -154,6 +215,9 @@ def art_509 : Art :=
       words := "A venda feita a contento do comprador entende-se realizada sob condição suspensiva, ainda que a coisa lhe tenha sido entregue; e não se reputará perfeita, enquanto o adquirente não manifestar seu agrado.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO I Da Compra e Venda › Seção II Das Cláusulas Especiais à Compra e Venda › Subseção II Da Venda a Contento e da Sujeita a Prova
+
+Art. 510. Também a venda sujeita a prova presume-se feita sob a condição suspensiva de que a coisa tenha as qualidades asseguradas pelo vendedor e seja idônea para o fim a que se destina. -/
 def art_510 : Art :=
   { label := "510", num := 510, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO I Da Compra e Venda", "Seção II Das Cláusulas Especiais à Compra e Venda", "Subseção II Da Venda a Contento e da Sujeita a Prova"],
@@ -163,6 +227,9 @@ def art_510 : Art :=
       words := "Também a venda sujeita a prova presume-se feita sob a condição suspensiva de que a coisa tenha as qualidades asseguradas pelo vendedor e seja idônea para o fim a que se destina.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO I Da Compra e Venda › Seção II Das Cláusulas Especiais à Compra e Venda › Subseção II Da Venda a Contento e da Sujeita a Prova
+
+Art. 511. Em ambos os casos, as obrigações do comprador, que recebeu, sob condição suspensiva, a coisa comprada, são as de mero comodatário, enquanto não manifeste aceitá-la. -/
 def art_511 : Art :=
   { label := "511", num := 511, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO I Da Compra e Venda", "Seção II Das Cláusulas Especiais à Compra e Venda", "Subseção II Da Venda a Contento e da Sujeita a Prova"],
@@ -172,6 +239,9 @@ def art_511 : Art :=
       words := "Em ambos os casos, as obrigações do comprador, que recebeu, sob condição suspensiva, a coisa comprada, são as de mero comodatário, enquanto não manifeste aceitá-la.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO I Da Compra e Venda › Seção II Das Cláusulas Especiais à Compra e Venda › Subseção II Da Venda a Contento e da Sujeita a Prova
+
+Art. 512. Não havendo prazo estipulado para a declaração do comprador, o vendedor terá direito de intimá-lo, judicial ou extrajudicialmente, para que o faça em prazo improrrogável. -/
 def art_512 : Art :=
   { label := "512", num := 512, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO I Da Compra e Venda", "Seção II Das Cláusulas Especiais à Compra e Venda", "Subseção II Da Venda a Contento e da Sujeita a Prova"],
@@ -181,6 +251,11 @@ def art_512 : Art :=
       words := "Não havendo prazo estipulado para a declaração do comprador, o vendedor terá direito de intimá-lo, judicial ou extrajudicialmente, para que o faça em prazo improrrogável.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO I Da Compra e Venda › Seção II Das Cláusulas Especiais à Compra e Venda › Subseção III Da Preempção ou Preferência
+
+Art. 513. A preempção, ou preferência, impõe ao comprador a obrigação de oferecer ao vendedor a coisa que aquele vai vender, ou dar em pagamento, para que este use de seu direito de prelação na compra, tanto por tanto.
+
+Parágrafo único O prazo para exercer o direito de preferência não poderá exceder a cento e oitenta dias, se a coisa for móvel, ou a dois anos, se imóvel. -/
 def art_513 : Art :=
   { label := "513", num := 513, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO I Da Compra e Venda", "Seção II Das Cláusulas Especiais à Compra e Venda", "Subseção III Da Preempção ou Preferência"],
@@ -193,6 +268,9 @@ def art_513 : Art :=
       words := "O prazo para exercer o direito de preferência não poderá exceder a cento e oitenta dias, se a coisa for móvel, ou a dois anos, se imóvel.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO I Da Compra e Venda › Seção II Das Cláusulas Especiais à Compra e Venda › Subseção III Da Preempção ou Preferência
+
+Art. 514. O vendedor pode também exercer o seu direito de prelação, intimando o comprador, quando lhe constar que este vai vender a coisa. -/
 def art_514 : Art :=
   { label := "514", num := 514, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO I Da Compra e Venda", "Seção II Das Cláusulas Especiais à Compra e Venda", "Subseção III Da Preempção ou Preferência"],
@@ -202,6 +280,9 @@ def art_514 : Art :=
       words := "O vendedor pode também exercer o seu direito de prelação, intimando o comprador, quando lhe constar que este vai vender a coisa.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO I Da Compra e Venda › Seção II Das Cláusulas Especiais à Compra e Venda › Subseção III Da Preempção ou Preferência
+
+Art. 515. Aquele que exerce a preferência está, sob pena de a perder, obrigado a pagar, em condições iguais, o preço encontrado, ou o ajustado. -/
 def art_515 : Art :=
   { label := "515", num := 515, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO I Da Compra e Venda", "Seção II Das Cláusulas Especiais à Compra e Venda", "Subseção III Da Preempção ou Preferência"],
@@ -211,6 +292,9 @@ def art_515 : Art :=
       words := "Aquele que exerce a preferência está, sob pena de a perder, obrigado a pagar, em condições iguais, o preço encontrado, ou o ajustado.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO I Da Compra e Venda › Seção II Das Cláusulas Especiais à Compra e Venda › Subseção III Da Preempção ou Preferência
+
+Art. 516. Inexistindo prazo estipulado, o direito de preempção caducará, se a coisa for móvel, não se exercendo nos três dias, e, se for imóvel, não se exercendo nos sessenta dias subseqüentes à data em que o comprador tiver notificado o vendedor. -/
 def art_516 : Art :=
   { label := "516", num := 516, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO I Da Compra e Venda", "Seção II Das Cláusulas Especiais à Compra e Venda", "Subseção III Da Preempção ou Preferência"],
@@ -220,6 +304,9 @@ def art_516 : Art :=
       words := "Inexistindo prazo estipulado, o direito de preempção caducará, se a coisa for móvel, não se exercendo nos três dias, e, se for imóvel, não se exercendo nos sessenta dias subseqüentes à data em que o comprador tiver notificado o vendedor.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO I Da Compra e Venda › Seção II Das Cláusulas Especiais à Compra e Venda › Subseção III Da Preempção ou Preferência
+
+Art. 517. Quando o direito de preempção for estipulado a favor de dois ou mais indivíduos em comum, só pode ser exercido em relação à coisa no seu todo. Se alguma das pessoas, a quem ele toque, perder ou não exercer o seu direito, poderão as demais utilizá-lo na forma sobredita. -/
 def art_517 : Art :=
   { label := "517", num := 517, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO I Da Compra e Venda", "Seção II Das Cláusulas Especiais à Compra e Venda", "Subseção III Da Preempção ou Preferência"],
@@ -229,6 +316,9 @@ def art_517 : Art :=
       words := "Quando o direito de preempção for estipulado a favor de dois ou mais indivíduos em comum, só pode ser exercido em relação à coisa no seu todo. Se alguma das pessoas, a quem ele toque, perder ou não exercer o seu direito, poderão as demais utilizá-lo na forma sobredita.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO I Da Compra e Venda › Seção II Das Cláusulas Especiais à Compra e Venda › Subseção III Da Preempção ou Preferência
+
+Art. 518. Responderá por perdas e danos o comprador, se alienar a coisa sem ter dado ao vendedor ciência do preço e das vantagens que por ela lhe oferecem. Responderá solidariamente o adquirente, se tiver procedido de má-fé. -/
 def art_518 : Art :=
   { label := "518", num := 518, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO I Da Compra e Venda", "Seção II Das Cláusulas Especiais à Compra e Venda", "Subseção III Da Preempção ou Preferência"],
@@ -238,6 +328,9 @@ def art_518 : Art :=
       words := "Responderá por perdas e danos o comprador, se alienar a coisa sem ter dado ao vendedor ciência do preço e das vantagens que por ela lhe oferecem. Responderá solidariamente o adquirente, se tiver procedido de má-fé.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO I Da Compra e Venda › Seção II Das Cláusulas Especiais à Compra e Venda › Subseção III Da Preempção ou Preferência
+
+Art. 519. Se a coisa expropriada para fins de necessidade ou utilidade pública, ou por interesse social, não tiver o destino para que se desapropriou, ou não for utilizada em obras ou serviços públicos, caberá ao expropriado direito de preferência, pelo preço atual da coisa. -/
 def art_519 : Art :=
   { label := "519", num := 519, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO I Da Compra e Venda", "Seção II Das Cláusulas Especiais à Compra e Venda", "Subseção III Da Preempção ou Preferência"],
@@ -247,6 +340,9 @@ def art_519 : Art :=
       words := "Se a coisa expropriada para fins de necessidade ou utilidade pública, ou por interesse social, não tiver o destino para que se desapropriou, ou não for utilizada em obras ou serviços públicos, caberá ao expropriado direito de preferência, pelo preço atual da coisa.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO I Da Compra e Venda › Seção II Das Cláusulas Especiais à Compra e Venda › Subseção III Da Preempção ou Preferência
+
+Art. 520. O direito de preferência não se pode ceder nem passa aos herdeiros. -/
 def art_520 : Art :=
   { label := "520", num := 520, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO I Da Compra e Venda", "Seção II Das Cláusulas Especiais à Compra e Venda", "Subseção III Da Preempção ou Preferência"],
@@ -256,6 +352,9 @@ def art_520 : Art :=
       words := "O direito de preferência não se pode ceder nem passa aos herdeiros.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO I Da Compra e Venda › Seção II Das Cláusulas Especiais à Compra e Venda › Subseção IV Da Venda com Reserva de Domínio
+
+Art. 521. Na venda de coisa móvel, pode o vendedor reservar para si a propriedade, até que o preço esteja integralmente pago. -/
 def art_521 : Art :=
   { label := "521", num := 521, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO I Da Compra e Venda", "Seção II Das Cláusulas Especiais à Compra e Venda", "Subseção IV Da Venda com Reserva de Domínio"],
@@ -265,6 +364,9 @@ def art_521 : Art :=
       words := "Na venda de coisa móvel, pode o vendedor reservar para si a propriedade, até que o preço esteja integralmente pago.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO I Da Compra e Venda › Seção II Das Cláusulas Especiais à Compra e Venda › Subseção IV Da Venda com Reserva de Domínio
+
+Art. 522. A cláusula de reserva de domínio será estipulada por escrito e depende de registro no domicílio do comprador para valer contra terceiros. -/
 def art_522 : Art :=
   { label := "522", num := 522, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO I Da Compra e Venda", "Seção II Das Cláusulas Especiais à Compra e Venda", "Subseção IV Da Venda com Reserva de Domínio"],
@@ -274,6 +376,9 @@ def art_522 : Art :=
       words := "A cláusula de reserva de domínio será estipulada por escrito e depende de registro no domicílio do comprador para valer contra terceiros.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO I Da Compra e Venda › Seção II Das Cláusulas Especiais à Compra e Venda › Subseção IV Da Venda com Reserva de Domínio
+
+Art. 523. Não pode ser objeto de venda com reserva de domínio a coisa insuscetível de caracterização perfeita, para estremá-la de outras congêneres. Na dúvida, decide-se a favor do terceiro adquirente de boa-fé. -/
 def art_523 : Art :=
   { label := "523", num := 523, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO I Da Compra e Venda", "Seção II Das Cláusulas Especiais à Compra e Venda", "Subseção IV Da Venda com Reserva de Domínio"],
@@ -283,6 +388,9 @@ def art_523 : Art :=
       words := "Não pode ser objeto de venda com reserva de domínio a coisa insuscetível de caracterização perfeita, para estremá-la de outras congêneres. Na dúvida, decide-se a favor do terceiro adquirente de boa-fé.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO I Da Compra e Venda › Seção II Das Cláusulas Especiais à Compra e Venda › Subseção IV Da Venda com Reserva de Domínio
+
+Art. 524. A transferência de propriedade ao comprador dá-se no momento em que o preço esteja integralmente pago. Todavia, pelos riscos da coisa responde o comprador, a partir de quando lhe foi entregue. -/
 def art_524 : Art :=
   { label := "524", num := 524, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO I Da Compra e Venda", "Seção II Das Cláusulas Especiais à Compra e Venda", "Subseção IV Da Venda com Reserva de Domínio"],
@@ -292,6 +400,9 @@ def art_524 : Art :=
       words := "A transferência de propriedade ao comprador dá-se no momento em que o preço esteja integralmente pago. Todavia, pelos riscos da coisa responde o comprador, a partir de quando lhe foi entregue.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO I Da Compra e Venda › Seção II Das Cláusulas Especiais à Compra e Venda › Subseção IV Da Venda com Reserva de Domínio
+
+Art. 525. O vendedor somente poderá executar a cláusula de reserva de domínio após constituir o comprador em mora, mediante protesto do título ou interpelação judicial. -/
 def art_525 : Art :=
   { label := "525", num := 525, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO I Da Compra e Venda", "Seção II Das Cláusulas Especiais à Compra e Venda", "Subseção IV Da Venda com Reserva de Domínio"],
@@ -301,6 +412,9 @@ def art_525 : Art :=
       words := "O vendedor somente poderá executar a cláusula de reserva de domínio após constituir o comprador em mora, mediante protesto do título ou interpelação judicial.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO I Da Compra e Venda › Seção II Das Cláusulas Especiais à Compra e Venda › Subseção IV Da Venda com Reserva de Domínio
+
+Art. 526. Verificada a mora do comprador, poderá o vendedor mover contra ele a competente ação de cobrança das prestações vencidas e vincendas e o mais que lhe for devido; ou poderá recuperar a posse da coisa vendida. -/
 def art_526 : Art :=
   { label := "526", num := 526, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO I Da Compra e Venda", "Seção II Das Cláusulas Especiais à Compra e Venda", "Subseção IV Da Venda com Reserva de Domínio"],
@@ -310,6 +424,9 @@ def art_526 : Art :=
       words := "Verificada a mora do comprador, poderá o vendedor mover contra ele a competente ação de cobrança das prestações vencidas e vincendas e o mais que lhe for devido; ou poderá recuperar a posse da coisa vendida.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO I Da Compra e Venda › Seção II Das Cláusulas Especiais à Compra e Venda › Subseção IV Da Venda com Reserva de Domínio
+
+Art. 527. Na segunda hipótese do artigo antecedente, é facultado ao vendedor reter as prestações pagas até o necessário para cobrir a depreciação da coisa, as despesas feitas e o mais que de direito lhe for devido. O excedente será devolvido ao comprador; e o que faltar lhe será cobrado, tudo na forma da lei processual. -/
 def art_527 : Art :=
   { label := "527", num := 527, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO I Da Compra e Venda", "Seção II Das Cláusulas Especiais à Compra e Venda", "Subseção IV Da Venda com Reserva de Domínio"],
@@ -319,6 +436,9 @@ def art_527 : Art :=
       words := "Na segunda hipótese do artigo antecedente, é facultado ao vendedor reter as prestações pagas até o necessário para cobrir a depreciação da coisa, as despesas feitas e o mais que de direito lhe for devido. O excedente será devolvido ao comprador; e o que faltar lhe será cobrado, tudo na forma da lei processual.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO I Da Compra e Venda › Seção II Das Cláusulas Especiais à Compra e Venda › Subseção IV Da Venda com Reserva de Domínio
+
+Art. 528. Se o vendedor receber o pagamento à vista, ou, posteriormente, mediante financiamento de instituição do mercado de capitais, a esta caberá exercer os direitos e ações decorrentes do contrato, a benefício de qualquer outro. A operação financeira e a respectiva ciência do comprador constarão do registro do contrato. -/
 def art_528 : Art :=
   { label := "528", num := 528, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO I Da Compra e Venda", "Seção II Das Cláusulas Especiais à Compra e Venda", "Subseção IV Da Venda com Reserva de Domínio"],
@@ -328,6 +448,11 @@ def art_528 : Art :=
       words := "Se o vendedor receber o pagamento à vista, ou, posteriormente, mediante financiamento de instituição do mercado de capitais, a esta caberá exercer os direitos e ações decorrentes do contrato, a benefício de qualquer outro. A operação financeira e a respectiva ciência do comprador constarão do registro do contrato.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO I Da Compra e Venda › Seção II Das Cláusulas Especiais à Compra e Venda › Subseção V Da Venda Sobre Documentos
+
+Art. 529. Na venda sobre documentos, a tradição da coisa é substituída pela entrega do seu título representativo e dos outros documentos exigidos pelo contrato ou, no silêncio deste, pelos usos.
+
+Parágrafo único Achando-se a documentação em ordem, não pode o comprador recusar o pagamento, a pretexto de defeito de qualidade ou do estado da coisa vendida, salvo se o defeito já houver sido comprovado. -/
 def art_529 : Art :=
   { label := "529", num := 529, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO I Da Compra e Venda", "Seção II Das Cláusulas Especiais à Compra e Venda", "Subseção V Da Venda Sobre Documentos"],
@@ -340,6 +465,9 @@ def art_529 : Art :=
       words := "Achando-se a documentação em ordem, não pode o comprador recusar o pagamento, a pretexto de defeito de qualidade ou do estado da coisa vendida, salvo se o defeito já houver sido comprovado.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO I Da Compra e Venda › Seção II Das Cláusulas Especiais à Compra e Venda › Subseção V Da Venda Sobre Documentos
+
+Art. 530. Não havendo estipulação em contrário, o pagamento deve ser efetuado na data e no lugar da entrega dos documentos. -/
 def art_530 : Art :=
   { label := "530", num := 530, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO I Da Compra e Venda", "Seção II Das Cláusulas Especiais à Compra e Venda", "Subseção V Da Venda Sobre Documentos"],
@@ -349,6 +477,9 @@ def art_530 : Art :=
       words := "Não havendo estipulação em contrário, o pagamento deve ser efetuado na data e no lugar da entrega dos documentos.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO I Da Compra e Venda › Seção II Das Cláusulas Especiais à Compra e Venda › Subseção V Da Venda Sobre Documentos
+
+Art. 531. Se entre os documentos entregues ao comprador figurar apólice de seguro que cubra os riscos do transporte, correm estes à conta do comprador, salvo se, ao ser concluído o contrato, tivesse o vendedor ciência da perda ou avaria da coisa. -/
 def art_531 : Art :=
   { label := "531", num := 531, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO I Da Compra e Venda", "Seção II Das Cláusulas Especiais à Compra e Venda", "Subseção V Da Venda Sobre Documentos"],
@@ -358,6 +489,11 @@ def art_531 : Art :=
       words := "Se entre os documentos entregues ao comprador figurar apólice de seguro que cubra os riscos do transporte, correm estes à conta do comprador, salvo se, ao ser concluído o contrato, tivesse o vendedor ciência da perda ou avaria da coisa.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO I Da Compra e Venda › Seção II Das Cláusulas Especiais à Compra e Venda › Subseção V Da Venda Sobre Documentos
+
+Art. 532. Estipulado o pagamento por intermédio de estabelecimento bancário, caberá a este efetuá-lo contra a entrega dos documentos, sem obrigação de verificar a coisa vendida, pela qual não responde.
+
+Parágrafo único Nesse caso, somente após a recusa do estabelecimento bancário a efetuar o pagamento, poderá o vendedor pretendê-lo, diretamente do comprador. -/
 def art_532 : Art :=
   { label := "532", num := 532, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO I Da Compra e Venda", "Seção II Das Cláusulas Especiais à Compra e Venda", "Subseção V Da Venda Sobre Documentos"],
@@ -370,6 +506,13 @@ def art_532 : Art :=
       words := "Nesse caso, somente após a recusa do estabelecimento bancário a efetuar o pagamento, poderá o vendedor pretendê-lo, diretamente do comprador.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO II Da Troca ou Permuta
+
+Art. 533. Aplicam-se à troca as disposições referentes à compra e venda, com as seguintes modificações:
+
+I - salvo disposição em contrário, cada um dos contratantes pagará por metade as despesas com o instrumento da troca;
+
+II - é anulável a troca de valores desiguais entre ascendentes e descendentes, sem consentimento dos outros descendentes e do cônjuge do alienante. -/
 def art_533 : Art :=
   { label := "533", num := 533, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO II Da Troca ou Permuta"],
@@ -385,6 +528,9 @@ def art_533 : Art :=
       words := "é anulável a troca de valores desiguais entre ascendentes e descendentes, sem consentimento dos outros descendentes e do cônjuge do alienante.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO III Do Contrato Estimatório
+
+Art. 534. Pelo contrato estimatório, o consignante entrega bens móveis ao consignatário, que fica autorizado a vendê-los, pagando àquele o preço ajustado, salvo se preferir, no prazo estabelecido, restituir-lhe a coisa consignada. -/
 def art_534 : Art :=
   { label := "534", num := 534, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO III Do Contrato Estimatório"],
@@ -394,6 +540,9 @@ def art_534 : Art :=
       words := "Pelo contrato estimatório, o consignante entrega bens móveis ao consignatário, que fica autorizado a vendê-los, pagando àquele o preço ajustado, salvo se preferir, no prazo estabelecido, restituir-lhe a coisa consignada.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO III Do Contrato Estimatório
+
+Art. 535. O consignatário não se exonera da obrigação de pagar o preço, se a restituição da coisa, em sua integridade, se tornar impossível, ainda que por fato a ele não imputável. -/
 def art_535 : Art :=
   { label := "535", num := 535, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO III Do Contrato Estimatório"],
@@ -403,6 +552,9 @@ def art_535 : Art :=
       words := "O consignatário não se exonera da obrigação de pagar o preço, se a restituição da coisa, em sua integridade, se tornar impossível, ainda que por fato a ele não imputável.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO III Do Contrato Estimatório
+
+Art. 536. A coisa consignada não pode ser objeto de penhora ou seqüestro pelos credores do consignatário, enquanto não pago integralmente o preço. -/
 def art_536 : Art :=
   { label := "536", num := 536, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO III Do Contrato Estimatório"],
@@ -412,6 +564,9 @@ def art_536 : Art :=
       words := "A coisa consignada não pode ser objeto de penhora ou seqüestro pelos credores do consignatário, enquanto não pago integralmente o preço.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO III Do Contrato Estimatório
+
+Art. 537. O consignante não pode dispor da coisa antes de lhe ser restituída ou de lhe ser comunicada a restituição. -/
 def art_537 : Art :=
   { label := "537", num := 537, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO III Do Contrato Estimatório"],
@@ -421,6 +576,9 @@ def art_537 : Art :=
       words := "O consignante não pode dispor da coisa antes de lhe ser restituída ou de lhe ser comunicada a restituição.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO IV Da Doação › Seção I Disposições Gerais
+
+Art. 538. Considera-se doação o contrato em que uma pessoa, por liberalidade, transfere do seu patrimônio bens ou vantagens para o de outra. -/
 def art_538 : Art :=
   { label := "538", num := 538, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO IV Da Doação", "Seção I Disposições Gerais"],
@@ -430,6 +588,9 @@ def art_538 : Art :=
       words := "Considera-se doação o contrato em que uma pessoa, por liberalidade, transfere do seu patrimônio bens ou vantagens para o de outra.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO IV Da Doação › Seção I Disposições Gerais
+
+Art. 539. O doador pode fixar prazo ao donatário, para declarar se aceita ou não a liberalidade. Desde que o donatário, ciente do prazo, não faça, dentro dele, a declaração, entender-se-á que aceitou, se a doação não for sujeita a encargo. -/
 def art_539 : Art :=
   { label := "539", num := 539, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO IV Da Doação", "Seção I Disposições Gerais"],
@@ -439,6 +600,9 @@ def art_539 : Art :=
       words := "O doador pode fixar prazo ao donatário, para declarar se aceita ou não a liberalidade. Desde que o donatário, ciente do prazo, não faça, dentro dele, a declaração, entender-se-á que aceitou, se a doação não for sujeita a encargo.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO IV Da Doação › Seção I Disposições Gerais
+
+Art. 540. A doação feita em contemplação do merecimento do donatário não perde o caráter de liberalidade, como não o perde a doação remuneratória, ou a gravada, no excedente ao valor dos serviços remunerados ou ao encargo imposto. -/
 def art_540 : Art :=
   { label := "540", num := 540, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO IV Da Doação", "Seção I Disposições Gerais"],
@@ -448,6 +612,11 @@ def art_540 : Art :=
       words := "A doação feita em contemplação do merecimento do donatário não perde o caráter de liberalidade, como não o perde a doação remuneratória, ou a gravada, no excedente ao valor dos serviços remunerados ou ao encargo imposto.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO IV Da Doação › Seção I Disposições Gerais
+
+Art. 541. A doação far-se-á por escritura pública ou instrumento particular.
+
+Parágrafo único A doação verbal será válida, se, versando sobre bens móveis e de pequeno valor, se lhe seguir incontinenti a tradição. -/
 def art_541 : Art :=
   { label := "541", num := 541, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO IV Da Doação", "Seção I Disposições Gerais"],
@@ -460,6 +629,9 @@ def art_541 : Art :=
       words := "A doação verbal será válida, se, versando sobre bens móveis e de pequeno valor, se lhe seguir incontinenti a tradição.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO IV Da Doação › Seção I Disposições Gerais
+
+Art. 542. A doação feita ao nascituro valerá, sendo aceita pelo seu representante legal. -/
 def art_542 : Art :=
   { label := "542", num := 542, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO IV Da Doação", "Seção I Disposições Gerais"],
@@ -469,6 +641,9 @@ def art_542 : Art :=
       words := "A doação feita ao nascituro valerá, sendo aceita pelo seu representante legal.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO IV Da Doação › Seção I Disposições Gerais
+
+Art. 543. Se o donatário for absolutamente incapaz, dispensa-se a aceitação, desde que se trate de doação pura. -/
 def art_543 : Art :=
   { label := "543", num := 543, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO IV Da Doação", "Seção I Disposições Gerais"],
@@ -478,6 +653,9 @@ def art_543 : Art :=
       words := "Se o donatário for absolutamente incapaz, dispensa-se a aceitação, desde que se trate de doação pura.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO IV Da Doação › Seção I Disposições Gerais
+
+Art. 544. A doação de ascendentes a descendentes, ou de um cônjuge a outro, importa adiantamento do que lhes cabe por herança. -/
 def art_544 : Art :=
   { label := "544", num := 544, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO IV Da Doação", "Seção I Disposições Gerais"],
@@ -487,6 +665,9 @@ def art_544 : Art :=
       words := "A doação de ascendentes a descendentes, ou de um cônjuge a outro, importa adiantamento do que lhes cabe por herança.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO IV Da Doação › Seção I Disposições Gerais
+
+Art. 545. A doação em forma de subvenção periódica ao beneficiado extingue-se morrendo o doador, salvo se este outra coisa dispuser, mas não poderá ultrapassar a vida do donatário. -/
 def art_545 : Art :=
   { label := "545", num := 545, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO IV Da Doação", "Seção I Disposições Gerais"],
@@ -496,6 +677,9 @@ def art_545 : Art :=
       words := "A doação em forma de subvenção periódica ao beneficiado extingue-se morrendo o doador, salvo se este outra coisa dispuser, mas não poderá ultrapassar a vida do donatário.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO IV Da Doação › Seção I Disposições Gerais
+
+Art. 546. A doação feita em contemplação de casamento futuro com certa e determinada pessoa, quer pelos nubentes entre si, quer por terceiro a um deles, a ambos, ou aos filhos que, de futuro, houverem um do outro, não pode ser impugnada por falta de aceitação, e só ficará sem efeito se o casamento não se realizar. -/
 def art_546 : Art :=
   { label := "546", num := 546, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO IV Da Doação", "Seção I Disposições Gerais"],
@@ -505,6 +689,11 @@ def art_546 : Art :=
       words := "A doação feita em contemplação de casamento futuro com certa e determinada pessoa, quer pelos nubentes entre si, quer por terceiro a um deles, a ambos, ou aos filhos que, de futuro, houverem um do outro, não pode ser impugnada por falta de aceitação, e só ficará sem efeito se o casamento não se realizar.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO IV Da Doação › Seção I Disposições Gerais
+
+Art. 547. O doador pode estipular que os bens doados voltem ao seu patrimônio, se sobreviver ao donatário.
+
+Parágrafo único Não prevalece cláusula de reversão em favor de terceiro. -/
 def art_547 : Art :=
   { label := "547", num := 547, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO IV Da Doação", "Seção I Disposições Gerais"],
@@ -517,6 +706,9 @@ def art_547 : Art :=
       words := "Não prevalece cláusula de reversão em favor de terceiro.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO IV Da Doação › Seção I Disposições Gerais
+
+Art. 548. É nula a doação de todos os bens sem reserva de parte, ou renda suficiente para a subsistência do doador. -/
 def art_548 : Art :=
   { label := "548", num := 548, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO IV Da Doação", "Seção I Disposições Gerais"],
@@ -526,6 +718,9 @@ def art_548 : Art :=
       words := "É nula a doação de todos os bens sem reserva de parte, ou renda suficiente para a subsistência do doador.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO IV Da Doação › Seção I Disposições Gerais
+
+Art. 549. Nula é também a doação quanto à parte que exceder à de que o doador, no momento da liberalidade, poderia dispor em testamento. -/
 def art_549 : Art :=
   { label := "549", num := 549, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO IV Da Doação", "Seção I Disposições Gerais"],
@@ -535,6 +730,9 @@ def art_549 : Art :=
       words := "Nula é também a doação quanto à parte que exceder à de que o doador, no momento da liberalidade, poderia dispor em testamento.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO IV Da Doação › Seção I Disposições Gerais
+
+Art. 550. A doação do cônjuge adúltero ao seu cúmplice pode ser anulada pelo outro cônjuge, ou por seus herdeiros necessários, até dois anos depois de dissolvida a sociedade conjugal. -/
 def art_550 : Art :=
   { label := "550", num := 550, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO IV Da Doação", "Seção I Disposições Gerais"],
@@ -544,6 +742,11 @@ def art_550 : Art :=
       words := "A doação do cônjuge adúltero ao seu cúmplice pode ser anulada pelo outro cônjuge, ou por seus herdeiros necessários, até dois anos depois de dissolvida a sociedade conjugal.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO IV Da Doação › Seção I Disposições Gerais
+
+Art. 551. Salvo declaração em contrário, a doação em comum a mais de uma pessoa entende-se distribuída entre elas por igual.
+
+Parágrafo único Se os donatários, em tal caso, forem marido e mulher, subsistirá na totalidade a doação para o cônjuge sobrevivo. -/
 def art_551 : Art :=
   { label := "551", num := 551, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO IV Da Doação", "Seção I Disposições Gerais"],
@@ -556,6 +759,9 @@ def art_551 : Art :=
       words := "Se os donatários, em tal caso, forem marido e mulher, subsistirá na totalidade a doação para o cônjuge sobrevivo.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO IV Da Doação › Seção I Disposições Gerais
+
+Art. 552. O doador não é obrigado a pagar juros moratórios, nem é sujeito às conseqüências da evicção ou do vício redibitório. Nas doações para casamento com certa e determinada pessoa, o doador ficará sujeito à evicção, salvo convenção em contrário. -/
 def art_552 : Art :=
   { label := "552", num := 552, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO IV Da Doação", "Seção I Disposições Gerais"],
@@ -565,6 +771,11 @@ def art_552 : Art :=
       words := "O doador não é obrigado a pagar juros moratórios, nem é sujeito às conseqüências da evicção ou do vício redibitório. Nas doações para casamento com certa e determinada pessoa, o doador ficará sujeito à evicção, salvo convenção em contrário.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO IV Da Doação › Seção I Disposições Gerais
+
+Art. 553. O donatário é obrigado a cumprir os encargos da doação, caso forem a benefício do doador, de terceiro, ou do interesse geral.
+
+Parágrafo único Se desta última espécie for o encargo, o Ministério Público poderá exigir sua execução, depois da morte do doador, se este não tiver feito. -/
 def art_553 : Art :=
   { label := "553", num := 553, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO IV Da Doação", "Seção I Disposições Gerais"],
@@ -577,6 +788,9 @@ def art_553 : Art :=
       words := "Se desta última espécie for o encargo, o Ministério Público poderá exigir sua execução, depois da morte do doador, se este não tiver feito.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO IV Da Doação › Seção I Disposições Gerais
+
+Art. 554. A doação a entidade futura caducará se, em dois anos, esta não estiver constituída regularmente. -/
 def art_554 : Art :=
   { label := "554", num := 554, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO IV Da Doação", "Seção I Disposições Gerais"],
@@ -586,6 +800,9 @@ def art_554 : Art :=
       words := "A doação a entidade futura caducará se, em dois anos, esta não estiver constituída regularmente.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO IV Da Doação › Seção II Da Revogação da Doação
+
+Art. 555. A doação pode ser revogada por ingratidão do donatário, ou por inexecução do encargo. -/
 def art_555 : Art :=
   { label := "555", num := 555, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO IV Da Doação", "Seção II Da Revogação da Doação"],
@@ -595,6 +812,9 @@ def art_555 : Art :=
       words := "A doação pode ser revogada por ingratidão do donatário, ou por inexecução do encargo.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO IV Da Doação › Seção II Da Revogação da Doação
+
+Art. 556. Não se pode renunciar antecipadamente o direito de revogar a liberalidade por ingratidão do donatário. -/
 def art_556 : Art :=
   { label := "556", num := 556, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO IV Da Doação", "Seção II Da Revogação da Doação"],
@@ -604,6 +824,17 @@ def art_556 : Art :=
       words := "Não se pode renunciar antecipadamente o direito de revogar a liberalidade por ingratidão do donatário.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO IV Da Doação › Seção II Da Revogação da Doação
+
+Art. 557. Podem ser revogadas por ingratidão as doações:
+
+I - se o donatário atentou contra a vida do doador ou cometeu crime de homicídio doloso contra ele;
+
+II - se cometeu contra ele ofensa física;
+
+III - se o injuriou gravemente ou o caluniou;
+
+IV - se, podendo ministrá-los, recusou ao doador os alimentos de que este necessitava. -/
 def art_557 : Art :=
   { label := "557", num := 557, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO IV Da Doação", "Seção II Da Revogação da Doação"],
@@ -625,6 +856,9 @@ def art_557 : Art :=
       words := "se, podendo ministrá-los, recusou ao doador os alimentos de que este necessitava.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO IV Da Doação › Seção II Da Revogação da Doação
+
+Art. 558. Pode ocorrer também a revogação quando o ofendido, nos casos do artigo anterior, for o cônjuge, ascendente, descendente, ainda que adotivo, ou irmão do doador. -/
 def art_558 : Art :=
   { label := "558", num := 558, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO IV Da Doação", "Seção II Da Revogação da Doação"],
@@ -634,6 +868,9 @@ def art_558 : Art :=
       words := "Pode ocorrer também a revogação quando o ofendido, nos casos do artigo anterior, for o cônjuge, ascendente, descendente, ainda que adotivo, ou irmão do doador.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO IV Da Doação › Seção II Da Revogação da Doação
+
+Art. 559. A revogação por qualquer desses motivos deverá ser pleiteada dentro de um ano, a contar de quando chegue ao conhecimento do doador o fato que a autorizar, e de ter sido o donatário o seu autor. -/
 def art_559 : Art :=
   { label := "559", num := 559, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO IV Da Doação", "Seção II Da Revogação da Doação"],
@@ -643,6 +880,9 @@ def art_559 : Art :=
       words := "A revogação por qualquer desses motivos deverá ser pleiteada dentro de um ano, a contar de quando chegue ao conhecimento do doador o fato que a autorizar, e de ter sido o donatário o seu autor.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO IV Da Doação › Seção II Da Revogação da Doação
+
+Art. 560. O direito de revogar a doação não se transmite aos herdeiros do doador, nem prejudica os do donatário. Mas aqueles podem prosseguir na ação iniciada pelo doador, continuando-a contra os herdeiros do donatário, se este falecer depois de ajuizada a lide. -/
 def art_560 : Art :=
   { label := "560", num := 560, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO IV Da Doação", "Seção II Da Revogação da Doação"],
@@ -652,6 +892,9 @@ def art_560 : Art :=
       words := "O direito de revogar a doação não se transmite aos herdeiros do doador, nem prejudica os do donatário. Mas aqueles podem prosseguir na ação iniciada pelo doador, continuando-a contra os herdeiros do donatário, se este falecer depois de ajuizada a lide.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO IV Da Doação › Seção II Da Revogação da Doação
+
+Art. 561. No caso de homicídio doloso do doador, a ação caberá aos seus herdeiros, exceto se aquele houver perdoado. -/
 def art_561 : Art :=
   { label := "561", num := 561, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO IV Da Doação", "Seção II Da Revogação da Doação"],
@@ -661,6 +904,9 @@ def art_561 : Art :=
       words := "No caso de homicídio doloso do doador, a ação caberá aos seus herdeiros, exceto se aquele houver perdoado.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO IV Da Doação › Seção II Da Revogação da Doação
+
+Art. 562. A doação onerosa pode ser revogada por inexecução do encargo, se o donatário incorrer em mora. Não havendo prazo para o cumprimento, o doador poderá notificar judicialmente o donatário, assinando-lhe prazo razoável para que cumpra a obrigação assumida. -/
 def art_562 : Art :=
   { label := "562", num := 562, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO IV Da Doação", "Seção II Da Revogação da Doação"],
@@ -670,6 +916,9 @@ def art_562 : Art :=
       words := "A doação onerosa pode ser revogada por inexecução do encargo, se o donatário incorrer em mora. Não havendo prazo para o cumprimento, o doador poderá notificar judicialmente o donatário, assinando-lhe prazo razoável para que cumpra a obrigação assumida.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO IV Da Doação › Seção II Da Revogação da Doação
+
+Art. 563. A revogação por ingratidão não prejudica os direitos adquiridos por terceiros, nem obriga o donatário a restituir os frutos percebidos antes da citação válida; mas sujeita-o a pagar os posteriores, e, quando não possa restituir em espécie as coisas doadas, a indenizá-la pelo meio termo do seu valor. -/
 def art_563 : Art :=
   { label := "563", num := 563, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO IV Da Doação", "Seção II Da Revogação da Doação"],
@@ -679,6 +928,17 @@ def art_563 : Art :=
       words := "A revogação por ingratidão não prejudica os direitos adquiridos por terceiros, nem obriga o donatário a restituir os frutos percebidos antes da citação válida; mas sujeita-o a pagar os posteriores, e, quando não possa restituir em espécie as coisas doadas, a indenizá-la pelo meio termo do seu valor.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO IV Da Doação › Seção II Da Revogação da Doação
+
+Art. 564. Não se revogam por ingratidão:
+
+I - as doações puramente remuneratórias;
+
+II - as oneradas com encargo já cumprido;
+
+III - as que se fizerem em cumprimento de obrigação natural;
+
+IV - as feitas para determinado casamento. -/
 def art_564 : Art :=
   { label := "564", num := 564, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO IV Da Doação", "Seção II Da Revogação da Doação"],
@@ -700,6 +960,9 @@ def art_564 : Art :=
       words := "as feitas para determinado casamento.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO V Da Locação de Coisas
+
+Art. 565. Na locação de coisas, uma das partes se obriga a ceder à outra, por tempo determinado ou não, o uso e gozo de coisa não fungível, mediante certa retribuição. -/
 def art_565 : Art :=
   { label := "565", num := 565, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO V Da Locação de Coisas"],
@@ -709,6 +972,13 @@ def art_565 : Art :=
       words := "Na locação de coisas, uma das partes se obriga a ceder à outra, por tempo determinado ou não, o uso e gozo de coisa não fungível, mediante certa retribuição.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO V Da Locação de Coisas
+
+Art. 566. O locador é obrigado:
+
+I - a entregar ao locatário a coisa alugada, com suas pertenças, em estado de servir ao uso a que se destina, e a mantê-la nesse estado, pelo tempo do contrato, salvo cláusula expressa em contrário;
+
+II - a garantir-lhe, durante o tempo do contrato, o uso pacífico da coisa. -/
 def art_566 : Art :=
   { label := "566", num := 566, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO V Da Locação de Coisas"],
@@ -724,6 +994,9 @@ def art_566 : Art :=
       words := "a garantir-lhe, durante o tempo do contrato, o uso pacífico da coisa.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO V Da Locação de Coisas
+
+Art. 567. Se, durante a locação, se deteriorar a coisa alugada, sem culpa do locatário, a este caberá pedir redução proporcional do aluguel, ou resolver o contrato, caso já não sirva a coisa para o fim a que se destinava. -/
 def art_567 : Art :=
   { label := "567", num := 567, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO V Da Locação de Coisas"],
@@ -733,6 +1006,9 @@ def art_567 : Art :=
       words := "Se, durante a locação, se deteriorar a coisa alugada, sem culpa do locatário, a este caberá pedir redução proporcional do aluguel, ou resolver o contrato, caso já não sirva a coisa para o fim a que se destinava.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO V Da Locação de Coisas
+
+Art. 568. O locador resguardará o locatário dos embaraços e turbações de terceiros, que tenham ou pretendam ter direitos sobre a coisa alugada, e responderá pelos seus vícios, ou defeitos, anteriores à locação. -/
 def art_568 : Art :=
   { label := "568", num := 568, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO V Da Locação de Coisas"],
@@ -742,6 +1018,17 @@ def art_568 : Art :=
       words := "O locador resguardará o locatário dos embaraços e turbações de terceiros, que tenham ou pretendam ter direitos sobre a coisa alugada, e responderá pelos seus vícios, ou defeitos, anteriores à locação.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO V Da Locação de Coisas
+
+Art. 569. O locatário é obrigado:
+
+I - a servir-se da coisa alugada para os usos convencionados ou presumidos, conforme a natureza dela e as circunstâncias, bem como tratá-la com o mesmo cuidado como se sua fosse;
+
+II - a pagar pontualmente o aluguel nos prazos ajustados, e, em falta de ajuste, segundo o costume do lugar;
+
+III - a levar ao conhecimento do locador as turbações de terceiros, que se pretendam fundadas em direito;
+
+IV - a restituir a coisa, finda a locação, no estado em que a recebeu, salvas as deteriorações naturais ao uso regular. -/
 def art_569 : Art :=
   { label := "569", num := 569, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO V Da Locação de Coisas"],
@@ -763,6 +1050,9 @@ def art_569 : Art :=
       words := "a restituir a coisa, finda a locação, no estado em que a recebeu, salvas as deteriorações naturais ao uso regular.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO V Da Locação de Coisas
+
+Art. 570. Se o locatário empregar a coisa em uso diverso do ajustado, ou do a que se destina, ou se ela se danificar por abuso do locatário, poderá o locador, além de rescindir o contrato, exigir perdas e danos. -/
 def art_570 : Art :=
   { label := "570", num := 570, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO V Da Locação de Coisas"],
@@ -772,6 +1062,11 @@ def art_570 : Art :=
       words := "Se o locatário empregar a coisa em uso diverso do ajustado, ou do a que se destina, ou se ela se danificar por abuso do locatário, poderá o locador, além de rescindir o contrato, exigir perdas e danos.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO V Da Locação de Coisas
+
+Art. 571. Havendo prazo estipulado à duração do contrato, antes do vencimento não poderá o locador reaver a coisa alugada, senão ressarcindo ao locatário as perdas e danos resultantes, nem o locatário devolvê-la ao locador, senão pagando, proporcionalmente, a multa prevista no contrato.
+
+Parágrafo único O locatário gozará do direito de retenção, enquanto não for ressarcido. -/
 def art_571 : Art :=
   { label := "571", num := 571, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO V Da Locação de Coisas"],
@@ -784,6 +1079,9 @@ def art_571 : Art :=
       words := "O locatário gozará do direito de retenção, enquanto não for ressarcido.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO V Da Locação de Coisas
+
+Art. 572. Se a obrigação de pagar o aluguel pelo tempo que faltar constituir indenização excessiva, será facultado ao juiz fixá-la em bases razoáveis. -/
 def art_572 : Art :=
   { label := "572", num := 572, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO V Da Locação de Coisas"],
@@ -793,6 +1091,9 @@ def art_572 : Art :=
       words := "Se a obrigação de pagar o aluguel pelo tempo que faltar constituir indenização excessiva, será facultado ao juiz fixá-la em bases razoáveis.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO V Da Locação de Coisas
+
+Art. 573. A locação por tempo determinado cessa de pleno direito findo o prazo estipulado, independentemente de notificação ou aviso. -/
 def art_573 : Art :=
   { label := "573", num := 573, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO V Da Locação de Coisas"],
@@ -802,6 +1103,9 @@ def art_573 : Art :=
       words := "A locação por tempo determinado cessa de pleno direito findo o prazo estipulado, independentemente de notificação ou aviso.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO V Da Locação de Coisas
+
+Art. 574. Se, findo o prazo, o locatário continuar na posse da coisa alugada, sem oposição do locador, presumir-se-á prorrogada a locação pelo mesmo aluguel, mas sem prazo determinado. -/
 def art_574 : Art :=
   { label := "574", num := 574, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO V Da Locação de Coisas"],
@@ -811,6 +1115,11 @@ def art_574 : Art :=
       words := "Se, findo o prazo, o locatário continuar na posse da coisa alugada, sem oposição do locador, presumir-se-á prorrogada a locação pelo mesmo aluguel, mas sem prazo determinado.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO V Da Locação de Coisas
+
+Art. 575. Se, notificado o locatário, não restituir a coisa, pagará, enquanto a tiver em seu poder, o aluguel que o locador arbitrar, e responderá pelo dano que ela venha a sofrer, embora proveniente de caso fortuito.
+
+Parágrafo único Se o aluguel arbitrado for manifestamente excessivo, poderá o juiz reduzi-lo, mas tendo sempre em conta o seu caráter de penalidade. -/
 def art_575 : Art :=
   { label := "575", num := 575, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO V Da Locação de Coisas"],
@@ -823,6 +1132,13 @@ def art_575 : Art :=
       words := "Se o aluguel arbitrado for manifestamente excessivo, poderá o juiz reduzi-lo, mas tendo sempre em conta o seu caráter de penalidade.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO V Da Locação de Coisas
+
+Art. 576. Se a coisa for alienada durante a locação, o adquirente não ficará obrigado a respeitar o contrato, se nele não for consignada a cláusula da sua vigência no caso de alienação, e não constar de registro.
+
+§ 1 o O registro a que se refere este artigo será o de Títulos e Documentos do domicílio do locador, quando a coisa for móvel; e será o Registro de Imóveis da respectiva circunscrição, quando imóvel.
+
+§ 2 o Em se tratando de imóvel, e ainda no caso em que o locador não esteja obrigado a respeitar o contrato, não poderá ele despedir o locatário, senão observado o prazo de noventa dias após a notificação. -/
 def art_576 : Art :=
   { label := "576", num := 576, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO V Da Locação de Coisas"],
@@ -838,6 +1154,9 @@ def art_576 : Art :=
       words := "Em se tratando de imóvel, e ainda no caso em que o locador não esteja obrigado a respeitar o contrato, não poderá ele despedir o locatário, senão observado o prazo de noventa dias após a notificação.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO V Da Locação de Coisas
+
+Art. 577. Morrendo o locador ou o locatário, transfere-se aos seus herdeiros a locação por tempo determinado. -/
 def art_577 : Art :=
   { label := "577", num := 577, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO V Da Locação de Coisas"],
@@ -847,6 +1166,9 @@ def art_577 : Art :=
       words := "Morrendo o locador ou o locatário, transfere-se aos seus herdeiros a locação por tempo determinado.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO V Da Locação de Coisas
+
+Art. 578. Salvo disposição em contrário, o locatário goza do direito de retenção, no caso de benfeitorias necessárias, ou no de benfeitorias úteis, se estas houverem sido feitas com expresso consentimento do locador. -/
 def art_578 : Art :=
   { label := "578", num := 578, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO V Da Locação de Coisas"],
@@ -856,6 +1178,9 @@ def art_578 : Art :=
       words := "Salvo disposição em contrário, o locatário goza do direito de retenção, no caso de benfeitorias necessárias, ou no de benfeitorias úteis, se estas houverem sido feitas com expresso consentimento do locador.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO VI Do Empréstimo › Seção I Do Comodato
+
+Art. 579. O comodato é o empréstimo gratuito de coisas não fungíveis. Perfaz-se com a tradição do objeto. -/
 def art_579 : Art :=
   { label := "579", num := 579, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO VI Do Empréstimo", "Seção I Do Comodato"],
@@ -865,6 +1190,9 @@ def art_579 : Art :=
       words := "O comodato é o empréstimo gratuito de coisas não fungíveis. Perfaz-se com a tradição do objeto.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO VI Do Empréstimo › Seção I Do Comodato
+
+Art. 580. Os tutores, curadores e em geral todos os administradores de bens alheios não poderão dar em comodato, sem autorização especial, os bens confiados à sua guarda. -/
 def art_580 : Art :=
   { label := "580", num := 580, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO VI Do Empréstimo", "Seção I Do Comodato"],
@@ -874,6 +1202,9 @@ def art_580 : Art :=
       words := "Os tutores, curadores e em geral todos os administradores de bens alheios não poderão dar em comodato, sem autorização especial, os bens confiados à sua guarda.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO VI Do Empréstimo › Seção I Do Comodato
+
+Art. 581. Se o comodato não tiver prazo convencional, presumir-se-lhe-á o necessário para o uso concedido; não podendo o comodante, salvo necessidade imprevista e urgente, reconhecida pelo juiz, suspender o uso e gozo da coisa emprestada, antes de findo o prazo convencional, ou o que se determine pelo uso outorgado. -/
 def art_581 : Art :=
   { label := "581", num := 581, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO VI Do Empréstimo", "Seção I Do Comodato"],
@@ -883,6 +1214,9 @@ def art_581 : Art :=
       words := "Se o comodato não tiver prazo convencional, presumir-se-lhe-á o necessário para o uso concedido; não podendo o comodante, salvo necessidade imprevista e urgente, reconhecida pelo juiz, suspender o uso e gozo da coisa emprestada, antes de findo o prazo convencional, ou o que se determine pelo uso outorgado.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO VI Do Empréstimo › Seção I Do Comodato
+
+Art. 582. O comodatário é obrigado a conservar, como se sua própria fora, a coisa emprestada, não podendo usá-la senão de acordo com o contrato ou a natureza dela, sob pena de responder por perdas e danos. O comodatário constituído em mora, além de por ela responder, pagará, até restituí-la, o aluguel da coisa que for arbitrado pelo comodante. -/
 def art_582 : Art :=
   { label := "582", num := 582, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO VI Do Empréstimo", "Seção I Do Comodato"],
@@ -892,6 +1226,9 @@ def art_582 : Art :=
       words := "O comodatário é obrigado a conservar, como se sua própria fora, a coisa emprestada, não podendo usá-la senão de acordo com o contrato ou a natureza dela, sob pena de responder por perdas e danos. O comodatário constituído em mora, além de por ela responder, pagará, até restituí-la, o aluguel da coisa que for arbitrado pelo comodante.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO VI Do Empréstimo › Seção I Do Comodato
+
+Art. 583. Se, correndo risco o objeto do comodato juntamente com outros do comodatário, antepuser este a salvação dos seus abandonando o do comodante, responderá pelo dano ocorrido, ainda que se possa atribuir a caso fortuito, ou força maior. -/
 def art_583 : Art :=
   { label := "583", num := 583, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO VI Do Empréstimo", "Seção I Do Comodato"],
@@ -901,6 +1238,9 @@ def art_583 : Art :=
       words := "Se, correndo risco o objeto do comodato juntamente com outros do comodatário, antepuser este a salvação dos seus abandonando o do comodante, responderá pelo dano ocorrido, ainda que se possa atribuir a caso fortuito, ou força maior.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO VI Do Empréstimo › Seção I Do Comodato
+
+Art. 584. O comodatário não poderá jamais recobrar do comodante as despesas feitas com o uso e gozo da coisa emprestada. -/
 def art_584 : Art :=
   { label := "584", num := 584, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO VI Do Empréstimo", "Seção I Do Comodato"],
@@ -910,6 +1250,9 @@ def art_584 : Art :=
       words := "O comodatário não poderá jamais recobrar do comodante as despesas feitas com o uso e gozo da coisa emprestada.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO VI Do Empréstimo › Seção I Do Comodato
+
+Art. 585. Se duas ou mais pessoas forem simultaneamente comodatárias de uma coisa, ficarão solidariamente responsáveis para com o comodante. -/
 def art_585 : Art :=
   { label := "585", num := 585, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO VI Do Empréstimo", "Seção I Do Comodato"],
@@ -919,6 +1262,9 @@ def art_585 : Art :=
       words := "Se duas ou mais pessoas forem simultaneamente comodatárias de uma coisa, ficarão solidariamente responsáveis para com o comodante.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO VI Do Empréstimo › Seção II Do Mútuo
+
+Art. 586. O mútuo é o empréstimo de coisas fungíveis. O mutuário é obrigado a restituir ao mutuante o que dele recebeu em coisa do mesmo gênero, qualidade e quantidade. -/
 def art_586 : Art :=
   { label := "586", num := 586, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO VI Do Empréstimo", "Seção II Do Mútuo"],
@@ -928,6 +1274,9 @@ def art_586 : Art :=
       words := "O mútuo é o empréstimo de coisas fungíveis. O mutuário é obrigado a restituir ao mutuante o que dele recebeu em coisa do mesmo gênero, qualidade e quantidade.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO VI Do Empréstimo › Seção II Do Mútuo
+
+Art. 587. Este empréstimo transfere o domínio da coisa emprestada ao mutuário, por cuja conta correm todos os riscos dela desde a tradição. -/
 def art_587 : Art :=
   { label := "587", num := 587, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO VI Do Empréstimo", "Seção II Do Mútuo"],
@@ -937,6 +1286,9 @@ def art_587 : Art :=
       words := "Este empréstimo transfere o domínio da coisa emprestada ao mutuário, por cuja conta correm todos os riscos dela desde a tradição.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO VI Do Empréstimo › Seção II Do Mútuo
+
+Art. 588. O mútuo feito a pessoa menor, sem prévia autorização daquele sob cuja guarda estiver, não pode ser reavido nem do mutuário, nem de seus fiadores. -/
 def art_588 : Art :=
   { label := "588", num := 588, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO VI Do Empréstimo", "Seção II Do Mútuo"],
@@ -946,6 +1298,19 @@ def art_588 : Art :=
       words := "O mútuo feito a pessoa menor, sem prévia autorização daquele sob cuja guarda estiver, não pode ser reavido nem do mutuário, nem de seus fiadores.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO VI Do Empréstimo › Seção II Do Mútuo
+
+Art. 589. Cessa a disposição do artigo antecedente:
+
+I - se a pessoa, de cuja autorização necessitava o mutuário para contrair o empréstimo, o ratificar posteriormente;
+
+II - se o menor, estando ausente essa pessoa, se viu obrigado a contrair o empréstimo para os seus alimentos habituais;
+
+III - se o menor tiver bens ganhos com o seu trabalho. Mas, em tal caso, a execução do credor não lhes poderá ultrapassar as forças;
+
+IV - se o empréstimo reverteu em benefício do menor;
+
+V - se o menor obteve o empréstimo maliciosamente. -/
 def art_589 : Art :=
   { label := "589", num := 589, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO VI Do Empréstimo", "Seção II Do Mútuo"],
@@ -970,6 +1335,9 @@ def art_589 : Art :=
       words := "se o menor obteve o empréstimo maliciosamente.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO VI Do Empréstimo › Seção II Do Mútuo
+
+Art. 590. O mutuante pode exigir garantia da restituição, se antes do vencimento o mutuário sofrer notória mudança em sua situação econômica. -/
 def art_590 : Art :=
   { label := "590", num := 590, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO VI Do Empréstimo", "Seção II Do Mútuo"],
@@ -979,6 +1347,11 @@ def art_590 : Art :=
       words := "O mutuante pode exigir garantia da restituição, se antes do vencimento o mutuário sofrer notória mudança em sua situação econômica.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO VI Do Empréstimo › Seção II Do Mútuo
+
+Art. 591. Destinando-se o mútuo a fins econômicos, presumem-se devidos juros.
+
+Parágrafo único Se a taxa de juros não for pactuada, aplica-se a taxa legal prevista no art. 406 deste Código. -/
 def art_591 : Art :=
   { label := "591", num := 591, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO VI Do Empréstimo", "Seção II Do Mútuo"],
@@ -991,6 +1364,15 @@ def art_591 : Art :=
       words := "Se a taxa de juros não for pactuada, aplica-se a taxa legal prevista no art. 406 deste Código.",
       notes := ["Incluído pela Lei nº 14.905, de 2024", "Produção de efeitos"] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO VI Do Empréstimo › Seção II Do Mútuo
+
+Art. 592. Não se tendo convencionado expressamente, o prazo do mútuo será:
+
+I - até a próxima colheita, se o mútuo for de produtos agrícolas, assim para o consumo, como para semeadura;
+
+II - de trinta dias, pelo menos, se for de dinheiro;
+
+III - do espaço de tempo que declarar o mutuante, se for de qualquer outra coisa fungível. -/
 def art_592 : Art :=
   { label := "592", num := 592, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO VI Do Empréstimo", "Seção II Do Mútuo"],
@@ -1009,6 +1391,9 @@ def art_592 : Art :=
       words := "do espaço de tempo que declarar o mutuante, se for de qualquer outra coisa fungível.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO VII Da Prestação de Serviço
+
+Art. 593. A prestação de serviço, que não estiver sujeita às leis trabalhistas ou a lei especial, reger-se-á pelas disposições deste Capítulo. -/
 def art_593 : Art :=
   { label := "593", num := 593, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO VII Da Prestação de Serviço"],
@@ -1018,6 +1403,9 @@ def art_593 : Art :=
       words := "A prestação de serviço, que não estiver sujeita às leis trabalhistas ou a lei especial, reger-se-á pelas disposições deste Capítulo.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO VII Da Prestação de Serviço
+
+Art. 594. Toda a espécie de serviço ou trabalho lícito, material ou imaterial, pode ser contratada mediante retribuição. -/
 def art_594 : Art :=
   { label := "594", num := 594, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO VII Da Prestação de Serviço"],
@@ -1027,6 +1415,9 @@ def art_594 : Art :=
       words := "Toda a espécie de serviço ou trabalho lícito, material ou imaterial, pode ser contratada mediante retribuição.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO VII Da Prestação de Serviço
+
+Art. 595. No contrato de prestação de serviço, quando qualquer das partes não souber ler, nem escrever, o instrumento poderá ser assinado a rogo e subscrito por duas testemunhas. -/
 def art_595 : Art :=
   { label := "595", num := 595, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO VII Da Prestação de Serviço"],
@@ -1036,6 +1427,9 @@ def art_595 : Art :=
       words := "No contrato de prestação de serviço, quando qualquer das partes não souber ler, nem escrever, o instrumento poderá ser assinado a rogo e subscrito por duas testemunhas.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO VI Das Várias Espécies de Contrato › CAPÍTULO VII Da Prestação de Serviço
+
+Art. 596. Não se tendo estipulado, nem chegado a acordo as partes, fixar-se-á por arbitramento a retribuição, segundo o costume do lugar, o tempo de serviço e sua qualidade. -/
 def art_596 : Art :=
   { label := "596", num := 596, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO VI Das Várias Espécies de Contrato", "CAPÍTULO VII Da Prestação de Serviço"],

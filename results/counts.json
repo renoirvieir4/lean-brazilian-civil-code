@@ -139,6 +139,46 @@
   "unitsNotInCompilationPage": 0,
   "unannotatedUnitsNotInEnactedText": 0
  },
+ "bill": {
+  "instructions": 1117,
+  "rewritten": 900,
+  "added": 217,
+  "unnumbered": 86,
+  "revocations": 202,
+  "findings": 224,
+  "byEvidence": {
+   "proved": 87,
+   "counted": 1,
+   "read (two readings agree)": 136
+  },
+  "byKind": {
+   "reusesRevoked": 30,
+   "keepMissing": 1,
+   "designationGap": 6,
+   "duplicateDesignation": 2,
+   "uniqueBesideNumbered": 20,
+   "loneParagraph": 1,
+   "designation": 15,
+   "danglingRef": 6,
+   "refToInactive": 5,
+   "unnumbered": 1,
+   "noNR": 1,
+   "wrongWord": 44,
+   "punctuation": 34,
+   "circular": 1,
+   "extraWord": 14,
+   "missingWord": 11,
+   "other": 6,
+   "wrongReference": 12,
+   "gap": 4,
+   "vacuousCondition": 1,
+   "contradiction": 6,
+   "conflictingFigures": 2,
+   "conflictingDefinition": 1
+  },
+  "correctedInAvulso": 12,
+  "readingRejected": 136
+ },
  "secondReading": {
   "batchesReviewed": 11,
   "units": 3764,

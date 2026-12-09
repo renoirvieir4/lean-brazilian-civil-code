@@ -73,6 +73,13 @@ def main():
                                    "unitsNotInCompilationPage": len(o["units"]["notInCompilation"]),
                                    "unannotatedUnitsNotInEnactedText": len(o["units"]["unannotatedNotInEnacted"])}
                         )(load("results/fault-origin.json")),
+        "bill": (lambda b, l: {"instructions": l.get("instructions"), "rewritten": l.get("rewritten"), "added": l.get("added"),
+                               "unnumbered": l.get("unnumbered"), "revocations": l.get("revocations"),
+                               "findings": len(b.get("findings", [])),
+                               "byEvidence": Counter(f["evidence"] for f in b.get("findings", [])),
+                               "byKind": Counter(f["kind"] for f in b.get("findings", [])),
+                               "correctedInAvulso": sum(1 for f in b.get("findings", []) if f["avulso"] != "still there"),
+                               "readingRejected": b.get("readingRejected")})(load("results/bill-lint.json", {}), load("data/bill/lint.json", {})),
         "secondReading": {
             "batchesReviewed": len(reviews),
             "units": len(rv_units),

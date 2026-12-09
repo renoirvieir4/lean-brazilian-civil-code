@@ -29,6 +29,21 @@ of the Code as published in the DOU (`camara-original.html`, from
 Planalto pages of the amending laws (Leis 13.146/2015, 13.105/2015, 13.777/2018, 11.127/2005), the Planalto page of the
 Code with superseded wording struck through, and the Civil Code of 1916 (`L3071.htm`).
 
+The reform bill, PL nº 4/2025, comes from the Senate's open-data API (matter 166998). The two texts linted are:
+
+```sh
+# the bill as filed ("Projeto de Lei Ordinária", 31 Jan 2025)
+curl -L -o data/bill/pl4-2025-inicial.pdf \
+  https://legis.senado.leg.br/sdleg-getter/dadosabertos/documento/90974bb3-27e0-46af-976a-99a7ebe3584d
+# the avulso ("Avulso inicial da matéria", 7 Feb 2025)
+curl -L -o data/bill/pl4-2025-avulso.pdf \
+  https://legis.senado.leg.br/sdleg-getter/dadosabertos/documento/e5bd7def-215d-4fa1-a8c0-cde022119b5e
+# every document of the matter, to find later versions
+curl -H "Accept: application/json" https://legis.senado.leg.br/dadosabertos/materia/textos/166998
+```
+
+`pdftotext` (poppler) reads the PDFs; `-layout` is required (the plain mode reorders the bill's Art. 20).
+
 ## 2. Regenerate and build
 
 Python 3 (standard library only) and Lean 4.23.0 (pinned in `lean-toolchain`; install with
@@ -49,10 +64,19 @@ which runs, in order:
 | faults and figures | `tools/faults_gen.py` (+ `data/faults-curated.json`; each fault's origin from `tools/verify_faults.py`) | `BrLaw/Faults.lean`, `BrLaw/Figures.lean`, `results/faults.*` |
 | origin audit | `tools/verify_faults.py` (against `data/source2/`) | `results/fault-origin.json`: each fault's origin, and every unit checked against the page and the enacted text |
 | rules layer | `tools/rules_gen.py` (from `review/rules/out/`) | `BrLaw/Rules/B*.lean` |
+| the bill | `tools/bill_parse.py filed` / `avulso` | `data/bill/pl4.json`, `pl4-avulso.json`: instructions, Livro VI, revocations |
+| the bill's lint | `tools/bill_lint.py filed` / `avulso` | `data/bill/lint*.json`, `amended*.json`, `refs*.json` (the expected lists) |
+| the bill's parse, checked | `tools/bill_verify.py` | `data/bill/verify.json`: every article's units read afresh from both PDFs |
+| the bill's findings | `tools/bill_faults.py` (+ `review/bill/`) | `results/bill-lint.*`, `results/bill-faults.json` |
+| the bill in Lean | `tools/bill_gen.py` | `BrLaw/Bill/Data*.lean`, `BrLaw/Bill/Amended.lean`, `BrLaw/Bill/Lint/*.lean` |
+| index | `tools/index.py` | `index/`, `docs/search.json` |
 | proof | `lake build BrLaw` | every theorem checked by the kernel |
 | audit | `tools/no_sorry.py`, `tools/axioms.lean` | no forbidden tactic; the axioms each headline theorem uses |
 
-Then `python3 -I tools/results.py` writes `results/counts.json`, the source of every number in the README.
+Then `python3 -I tools/results.py` writes `results/counts.json`, the source of every number in the README. The reading
+lint of the bill (`review/bill/`) is a reading, like the rules layer: `review/bill/SPEC.md` is its spec,
+`review/bill/out/` the first reading's findings, `review/bill/second/` the second reading's verdicts, and
+`tools/bill_check.py --all` re-runs its mechanical checks.
 
 ## 3. The rules layer
 

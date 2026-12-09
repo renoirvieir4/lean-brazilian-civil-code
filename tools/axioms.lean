@@ -37,3 +37,12 @@ import BrLaw
 #print axioms BrLaw.Rules.B10.items_cover
 #print axioms BrLaw.Rules.B11.items_ok
 #print axioms BrLaw.Rules.B11.items_cover
+#print axioms BrLaw.Bill.lint_instructions
+#print axioms BrLaw.Bill.lint_revocations
+#print axioms BrLaw.Bill.lint_sequence
+#print axioms BrLaw.Bill.lint_gaps
+#print axioms BrLaw.Bill.lint_dups
+#print axioms BrLaw.Bill.lint_uniqueBesideNumbered
+#print axioms BrLaw.Bill.lint_designations
+#print axioms BrLaw.Bill.lint_unnumbered
+#print axioms BrLaw.Bill.lint_refs

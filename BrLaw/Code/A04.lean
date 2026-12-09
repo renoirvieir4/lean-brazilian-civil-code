@@ -4,6 +4,9 @@ import BrLaw.Kernel.Basic
 
 namespace BrLaw.Code
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO II Da Transmissão das Obrigações › CAPÍTULO I Da Cessão de Crédito
+
+Art. 298. O crédito, uma vez penhorado, não pode mais ser transferido pelo credor que tiver conhecimento da penhora; mas o devedor que o pagar, não tendo notificação dela, fica exonerado, subsistindo somente contra o credor os direitos de terceiro. -/
 def art_298 : Art :=
   { label := "298", num := 298, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO II Da Transmissão das Obrigações", "CAPÍTULO I Da Cessão de Crédito"],
@@ -13,6 +16,11 @@ def art_298 : Art :=
       words := "O crédito, uma vez penhorado, não pode mais ser transferido pelo credor que tiver conhecimento da penhora; mas o devedor que o pagar, não tendo notificação dela, fica exonerado, subsistindo somente contra o credor os direitos de terceiro.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO II Da Transmissão das Obrigações › CAPÍTULO II Da Assunção de Dívida
+
+Art. 299. É facultado a terceiro assumir a obrigação do devedor, com o consentimento expresso do credor, ficando exonerado o devedor primitivo, salvo se aquele, ao tempo da assunção, era insolvente e o credor o ignorava.
+
+Parágrafo único Qualquer das partes pode assinar prazo ao credor para que consinta na assunção da dívida, interpretando-se o seu silêncio como recusa. -/
 def art_299 : Art :=
   { label := "299", num := 299, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO II Da Transmissão das Obrigações", "CAPÍTULO II Da Assunção de Dívida"],
@@ -25,6 +33,9 @@ def art_299 : Art :=
       words := "Qualquer das partes pode assinar prazo ao credor para que consinta na assunção da dívida, interpretando-se o seu silêncio como recusa.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO II Da Transmissão das Obrigações › CAPÍTULO II Da Assunção de Dívida
+
+Art. 300. Salvo assentimento expresso do devedor primitivo, consideram-se extintas, a partir da assunção da dívida, as garantias especiais por ele originariamente dadas ao credor. -/
 def art_300 : Art :=
   { label := "300", num := 300, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO II Da Transmissão das Obrigações", "CAPÍTULO II Da Assunção de Dívida"],
@@ -34,6 +45,9 @@ def art_300 : Art :=
       words := "Salvo assentimento expresso do devedor primitivo, consideram-se extintas, a partir da assunção da dívida, as garantias especiais por ele originariamente dadas ao credor.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO II Da Transmissão das Obrigações › CAPÍTULO II Da Assunção de Dívida
+
+Art. 301. Se a substituição do devedor vier a ser anulada, restaura-se o débito, com todas as suas garantias, salvo as garantias prestadas por terceiros, exceto se este conhecia o vício que inquinava a obrigação. -/
 def art_301 : Art :=
   { label := "301", num := 301, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO II Da Transmissão das Obrigações", "CAPÍTULO II Da Assunção de Dívida"],
@@ -43,6 +57,9 @@ def art_301 : Art :=
       words := "Se a substituição do devedor vier a ser anulada, restaura-se o débito, com todas as suas garantias, salvo as garantias prestadas por terceiros, exceto se este conhecia o vício que inquinava a obrigação.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO II Da Transmissão das Obrigações › CAPÍTULO II Da Assunção de Dívida
+
+Art. 302. O novo devedor não pode opor ao credor as exceções pessoais que competiam ao devedor primitivo. -/
 def art_302 : Art :=
   { label := "302", num := 302, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO II Da Transmissão das Obrigações", "CAPÍTULO II Da Assunção de Dívida"],
@@ -52,6 +69,9 @@ def art_302 : Art :=
       words := "O novo devedor não pode opor ao credor as exceções pessoais que competiam ao devedor primitivo.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO II Da Transmissão das Obrigações › CAPÍTULO II Da Assunção de Dívida
+
+Art. 303. O adquirente de imóvel hipotecado pode tomar a seu cargo o pagamento do crédito garantido; se o credor, notificado, não impugnar em trinta dias a transferência do débito, entender-se-á dado o assentimento. -/
 def art_303 : Art :=
   { label := "303", num := 303, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO II Da Transmissão das Obrigações", "CAPÍTULO II Da Assunção de Dívida"],
@@ -61,6 +81,11 @@ def art_303 : Art :=
       words := "O adquirente de imóvel hipotecado pode tomar a seu cargo o pagamento do crédito garantido; se o credor, notificado, não impugnar em trinta dias a transferência do débito, entender-se-á dado o assentimento.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO III Do Adimplemento e Extinção das Obrigações › CAPÍTULO I Do Pagamento › Seção I De Quem Deve Pagar
+
+Art. 304. Qualquer interessado na extinção da dívida pode pagá-la, usando, se o credor se opuser, dos meios conducentes à exoneração do devedor.
+
+Parágrafo único Igual direito cabe ao terceiro não interessado, se o fizer em nome e à conta do devedor, salvo oposição deste. -/
 def art_304 : Art :=
   { label := "304", num := 304, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO III Do Adimplemento e Extinção das Obrigações", "CAPÍTULO I Do Pagamento", "Seção I De Quem Deve Pagar"],
@@ -73,6 +98,11 @@ def art_304 : Art :=
       words := "Igual direito cabe ao terceiro não interessado, se o fizer em nome e à conta do devedor, salvo oposição deste.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO III Do Adimplemento e Extinção das Obrigações › CAPÍTULO I Do Pagamento › Seção I De Quem Deve Pagar
+
+Art. 305. O terceiro não interessado, que paga a dívida em seu próprio nome, tem direito a reembolsar-se do que pagar; mas não se sub-roga nos direitos do credor.
+
+Parágrafo único Se pagar antes de vencida a dívida, só terá direito ao reembolso no vencimento. -/
 def art_305 : Art :=
   { label := "305", num := 305, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO III Do Adimplemento e Extinção das Obrigações", "CAPÍTULO I Do Pagamento", "Seção I De Quem Deve Pagar"],
@@ -85,6 +115,9 @@ def art_305 : Art :=
       words := "Se pagar antes de vencida a dívida, só terá direito ao reembolso no vencimento.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO III Do Adimplemento e Extinção das Obrigações › CAPÍTULO I Do Pagamento › Seção I De Quem Deve Pagar
+
+Art. 306. O pagamento feito por terceiro, com desconhecimento ou oposição do devedor, não obriga a reembolsar aquele que pagou, se o devedor tinha meios para ilidir a ação. -/
 def art_306 : Art :=
   { label := "306", num := 306, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO III Do Adimplemento e Extinção das Obrigações", "CAPÍTULO I Do Pagamento", "Seção I De Quem Deve Pagar"],
@@ -94,6 +127,11 @@ def art_306 : Art :=
       words := "O pagamento feito por terceiro, com desconhecimento ou oposição do devedor, não obriga a reembolsar aquele que pagou, se o devedor tinha meios para ilidir a ação.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO III Do Adimplemento e Extinção das Obrigações › CAPÍTULO I Do Pagamento › Seção I De Quem Deve Pagar
+
+Art. 307. Só terá eficácia o pagamento que importar transmissão da propriedade, quando feito por quem possa alienar o objeto em que ele consistiu.
+
+Parágrafo único Se se der em pagamento coisa fungível, não se poderá mais reclamar do credor que, de boa-fé, a recebeu e consumiu, ainda que o solvente não tivesse o direito de aliená-la. -/
 def art_307 : Art :=
   { label := "307", num := 307, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO III Do Adimplemento e Extinção das Obrigações", "CAPÍTULO I Do Pagamento", "Seção I De Quem Deve Pagar"],
@@ -106,6 +144,9 @@ def art_307 : Art :=
       words := "Se se der em pagamento coisa fungível, não se poderá mais reclamar do credor que, de boa-fé, a recebeu e consumiu, ainda que o solvente não tivesse o direito de aliená-la.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO III Do Adimplemento e Extinção das Obrigações › CAPÍTULO I Do Pagamento › Seção II Daqueles a Quem se Deve Pagar
+
+Art. 308. O pagamento deve ser feito ao credor ou a quem de direito o represente, sob pena de só valer depois de por ele ratificado, ou tanto quanto reverter em seu proveito. -/
 def art_308 : Art :=
   { label := "308", num := 308, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO III Do Adimplemento e Extinção das Obrigações", "CAPÍTULO I Do Pagamento", "Seção II Daqueles a Quem se Deve Pagar"],
@@ -115,6 +156,9 @@ def art_308 : Art :=
       words := "O pagamento deve ser feito ao credor ou a quem de direito o represente, sob pena de só valer depois de por ele ratificado, ou tanto quanto reverter em seu proveito.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO III Do Adimplemento e Extinção das Obrigações › CAPÍTULO I Do Pagamento › Seção II Daqueles a Quem se Deve Pagar
+
+Art. 309. O pagamento feito de boa-fé ao credor putativo é válido, ainda provado depois que não era credor. -/
 def art_309 : Art :=
   { label := "309", num := 309, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO III Do Adimplemento e Extinção das Obrigações", "CAPÍTULO I Do Pagamento", "Seção II Daqueles a Quem se Deve Pagar"],
@@ -124,6 +168,9 @@ def art_309 : Art :=
       words := "O pagamento feito de boa-fé ao credor putativo é válido, ainda provado depois que não era credor.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO III Do Adimplemento e Extinção das Obrigações › CAPÍTULO I Do Pagamento › Seção II Daqueles a Quem se Deve Pagar
+
+Art. 310. Não vale o pagamento cientemente feito ao credor incapaz de quitar, se o devedor não provar que em benefício dele efetivamente reverteu. -/
 def art_310 : Art :=
   { label := "310", num := 310, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO III Do Adimplemento e Extinção das Obrigações", "CAPÍTULO I Do Pagamento", "Seção II Daqueles a Quem se Deve Pagar"],
@@ -133,6 +180,9 @@ def art_310 : Art :=
       words := "Não vale o pagamento cientemente feito ao credor incapaz de quitar, se o devedor não provar que em benefício dele efetivamente reverteu.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO III Do Adimplemento e Extinção das Obrigações › CAPÍTULO I Do Pagamento › Seção II Daqueles a Quem se Deve Pagar
+
+Art. 311. Considera-se autorizado a receber o pagamento o portador da quitação, salvo se as circunstâncias contrariarem a presunção daí resultante. -/
 def art_311 : Art :=
   { label := "311", num := 311, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO III Do Adimplemento e Extinção das Obrigações", "CAPÍTULO I Do Pagamento", "Seção II Daqueles a Quem se Deve Pagar"],
@@ -142,6 +192,9 @@ def art_311 : Art :=
       words := "Considera-se autorizado a receber o pagamento o portador da quitação, salvo se as circunstâncias contrariarem a presunção daí resultante.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO III Do Adimplemento e Extinção das Obrigações › CAPÍTULO I Do Pagamento › Seção II Daqueles a Quem se Deve Pagar
+
+Art. 312. Se o devedor pagar ao credor, apesar de intimado da penhora feita sobre o crédito, ou da impugnação a ele oposta por terceiros, o pagamento não valerá contra estes, que poderão constranger o devedor a pagar de novo, ficando-lhe ressalvado o regresso contra o credor. -/
 def art_312 : Art :=
   { label := "312", num := 312, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO III Do Adimplemento e Extinção das Obrigações", "CAPÍTULO I Do Pagamento", "Seção II Daqueles a Quem se Deve Pagar"],
@@ -151,6 +204,9 @@ def art_312 : Art :=
       words := "Se o devedor pagar ao credor, apesar de intimado da penhora feita sobre o crédito, ou da impugnação a ele oposta por terceiros, o pagamento não valerá contra estes, que poderão constranger o devedor a pagar de novo, ficando-lhe ressalvado o regresso contra o credor.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO III Do Adimplemento e Extinção das Obrigações › CAPÍTULO I Do Pagamento › Seção III Do Objeto do Pagamento e Sua Prova
+
+Art. 313. O credor não é obrigado a receber prestação diversa da que lhe é devida, ainda que mais valiosa. -/
 def art_313 : Art :=
   { label := "313", num := 313, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO III Do Adimplemento e Extinção das Obrigações", "CAPÍTULO I Do Pagamento", "Seção III Do Objeto do Pagamento e Sua Prova"],
@@ -160,6 +216,9 @@ def art_313 : Art :=
       words := "O credor não é obrigado a receber prestação diversa da que lhe é devida, ainda que mais valiosa.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO III Do Adimplemento e Extinção das Obrigações › CAPÍTULO I Do Pagamento › Seção III Do Objeto do Pagamento e Sua Prova
+
+Art. 314. Ainda que a obrigação tenha por objeto prestação divisível, não pode o credor ser obrigado a receber, nem o devedor a pagar, por partes, se assim não se ajustou. -/
 def art_314 : Art :=
   { label := "314", num := 314, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO III Do Adimplemento e Extinção das Obrigações", "CAPÍTULO I Do Pagamento", "Seção III Do Objeto do Pagamento e Sua Prova"],
@@ -169,6 +228,9 @@ def art_314 : Art :=
       words := "Ainda que a obrigação tenha por objeto prestação divisível, não pode o credor ser obrigado a receber, nem o devedor a pagar, por partes, se assim não se ajustou.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO III Do Adimplemento e Extinção das Obrigações › CAPÍTULO I Do Pagamento › Seção III Do Objeto do Pagamento e Sua Prova
+
+Art. 315. As dívidas em dinheiro deverão ser pagas no vencimento, em moeda corrente e pelo valor nominal, salvo o disposto nos artigos subseqüentes. -/
 def art_315 : Art :=
   { label := "315", num := 315, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO III Do Adimplemento e Extinção das Obrigações", "CAPÍTULO I Do Pagamento", "Seção III Do Objeto do Pagamento e Sua Prova"],
@@ -178,6 +240,9 @@ def art_315 : Art :=
       words := "As dívidas em dinheiro deverão ser pagas no vencimento, em moeda corrente e pelo valor nominal, salvo o disposto nos artigos subseqüentes.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO III Do Adimplemento e Extinção das Obrigações › CAPÍTULO I Do Pagamento › Seção III Do Objeto do Pagamento e Sua Prova
+
+Art. 316. É lícito convencionar o aumento progressivo de prestações sucessivas. -/
 def art_316 : Art :=
   { label := "316", num := 316, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO III Do Adimplemento e Extinção das Obrigações", "CAPÍTULO I Do Pagamento", "Seção III Do Objeto do Pagamento e Sua Prova"],
@@ -187,6 +252,9 @@ def art_316 : Art :=
       words := "É lícito convencionar o aumento progressivo de prestações sucessivas.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO III Do Adimplemento e Extinção das Obrigações › CAPÍTULO I Do Pagamento › Seção III Do Objeto do Pagamento e Sua Prova
+
+Art. 317. Quando, por motivos imprevisíveis, sobrevier desproporção manifesta entre o valor da prestação devida e o do momento de sua execução, poderá o juiz corrigi-lo, a pedido da parte, de modo que assegure, quanto possível, o valor real da prestação. -/
 def art_317 : Art :=
   { label := "317", num := 317, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO III Do Adimplemento e Extinção das Obrigações", "CAPÍTULO I Do Pagamento", "Seção III Do Objeto do Pagamento e Sua Prova"],
@@ -196,6 +264,9 @@ def art_317 : Art :=
       words := "Quando, por motivos imprevisíveis, sobrevier desproporção manifesta entre o valor da prestação devida e o do momento de sua execução, poderá o juiz corrigi-lo, a pedido da parte, de modo que assegure, quanto possível, o valor real da prestação.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO III Do Adimplemento e Extinção das Obrigações › CAPÍTULO I Do Pagamento › Seção III Do Objeto do Pagamento e Sua Prova
+
+Art. 318. São nulas as convenções de pagamento em ouro ou em moeda estrangeira, bem como para compensar a diferença entre o valor desta e o da moeda nacional, excetuados os casos previstos na legislação especial. -/
 def art_318 : Art :=
   { label := "318", num := 318, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO III Do Adimplemento e Extinção das Obrigações", "CAPÍTULO I Do Pagamento", "Seção III Do Objeto do Pagamento e Sua Prova"],
@@ -205,6 +276,9 @@ def art_318 : Art :=
       words := "São nulas as convenções de pagamento em ouro ou em moeda estrangeira, bem como para compensar a diferença entre o valor desta e o da moeda nacional, excetuados os casos previstos na legislação especial.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO III Do Adimplemento e Extinção das Obrigações › CAPÍTULO I Do Pagamento › Seção III Do Objeto do Pagamento e Sua Prova
+
+Art. 319. O devedor que paga tem direito a quitação regular, e pode reter o pagamento, enquanto não lhe seja dada. -/
 def art_319 : Art :=
   { label := "319", num := 319, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO III Do Adimplemento e Extinção das Obrigações", "CAPÍTULO I Do Pagamento", "Seção III Do Objeto do Pagamento e Sua Prova"],
@@ -214,6 +288,11 @@ def art_319 : Art :=
       words := "O devedor que paga tem direito a quitação regular, e pode reter o pagamento, enquanto não lhe seja dada.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO III Do Adimplemento e Extinção das Obrigações › CAPÍTULO I Do Pagamento › Seção III Do Objeto do Pagamento e Sua Prova
+
+Art. 320. A quitação, que sempre poderá ser dada por instrumento particular, designará o valor e a espécie da dívida quitada, o nome do devedor, ou quem por este pagou, o tempo e o lugar do pagamento, com a assinatura do credor, ou do seu representante.
+
+Parágrafo único Ainda sem os requisitos estabelecidos neste artigo valerá a quitação, se de seus termos ou das circunstâncias resultar haver sido paga a dívida. -/
 def art_320 : Art :=
   { label := "320", num := 320, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO III Do Adimplemento e Extinção das Obrigações", "CAPÍTULO I Do Pagamento", "Seção III Do Objeto do Pagamento e Sua Prova"],
@@ -226,6 +305,9 @@ def art_320 : Art :=
       words := "Ainda sem os requisitos estabelecidos neste artigo valerá a quitação, se de seus termos ou das circunstâncias resultar haver sido paga a dívida.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO III Do Adimplemento e Extinção das Obrigações › CAPÍTULO I Do Pagamento › Seção III Do Objeto do Pagamento e Sua Prova
+
+Art. 321. Nos débitos, cuja quitação consista na devolução do título, perdido este, poderá o devedor exigir, retendo o pagamento, declaração do credor que inutilize o título desaparecido. -/
 def art_321 : Art :=
   { label := "321", num := 321, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO III Do Adimplemento e Extinção das Obrigações", "CAPÍTULO I Do Pagamento", "Seção III Do Objeto do Pagamento e Sua Prova"],
@@ -235,6 +317,9 @@ def art_321 : Art :=
       words := "Nos débitos, cuja quitação consista na devolução do título, perdido este, poderá o devedor exigir, retendo o pagamento, declaração do credor que inutilize o título desaparecido.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO III Do Adimplemento e Extinção das Obrigações › CAPÍTULO I Do Pagamento › Seção III Do Objeto do Pagamento e Sua Prova
+
+Art. 322. Quando o pagamento for em quotas periódicas, a quitação da última estabelece, até prova em contrário, a presunção de estarem solvidas as anteriores. -/
 def art_322 : Art :=
   { label := "322", num := 322, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO III Do Adimplemento e Extinção das Obrigações", "CAPÍTULO I Do Pagamento", "Seção III Do Objeto do Pagamento e Sua Prova"],
@@ -244,6 +329,9 @@ def art_322 : Art :=
       words := "Quando o pagamento for em quotas periódicas, a quitação da última estabelece, até prova em contrário, a presunção de estarem solvidas as anteriores.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO III Do Adimplemento e Extinção das Obrigações › CAPÍTULO I Do Pagamento › Seção III Do Objeto do Pagamento e Sua Prova
+
+Art. 323. Sendo a quitação do capital sem reserva dos juros, estes presumem-se pagos. -/
 def art_323 : Art :=
   { label := "323", num := 323, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO III Do Adimplemento e Extinção das Obrigações", "CAPÍTULO I Do Pagamento", "Seção III Do Objeto do Pagamento e Sua Prova"],
@@ -253,6 +341,11 @@ def art_323 : Art :=
       words := "Sendo a quitação do capital sem reserva dos juros, estes presumem-se pagos.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO III Do Adimplemento e Extinção das Obrigações › CAPÍTULO I Do Pagamento › Seção III Do Objeto do Pagamento e Sua Prova
+
+Art. 324. A entrega do título ao devedor firma a presunção do pagamento.
+
+Parágrafo único Ficará sem efeito a quitação assim operada se o credor provar, em sessenta dias, a falta do pagamento. -/
 def art_324 : Art :=
   { label := "324", num := 324, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO III Do Adimplemento e Extinção das Obrigações", "CAPÍTULO I Do Pagamento", "Seção III Do Objeto do Pagamento e Sua Prova"],
@@ -265,6 +358,9 @@ def art_324 : Art :=
       words := "Ficará sem efeito a quitação assim operada se o credor provar, em sessenta dias, a falta do pagamento.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO III Do Adimplemento e Extinção das Obrigações › CAPÍTULO I Do Pagamento › Seção III Do Objeto do Pagamento e Sua Prova
+
+Art. 325. Presumem-se a cargo do devedor as despesas com o pagamento e a quitação; se ocorrer aumento por fato do credor, suportará este a despesa acrescida. -/
 def art_325 : Art :=
   { label := "325", num := 325, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO III Do Adimplemento e Extinção das Obrigações", "CAPÍTULO I Do Pagamento", "Seção III Do Objeto do Pagamento e Sua Prova"],
@@ -274,6 +370,9 @@ def art_325 : Art :=
       words := "Presumem-se a cargo do devedor as despesas com o pagamento e a quitação; se ocorrer aumento por fato do credor, suportará este a despesa acrescida.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO III Do Adimplemento e Extinção das Obrigações › CAPÍTULO I Do Pagamento › Seção III Do Objeto do Pagamento e Sua Prova
+
+Art. 326. Se o pagamento se houver de fazer por medida, ou peso, entender-se-á, no silêncio das partes, que aceitaram os do lugar da execução. -/
 def art_326 : Art :=
   { label := "326", num := 326, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO III Do Adimplemento e Extinção das Obrigações", "CAPÍTULO I Do Pagamento", "Seção III Do Objeto do Pagamento e Sua Prova"],
@@ -283,6 +382,11 @@ def art_326 : Art :=
       words := "Se o pagamento se houver de fazer por medida, ou peso, entender-se-á, no silêncio das partes, que aceitaram os do lugar da execução.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO III Do Adimplemento e Extinção das Obrigações › CAPÍTULO I Do Pagamento › Seção IV Do Lugar do Pagamento
+
+Art. 327. Efetuar-se-á o pagamento no domicílio do devedor, salvo se as partes convencionarem diversamente, ou se o contrário resultar da lei, da natureza da obrigação ou das circunstâncias.
+
+Parágrafo único Designados dois ou mais lugares, cabe ao credor escolher entre eles. -/
 def art_327 : Art :=
   { label := "327", num := 327, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO III Do Adimplemento e Extinção das Obrigações", "CAPÍTULO I Do Pagamento", "Seção IV Do Lugar do Pagamento"],
@@ -295,6 +399,9 @@ def art_327 : Art :=
       words := "Designados dois ou mais lugares, cabe ao credor escolher entre eles.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO III Do Adimplemento e Extinção das Obrigações › CAPÍTULO I Do Pagamento › Seção IV Do Lugar do Pagamento
+
+Art. 328. Se o pagamento consistir na tradição de um imóvel, ou em prestações relativas a imóvel, far-se-á no lugar onde situado o bem. -/
 def art_328 : Art :=
   { label := "328", num := 328, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO III Do Adimplemento e Extinção das Obrigações", "CAPÍTULO I Do Pagamento", "Seção IV Do Lugar do Pagamento"],
@@ -304,6 +411,9 @@ def art_328 : Art :=
       words := "Se o pagamento consistir na tradição de um imóvel, ou em prestações relativas a imóvel, far-se-á no lugar onde situado o bem.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO III Do Adimplemento e Extinção das Obrigações › CAPÍTULO I Do Pagamento › Seção IV Do Lugar do Pagamento
+
+Art. 329. Ocorrendo motivo grave para que se não efetue o pagamento no lugar determinado, poderá o devedor fazê-lo em outro, sem prejuízo para o credor. -/
 def art_329 : Art :=
   { label := "329", num := 329, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO III Do Adimplemento e Extinção das Obrigações", "CAPÍTULO I Do Pagamento", "Seção IV Do Lugar do Pagamento"],
@@ -313,6 +423,9 @@ def art_329 : Art :=
       words := "Ocorrendo motivo grave para que se não efetue o pagamento no lugar determinado, poderá o devedor fazê-lo em outro, sem prejuízo para o credor.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO III Do Adimplemento e Extinção das Obrigações › CAPÍTULO I Do Pagamento › Seção IV Do Lugar do Pagamento
+
+Art. 330. O pagamento reiteradamente feito em outro local faz presumir renúncia do credor relativamente ao previsto no contrato. -/
 def art_330 : Art :=
   { label := "330", num := 330, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO III Do Adimplemento e Extinção das Obrigações", "CAPÍTULO I Do Pagamento", "Seção IV Do Lugar do Pagamento"],
@@ -322,6 +435,9 @@ def art_330 : Art :=
       words := "O pagamento reiteradamente feito em outro local faz presumir renúncia do credor relativamente ao previsto no contrato.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO III Do Adimplemento e Extinção das Obrigações › CAPÍTULO I Do Pagamento › Seção V Do Tempo do Pagamento
+
+Art. 331. Salvo disposição legal em contrário, não tendo sido ajustada época para o pagamento, pode o credor exigi-lo imediatamente. -/
 def art_331 : Art :=
   { label := "331", num := 331, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO III Do Adimplemento e Extinção das Obrigações", "CAPÍTULO I Do Pagamento", "Seção V Do Tempo do Pagamento"],
@@ -331,6 +447,9 @@ def art_331 : Art :=
       words := "Salvo disposição legal em contrário, não tendo sido ajustada época para o pagamento, pode o credor exigi-lo imediatamente.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO III Do Adimplemento e Extinção das Obrigações › CAPÍTULO I Do Pagamento › Seção V Do Tempo do Pagamento
+
+Art. 332. As obrigações condicionais cumprem-se na data do implemento da condição, cabendo ao credor a prova de que deste teve ciência o devedor. -/
 def art_332 : Art :=
   { label := "332", num := 332, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO III Do Adimplemento e Extinção das Obrigações", "CAPÍTULO I Do Pagamento", "Seção V Do Tempo do Pagamento"],
@@ -340,6 +459,17 @@ def art_332 : Art :=
       words := "As obrigações condicionais cumprem-se na data do implemento da condição, cabendo ao credor a prova de que deste teve ciência o devedor.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO III Do Adimplemento e Extinção das Obrigações › CAPÍTULO I Do Pagamento › Seção V Do Tempo do Pagamento
+
+Art. 333. Ao credor assistirá o direito de cobrar a dívida antes de vencido o prazo estipulado no contrato ou marcado neste Código:
+
+I - no caso de falência do devedor, ou de concurso de credores;
+
+II - se os bens, hipotecados ou empenhados, forem penhorados em execução por outro credor;
+
+III - se cessarem, ou se se tornarem insuficientes, as garantias do débito, fidejussórias, ou reais, e o devedor, intimado, se negar a reforçá-las.
+
+Parágrafo único Nos casos deste artigo, se houver, no débito, solidariedade passiva, não se reputará vencido quanto aos outros devedores solventes. -/
 def art_333 : Art :=
   { label := "333", num := 333, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO III Do Adimplemento e Extinção das Obrigações", "CAPÍTULO I Do Pagamento", "Seção V Do Tempo do Pagamento"],
@@ -361,6 +491,9 @@ def art_333 : Art :=
       words := "Nos casos deste artigo, se houver, no débito, solidariedade passiva, não se reputará vencido quanto aos outros devedores solventes.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO III Do Adimplemento e Extinção das Obrigações › CAPÍTULO II Do Pagamento em Consignação
+
+Art. 334. Considera-se pagamento, e extingue a obrigação, o depósito judicial ou em estabelecimento bancário da coisa devida, nos casos e forma legais. -/
 def art_334 : Art :=
   { label := "334", num := 334, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO III Do Adimplemento e Extinção das Obrigações", "CAPÍTULO II Do Pagamento em Consignação"],
@@ -370,6 +503,19 @@ def art_334 : Art :=
       words := "Considera-se pagamento, e extingue a obrigação, o depósito judicial ou em estabelecimento bancário da coisa devida, nos casos e forma legais.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO III Do Adimplemento e Extinção das Obrigações › CAPÍTULO II Do Pagamento em Consignação
+
+Art. 335. A consignação tem lugar:
+
+I - se o credor não puder, ou, sem justa causa, recusar receber o pagamento, ou dar quitação na devida forma;
+
+II - se o credor não for, nem mandar receber a coisa no lugar, tempo e condição devidos;
+
+III - se o credor for incapaz de receber, for desconhecido, declarado ausente, ou residir em lugar incerto ou de acesso perigoso ou difícil;
+
+IV - se ocorrer dúvida sobre quem deva legitimamente receber o objeto do pagamento;
+
+V - se pender litígio sobre o objeto do pagamento. -/
 def art_335 : Art :=
   { label := "335", num := 335, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO III Do Adimplemento e Extinção das Obrigações", "CAPÍTULO II Do Pagamento em Consignação"],
@@ -394,6 +540,9 @@ def art_335 : Art :=
       words := "se pender litígio sobre o objeto do pagamento.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO III Do Adimplemento e Extinção das Obrigações › CAPÍTULO II Do Pagamento em Consignação
+
+Art. 336. Para que a consignação tenha força de pagamento, será mister concorram, em relação às pessoas, ao objeto, modo e tempo, todos os requisitos sem os quais não é válido o pagamento. -/
 def art_336 : Art :=
   { label := "336", num := 336, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO III Do Adimplemento e Extinção das Obrigações", "CAPÍTULO II Do Pagamento em Consignação"],
@@ -403,6 +552,9 @@ def art_336 : Art :=
       words := "Para que a consignação tenha força de pagamento, será mister concorram, em relação às pessoas, ao objeto, modo e tempo, todos os requisitos sem os quais não é válido o pagamento.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO III Do Adimplemento e Extinção das Obrigações › CAPÍTULO II Do Pagamento em Consignação
+
+Art. 337. O depósito requerer-se-á no lugar do pagamento, cessando, tanto que se efetue, para o depositante, os juros da dívida e os riscos, salvo se for julgado improcedente. -/
 def art_337 : Art :=
   { label := "337", num := 337, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO III Do Adimplemento e Extinção das Obrigações", "CAPÍTULO II Do Pagamento em Consignação"],
@@ -412,6 +564,9 @@ def art_337 : Art :=
       words := "O depósito requerer-se-á no lugar do pagamento, cessando, tanto que se efetue, para o depositante, os juros da dívida e os riscos, salvo se for julgado improcedente.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO III Do Adimplemento e Extinção das Obrigações › CAPÍTULO II Do Pagamento em Consignação
+
+Art. 338. Enquanto o credor não declarar que aceita o depósito, ou não o impugnar, poderá o devedor requerer o levantamento, pagando as respectivas despesas, e subsistindo a obrigação para todas as conseqüências de direito. -/
 def art_338 : Art :=
   { label := "338", num := 338, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO III Do Adimplemento e Extinção das Obrigações", "CAPÍTULO II Do Pagamento em Consignação"],
@@ -421,6 +576,9 @@ def art_338 : Art :=
       words := "Enquanto o credor não declarar que aceita o depósito, ou não o impugnar, poderá o devedor requerer o levantamento, pagando as respectivas despesas, e subsistindo a obrigação para todas as conseqüências de direito.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO III Do Adimplemento e Extinção das Obrigações › CAPÍTULO II Do Pagamento em Consignação
+
+Art. 339. Julgado procedente o depósito, o devedor já não poderá levantá-lo, embora o credor consinta, senão de acordo com os outros devedores e fiadores. -/
 def art_339 : Art :=
   { label := "339", num := 339, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO III Do Adimplemento e Extinção das Obrigações", "CAPÍTULO II Do Pagamento em Consignação"],
@@ -430,6 +588,9 @@ def art_339 : Art :=
       words := "Julgado procedente o depósito, o devedor já não poderá levantá-lo, embora o credor consinta, senão de acordo com os outros devedores e fiadores.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO III Do Adimplemento e Extinção das Obrigações › CAPÍTULO II Do Pagamento em Consignação
+
+Art. 340. O credor que, depois de contestar a lide ou aceitar o depósito, aquiescer no levantamento, perderá a preferência e a garantia que lhe competiam com respeito à coisa consignada, ficando para logo desobrigados os co-devedores e fiadores que não tenham anuído. -/
 def art_340 : Art :=
   { label := "340", num := 340, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO III Do Adimplemento e Extinção das Obrigações", "CAPÍTULO II Do Pagamento em Consignação"],
@@ -439,6 +600,9 @@ def art_340 : Art :=
       words := "O credor que, depois de contestar a lide ou aceitar o depósito, aquiescer no levantamento, perderá a preferência e a garantia que lhe competiam com respeito à coisa consignada, ficando para logo desobrigados os co-devedores e fiadores que não tenham anuído.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO III Do Adimplemento e Extinção das Obrigações › CAPÍTULO II Do Pagamento em Consignação
+
+Art. 341. Se a coisa devida for imóvel ou corpo certo que deva ser entregue no mesmo lugar onde está, poderá o devedor citar o credor para vir ou mandar recebê-la, sob pena de ser depositada. -/
 def art_341 : Art :=
   { label := "341", num := 341, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO III Do Adimplemento e Extinção das Obrigações", "CAPÍTULO II Do Pagamento em Consignação"],
@@ -448,6 +612,9 @@ def art_341 : Art :=
       words := "Se a coisa devida for imóvel ou corpo certo que deva ser entregue no mesmo lugar onde está, poderá o devedor citar o credor para vir ou mandar recebê-la, sob pena de ser depositada.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO III Do Adimplemento e Extinção das Obrigações › CAPÍTULO II Do Pagamento em Consignação
+
+Art. 342. Se a escolha da coisa indeterminada competir ao credor, será ele citado para esse fim, sob cominação de perder o direito e de ser depositada a coisa que o devedor escolher; feita a escolha pelo devedor, proceder-se-á como no artigo antecedente. -/
 def art_342 : Art :=
   { label := "342", num := 342, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO III Do Adimplemento e Extinção das Obrigações", "CAPÍTULO II Do Pagamento em Consignação"],
@@ -457,6 +624,9 @@ def art_342 : Art :=
       words := "Se a escolha da coisa indeterminada competir ao credor, será ele citado para esse fim, sob cominação de perder o direito e de ser depositada a coisa que o devedor escolher; feita a escolha pelo devedor, proceder-se-á como no artigo antecedente.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO III Do Adimplemento e Extinção das Obrigações › CAPÍTULO II Do Pagamento em Consignação
+
+Art. 343. As despesas com o depósito, quando julgado procedente, correrão à conta do credor, e, no caso contrário, à conta do devedor. -/
 def art_343 : Art :=
   { label := "343", num := 343, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO III Do Adimplemento e Extinção das Obrigações", "CAPÍTULO II Do Pagamento em Consignação"],
@@ -466,6 +636,9 @@ def art_343 : Art :=
       words := "As despesas com o depósito, quando julgado procedente, correrão à conta do credor, e, no caso contrário, à conta do devedor.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO III Do Adimplemento e Extinção das Obrigações › CAPÍTULO II Do Pagamento em Consignação
+
+Art. 344. O devedor de obrigação litigiosa exonerar-se-á mediante consignação, mas, se pagar a qualquer dos pretendidos credores, tendo conhecimento do litígio, assumirá o risco do pagamento. -/
 def art_344 : Art :=
   { label := "344", num := 344, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO III Do Adimplemento e Extinção das Obrigações", "CAPÍTULO II Do Pagamento em Consignação"],
@@ -475,6 +648,9 @@ def art_344 : Art :=
       words := "O devedor de obrigação litigiosa exonerar-se-á mediante consignação, mas, se pagar a qualquer dos pretendidos credores, tendo conhecimento do litígio, assumirá o risco do pagamento.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO III Do Adimplemento e Extinção das Obrigações › CAPÍTULO II Do Pagamento em Consignação
+
+Art. 345. Se a dívida se vencer, pendendo litígio entre credores que se pretendem mutuamente excluir, poderá qualquer deles requerer a consignação. -/
 def art_345 : Art :=
   { label := "345", num := 345, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO III Do Adimplemento e Extinção das Obrigações", "CAPÍTULO II Do Pagamento em Consignação"],
@@ -484,6 +660,15 @@ def art_345 : Art :=
       words := "Se a dívida se vencer, pendendo litígio entre credores que se pretendem mutuamente excluir, poderá qualquer deles requerer a consignação.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO III Do Adimplemento e Extinção das Obrigações › CAPÍTULO III Do Pagamento com Sub-Rogação
+
+Art. 346. A sub-rogação opera-se, de pleno direito, em favor:
+
+I - do credor que paga a dívida do devedor comum;
+
+II - do adquirente do imóvel hipotecado, que paga a credor hipotecário, bem como do terceiro que efetiva o pagamento para não ser privado de direito sobre imóvel;
+
+III - do terceiro interessado, que paga a dívida pela qual era ou podia ser obrigado, no todo ou em parte. -/
 def art_346 : Art :=
   { label := "346", num := 346, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO III Do Adimplemento e Extinção das Obrigações", "CAPÍTULO III Do Pagamento com Sub-Rogação"],
@@ -502,6 +687,13 @@ def art_346 : Art :=
       words := "do terceiro interessado, que paga a dívida pela qual era ou podia ser obrigado, no todo ou em parte.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO III Do Adimplemento e Extinção das Obrigações › CAPÍTULO III Do Pagamento com Sub-Rogação
+
+Art. 347. A sub-rogação é convencional:
+
+I - quando o credor recebe o pagamento de terceiro e expressamente lhe transfere todos os seus direitos;
+
+II - quando terceira pessoa empresta ao devedor a quantia precisa para solver a dívida, sob a condição expressa de ficar o mutuante sub-rogado nos direitos do credor satisfeito. -/
 def art_347 : Art :=
   { label := "347", num := 347, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO III Do Adimplemento e Extinção das Obrigações", "CAPÍTULO III Do Pagamento com Sub-Rogação"],
@@ -517,6 +709,9 @@ def art_347 : Art :=
       words := "quando terceira pessoa empresta ao devedor a quantia precisa para solver a dívida, sob a condição expressa de ficar o mutuante sub-rogado nos direitos do credor satisfeito.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO III Do Adimplemento e Extinção das Obrigações › CAPÍTULO III Do Pagamento com Sub-Rogação
+
+Art. 348. Na hipótese do inciso I do artigo antecedente, vigorará o disposto quanto à cessão do crédito. -/
 def art_348 : Art :=
   { label := "348", num := 348, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO III Do Adimplemento e Extinção das Obrigações", "CAPÍTULO III Do Pagamento com Sub-Rogação"],
@@ -526,6 +721,9 @@ def art_348 : Art :=
       words := "Na hipótese do inciso I do artigo antecedente, vigorará o disposto quanto à cessão do crédito.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO III Do Adimplemento e Extinção das Obrigações › CAPÍTULO III Do Pagamento com Sub-Rogação
+
+Art. 349. A sub-rogação transfere ao novo credor todos os direitos, ações, privilégios e garantias do primitivo, em relação à dívida, contra o devedor principal e os fiadores. -/
 def art_349 : Art :=
   { label := "349", num := 349, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO III Do Adimplemento e Extinção das Obrigações", "CAPÍTULO III Do Pagamento com Sub-Rogação"],
@@ -535,6 +733,9 @@ def art_349 : Art :=
       words := "A sub-rogação transfere ao novo credor todos os direitos, ações, privilégios e garantias do primitivo, em relação à dívida, contra o devedor principal e os fiadores.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO III Do Adimplemento e Extinção das Obrigações › CAPÍTULO III Do Pagamento com Sub-Rogação
+
+Art. 350. Na sub-rogação legal o sub-rogado não poderá exercer os direitos e as ações do credor, senão até à soma que tiver desembolsado para desobrigar o devedor. -/
 def art_350 : Art :=
   { label := "350", num := 350, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO III Do Adimplemento e Extinção das Obrigações", "CAPÍTULO III Do Pagamento com Sub-Rogação"],
@@ -544,6 +745,9 @@ def art_350 : Art :=
       words := "Na sub-rogação legal o sub-rogado não poderá exercer os direitos e as ações do credor, senão até à soma que tiver desembolsado para desobrigar o devedor.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO III Do Adimplemento e Extinção das Obrigações › CAPÍTULO III Do Pagamento com Sub-Rogação
+
+Art. 351. O credor originário, só em parte reembolsado, terá preferência ao sub-rogado, na cobrança da dívida restante, se os bens do devedor não chegarem para saldar inteiramente o que a um e outro dever. -/
 def art_351 : Art :=
   { label := "351", num := 351, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO III Do Adimplemento e Extinção das Obrigações", "CAPÍTULO III Do Pagamento com Sub-Rogação"],
@@ -553,6 +757,9 @@ def art_351 : Art :=
       words := "O credor originário, só em parte reembolsado, terá preferência ao sub-rogado, na cobrança da dívida restante, se os bens do devedor não chegarem para saldar inteiramente o que a um e outro dever.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO III Do Adimplemento e Extinção das Obrigações › CAPÍTULO IV Da Imputação do Pagamento
+
+Art. 352. A pessoa obrigada por dois ou mais débitos da mesma natureza, a um só credor, tem o direito de indicar a qual deles oferece pagamento, se todos forem líquidos e vencidos. -/
 def art_352 : Art :=
   { label := "352", num := 352, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO III Do Adimplemento e Extinção das Obrigações", "CAPÍTULO IV Da Imputação do Pagamento"],
@@ -562,6 +769,9 @@ def art_352 : Art :=
       words := "A pessoa obrigada por dois ou mais débitos da mesma natureza, a um só credor, tem o direito de indicar a qual deles oferece pagamento, se todos forem líquidos e vencidos.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO III Do Adimplemento e Extinção das Obrigações › CAPÍTULO IV Da Imputação do Pagamento
+
+Art. 353. Não tendo o devedor declarado em qual das dívidas líquidas e vencidas quer imputar o pagamento, se aceitar a quitação de uma delas, não terá direito a reclamar contra a imputação feita pelo credor, salvo provando haver ele cometido violência ou dolo. -/
 def art_353 : Art :=
   { label := "353", num := 353, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO III Do Adimplemento e Extinção das Obrigações", "CAPÍTULO IV Da Imputação do Pagamento"],
@@ -571,6 +781,9 @@ def art_353 : Art :=
       words := "Não tendo o devedor declarado em qual das dívidas líquidas e vencidas quer imputar o pagamento, se aceitar a quitação de uma delas, não terá direito a reclamar contra a imputação feita pelo credor, salvo provando haver ele cometido violência ou dolo.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO III Do Adimplemento e Extinção das Obrigações › CAPÍTULO IV Da Imputação do Pagamento
+
+Art. 354. Havendo capital e juros, o pagamento imputar-se-á primeiro nos juros vencidos, e depois no capital, salvo estipulação em contrário, ou se o credor passar a quitação por conta do capital. -/
 def art_354 : Art :=
   { label := "354", num := 354, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO III Do Adimplemento e Extinção das Obrigações", "CAPÍTULO IV Da Imputação do Pagamento"],
@@ -580,6 +793,9 @@ def art_354 : Art :=
       words := "Havendo capital e juros, o pagamento imputar-se-á primeiro nos juros vencidos, e depois no capital, salvo estipulação em contrário, ou se o credor passar a quitação por conta do capital.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO III Do Adimplemento e Extinção das Obrigações › CAPÍTULO IV Da Imputação do Pagamento
+
+Art. 355. Se o devedor não fizer a indicação do art. 352, e a quitação for omissa quanto à imputação, esta se fará nas dívidas líquidas e vencidas em primeiro lugar. Se as dívidas forem todas líquidas e vencidas ao mesmo tempo, a imputação far-se-á na mais onerosa. -/
 def art_355 : Art :=
   { label := "355", num := 355, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO III Do Adimplemento e Extinção das Obrigações", "CAPÍTULO IV Da Imputação do Pagamento"],
@@ -589,6 +805,9 @@ def art_355 : Art :=
       words := "Se o devedor não fizer a indicação do art. 352, e a quitação for omissa quanto à imputação, esta se fará nas dívidas líquidas e vencidas em primeiro lugar. Se as dívidas forem todas líquidas e vencidas ao mesmo tempo, a imputação far-se-á na mais onerosa.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO III Do Adimplemento e Extinção das Obrigações › CAPÍTULO V Da Dação em Pagamento
+
+Art. 356. O credor pode consentir em receber prestação diversa da que lhe é devida. -/
 def art_356 : Art :=
   { label := "356", num := 356, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO III Do Adimplemento e Extinção das Obrigações", "CAPÍTULO V Da Dação em Pagamento"],
@@ -598,6 +817,9 @@ def art_356 : Art :=
       words := "O credor pode consentir em receber prestação diversa da que lhe é devida.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO III Do Adimplemento e Extinção das Obrigações › CAPÍTULO V Da Dação em Pagamento
+
+Art. 357. Determinado o preço da coisa dada em pagamento, as relações entre as partes regular-se-ão pelas normas do contrato de compra e venda. -/
 def art_357 : Art :=
   { label := "357", num := 357, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO III Do Adimplemento e Extinção das Obrigações", "CAPÍTULO V Da Dação em Pagamento"],
@@ -607,6 +829,9 @@ def art_357 : Art :=
       words := "Determinado o preço da coisa dada em pagamento, as relações entre as partes regular-se-ão pelas normas do contrato de compra e venda.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO III Do Adimplemento e Extinção das Obrigações › CAPÍTULO V Da Dação em Pagamento
+
+Art. 358. Se for título de crédito a coisa dada em pagamento, a transferência importará em cessão. -/
 def art_358 : Art :=
   { label := "358", num := 358, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO III Do Adimplemento e Extinção das Obrigações", "CAPÍTULO V Da Dação em Pagamento"],
@@ -616,6 +841,9 @@ def art_358 : Art :=
       words := "Se for título de crédito a coisa dada em pagamento, a transferência importará em cessão.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO III Do Adimplemento e Extinção das Obrigações › CAPÍTULO V Da Dação em Pagamento
+
+Art. 359. Se o credor for evicto da coisa recebida em pagamento, restabelecer-se-á a obrigação primitiva, ficando sem efeito a quitação dada, ressalvados os direitos de terceiros. -/
 def art_359 : Art :=
   { label := "359", num := 359, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO III Do Adimplemento e Extinção das Obrigações", "CAPÍTULO V Da Dação em Pagamento"],
@@ -625,6 +853,15 @@ def art_359 : Art :=
       words := "Se o credor for evicto da coisa recebida em pagamento, restabelecer-se-á a obrigação primitiva, ficando sem efeito a quitação dada, ressalvados os direitos de terceiros.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO III Do Adimplemento e Extinção das Obrigações › CAPÍTULO VI DA NOVAÇÃO
+
+Art. 360. Dá-se a novação:
+
+I - quando o devedor contrai com o credor nova dívida para extinguir e substituir a anterior;
+
+II - quando novo devedor sucede ao antigo, ficando este quite com o credor;
+
+III - quando, em virtude de obrigação nova, outro credor é substituído ao antigo, ficando o devedor quite com este. -/
 def art_360 : Art :=
   { label := "360", num := 360, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO III Do Adimplemento e Extinção das Obrigações", "CAPÍTULO VI DA NOVAÇÃO"],
@@ -643,6 +880,9 @@ def art_360 : Art :=
       words := "quando, em virtude de obrigação nova, outro credor é substituído ao antigo, ficando o devedor quite com este.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO III Do Adimplemento e Extinção das Obrigações › CAPÍTULO VI DA NOVAÇÃO
+
+Art. 361. Não havendo ânimo de novar, expresso ou tácito mas inequívoco, a segunda obrigação confirma simplesmente a primeira. -/
 def art_361 : Art :=
   { label := "361", num := 361, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO III Do Adimplemento e Extinção das Obrigações", "CAPÍTULO VI DA NOVAÇÃO"],
@@ -652,6 +892,9 @@ def art_361 : Art :=
       words := "Não havendo ânimo de novar, expresso ou tácito mas inequívoco, a segunda obrigação confirma simplesmente a primeira.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO III Do Adimplemento e Extinção das Obrigações › CAPÍTULO VI DA NOVAÇÃO
+
+Art. 362. A novação por substituição do devedor pode ser efetuada independentemente de consentimento deste. -/
 def art_362 : Art :=
   { label := "362", num := 362, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO III Do Adimplemento e Extinção das Obrigações", "CAPÍTULO VI DA NOVAÇÃO"],
@@ -661,6 +904,9 @@ def art_362 : Art :=
       words := "A novação por substituição do devedor pode ser efetuada independentemente de consentimento deste.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO III Do Adimplemento e Extinção das Obrigações › CAPÍTULO VI DA NOVAÇÃO
+
+Art. 363. Se o novo devedor for insolvente, não tem o credor, que o aceitou, ação regressiva contra o primeiro, salvo se este obteve por má-fé a substituição. -/
 def art_363 : Art :=
   { label := "363", num := 363, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO III Do Adimplemento e Extinção das Obrigações", "CAPÍTULO VI DA NOVAÇÃO"],
@@ -670,6 +916,9 @@ def art_363 : Art :=
       words := "Se o novo devedor for insolvente, não tem o credor, que o aceitou, ação regressiva contra o primeiro, salvo se este obteve por má-fé a substituição.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO III Do Adimplemento e Extinção das Obrigações › CAPÍTULO VI DA NOVAÇÃO
+
+Art. 364. A novação extingue os acessórios e garantias da dívida, sempre que não houver estipulação em contrário. Não aproveitará, contudo, ao credor ressalvar o penhor, a hipoteca ou a anticrese, se os bens dados em garantia pertencerem a terceiro que não foi parte na novação. -/
 def art_364 : Art :=
   { label := "364", num := 364, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO III Do Adimplemento e Extinção das Obrigações", "CAPÍTULO VI DA NOVAÇÃO"],
@@ -679,6 +928,9 @@ def art_364 : Art :=
       words := "A novação extingue os acessórios e garantias da dívida, sempre que não houver estipulação em contrário. Não aproveitará, contudo, ao credor ressalvar o penhor, a hipoteca ou a anticrese, se os bens dados em garantia pertencerem a terceiro que não foi parte na novação.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO III Do Adimplemento e Extinção das Obrigações › CAPÍTULO VI DA NOVAÇÃO
+
+Art. 365. Operada a novação entre o credor e um dos devedores solidários, somente sobre os bens do que contrair a nova obrigação subsistem as preferências e garantias do crédito novado. Os outros devedores solidários ficam por esse fato exonerados. -/
 def art_365 : Art :=
   { label := "365", num := 365, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO III Do Adimplemento e Extinção das Obrigações", "CAPÍTULO VI DA NOVAÇÃO"],
@@ -688,6 +940,9 @@ def art_365 : Art :=
       words := "Operada a novação entre o credor e um dos devedores solidários, somente sobre os bens do que contrair a nova obrigação subsistem as preferências e garantias do crédito novado. Os outros devedores solidários ficam por esse fato exonerados.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO III Do Adimplemento e Extinção das Obrigações › CAPÍTULO VI DA NOVAÇÃO
+
+Art. 366. Importa exoneração do fiador a novação feita sem seu consenso com o devedor principal. -/
 def art_366 : Art :=
   { label := "366", num := 366, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO III Do Adimplemento e Extinção das Obrigações", "CAPÍTULO VI DA NOVAÇÃO"],
@@ -697,6 +952,9 @@ def art_366 : Art :=
       words := "Importa exoneração do fiador a novação feita sem seu consenso com o devedor principal.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO III Do Adimplemento e Extinção das Obrigações › CAPÍTULO VI DA NOVAÇÃO
+
+Art. 367. Salvo as obrigações simplesmente anuláveis, não podem ser objeto de novação obrigações nulas ou extintas. -/
 def art_367 : Art :=
   { label := "367", num := 367, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO III Do Adimplemento e Extinção das Obrigações", "CAPÍTULO VI DA NOVAÇÃO"],
@@ -706,6 +964,9 @@ def art_367 : Art :=
       words := "Salvo as obrigações simplesmente anuláveis, não podem ser objeto de novação obrigações nulas ou extintas.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO III Do Adimplemento e Extinção das Obrigações › CAPÍTULO VII Da Compensação
+
+Art. 368. Se duas pessoas forem ao mesmo tempo credor e devedor uma da outra, as duas obrigações extinguem-se, até onde se compensarem. -/
 def art_368 : Art :=
   { label := "368", num := 368, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO III Do Adimplemento e Extinção das Obrigações", "CAPÍTULO VII Da Compensação"],
@@ -715,6 +976,9 @@ def art_368 : Art :=
       words := "Se duas pessoas forem ao mesmo tempo credor e devedor uma da outra, as duas obrigações extinguem-se, até onde se compensarem.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO III Do Adimplemento e Extinção das Obrigações › CAPÍTULO VII Da Compensação
+
+Art. 369. A compensação efetua-se entre dívidas líquidas, vencidas e de coisas fungíveis. -/
 def art_369 : Art :=
   { label := "369", num := 369, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO III Do Adimplemento e Extinção das Obrigações", "CAPÍTULO VII Da Compensação"],
@@ -724,6 +988,9 @@ def art_369 : Art :=
       words := "A compensação efetua-se entre dívidas líquidas, vencidas e de coisas fungíveis.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO III Do Adimplemento e Extinção das Obrigações › CAPÍTULO VII Da Compensação
+
+Art. 370. Embora sejam do mesmo gênero as coisas fungíveis, objeto das duas prestações, não se compensarão, verificando-se que diferem na qualidade, quando especificada no contrato. -/
 def art_370 : Art :=
   { label := "370", num := 370, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO III Do Adimplemento e Extinção das Obrigações", "CAPÍTULO VII Da Compensação"],
@@ -733,6 +1000,9 @@ def art_370 : Art :=
       words := "Embora sejam do mesmo gênero as coisas fungíveis, objeto das duas prestações, não se compensarão, verificando-se que diferem na qualidade, quando especificada no contrato.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO III Do Adimplemento e Extinção das Obrigações › CAPÍTULO VII Da Compensação
+
+Art. 371. O devedor somente pode compensar com o credor o que este lhe dever; mas o fiador pode compensar sua dívida com a de seu credor ao afiançado. -/
 def art_371 : Art :=
   { label := "371", num := 371, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO III Do Adimplemento e Extinção das Obrigações", "CAPÍTULO VII Da Compensação"],
@@ -742,6 +1012,9 @@ def art_371 : Art :=
       words := "O devedor somente pode compensar com o credor o que este lhe dever; mas o fiador pode compensar sua dívida com a de seu credor ao afiançado.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO III Do Adimplemento e Extinção das Obrigações › CAPÍTULO VII Da Compensação
+
+Art. 372. Os prazos de favor, embora consagrados pelo uso geral, não obstam a compensação. -/
 def art_372 : Art :=
   { label := "372", num := 372, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO III Do Adimplemento e Extinção das Obrigações", "CAPÍTULO VII Da Compensação"],
@@ -751,6 +1024,15 @@ def art_372 : Art :=
       words := "Os prazos de favor, embora consagrados pelo uso geral, não obstam a compensação.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO III Do Adimplemento e Extinção das Obrigações › CAPÍTULO VII Da Compensação
+
+Art. 373. A diferença de causa nas dívidas não impede a compensação, exceto:
+
+I - se provier de esbulho, furto ou roubo;
+
+II - se uma se originar de comodato, depósito ou alimentos;
+
+III - se uma for de coisa não suscetível de penhora. -/
 def art_373 : Art :=
   { label := "373", num := 373, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO III Do Adimplemento e Extinção das Obrigações", "CAPÍTULO VII Da Compensação"],
@@ -769,6 +1051,9 @@ def art_373 : Art :=
       words := "se uma for de coisa não suscetível de penhora.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO III Do Adimplemento e Extinção das Obrigações › CAPÍTULO VII Da Compensação
+
+Art. 374. (Revogado) -/
 def art_374 : Art :=
   { label := "374", num := 374, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO III Do Adimplemento e Extinção das Obrigações", "CAPÍTULO VII Da Compensação"],
@@ -778,6 +1063,9 @@ def art_374 : Art :=
       words := "",
       notes := ["Revogado pela Lei nº 10.677, de 22.5.2003"] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO III Do Adimplemento e Extinção das Obrigações › CAPÍTULO VII Da Compensação
+
+Art. 375. Não haverá compensação quando as partes, por mútuo acordo, a excluírem, ou no caso de renúncia prévia de uma delas. -/
 def art_375 : Art :=
   { label := "375", num := 375, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO III Do Adimplemento e Extinção das Obrigações", "CAPÍTULO VII Da Compensação"],
@@ -787,6 +1075,9 @@ def art_375 : Art :=
       words := "Não haverá compensação quando as partes, por mútuo acordo, a excluírem, ou no caso de renúncia prévia de uma delas.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO III Do Adimplemento e Extinção das Obrigações › CAPÍTULO VII Da Compensação
+
+Art. 376. Obrigando-se por terceiro uma pessoa, não pode compensar essa dívida com a que o credor dele lhe dever. -/
 def art_376 : Art :=
   { label := "376", num := 376, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO III Do Adimplemento e Extinção das Obrigações", "CAPÍTULO VII Da Compensação"],
@@ -796,6 +1087,9 @@ def art_376 : Art :=
       words := "Obrigando-se por terceiro uma pessoa, não pode compensar essa dívida com a que o credor dele lhe dever.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO III Do Adimplemento e Extinção das Obrigações › CAPÍTULO VII Da Compensação
+
+Art. 377. O devedor que, notificado, nada opõe à cessão que o credor faz a terceiros dos seus direitos, não pode opor ao cessionário a compensação, que antes da cessão teria podido opor ao cedente. Se, porém, a cessão lhe não tiver sido notificada, poderá opor ao cessionário compensação do crédito que antes tinha contra o cedente. -/
 def art_377 : Art :=
   { label := "377", num := 377, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO III Do Adimplemento e Extinção das Obrigações", "CAPÍTULO VII Da Compensação"],
@@ -805,6 +1099,9 @@ def art_377 : Art :=
       words := "O devedor que, notificado, nada opõe à cessão que o credor faz a terceiros dos seus direitos, não pode opor ao cessionário a compensação, que antes da cessão teria podido opor ao cedente. Se, porém, a cessão lhe não tiver sido notificada, poderá opor ao cessionário compensação do crédito que antes tinha contra o cedente.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO III Do Adimplemento e Extinção das Obrigações › CAPÍTULO VII Da Compensação
+
+Art. 378. Quando as duas dívidas não são pagáveis no mesmo lugar, não se podem compensar sem dedução das despesas necessárias à operação. -/
 def art_378 : Art :=
   { label := "378", num := 378, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO III Do Adimplemento e Extinção das Obrigações", "CAPÍTULO VII Da Compensação"],
@@ -814,6 +1111,9 @@ def art_378 : Art :=
       words := "Quando as duas dívidas não são pagáveis no mesmo lugar, não se podem compensar sem dedução das despesas necessárias à operação.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO III Do Adimplemento e Extinção das Obrigações › CAPÍTULO VII Da Compensação
+
+Art. 379. Sendo a mesma pessoa obrigada por várias dívidas compensáveis, serão observadas, no compensá-las, as regras estabelecidas quanto à imputação do pagamento. -/
 def art_379 : Art :=
   { label := "379", num := 379, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO III Do Adimplemento e Extinção das Obrigações", "CAPÍTULO VII Da Compensação"],
@@ -823,6 +1123,9 @@ def art_379 : Art :=
       words := "Sendo a mesma pessoa obrigada por várias dívidas compensáveis, serão observadas, no compensá-las, as regras estabelecidas quanto à imputação do pagamento.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO III Do Adimplemento e Extinção das Obrigações › CAPÍTULO VII Da Compensação
+
+Art. 380. Não se admite a compensação em prejuízo de direito de terceiro. O devedor que se torne credor do seu credor, depois de penhorado o crédito deste, não pode opor ao exeqüente a compensação, de que contra o próprio credor disporia. -/
 def art_380 : Art :=
   { label := "380", num := 380, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO III Do Adimplemento e Extinção das Obrigações", "CAPÍTULO VII Da Compensação"],
@@ -832,6 +1135,9 @@ def art_380 : Art :=
       words := "Não se admite a compensação em prejuízo de direito de terceiro. O devedor que se torne credor do seu credor, depois de penhorado o crédito deste, não pode opor ao exeqüente a compensação, de que contra o próprio credor disporia.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO III Do Adimplemento e Extinção das Obrigações › CAPÍTULO VIII Da Confusão
+
+Art. 381. Extingue-se a obrigação, desde que na mesma pessoa se confundam as qualidades de credor e devedor. -/
 def art_381 : Art :=
   { label := "381", num := 381, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO III Do Adimplemento e Extinção das Obrigações", "CAPÍTULO VIII Da Confusão"],
@@ -841,6 +1147,9 @@ def art_381 : Art :=
       words := "Extingue-se a obrigação, desde que na mesma pessoa se confundam as qualidades de credor e devedor.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO III Do Adimplemento e Extinção das Obrigações › CAPÍTULO VIII Da Confusão
+
+Art. 382. A confusão pode verificar-se a respeito de toda a dívida, ou só de parte dela. -/
 def art_382 : Art :=
   { label := "382", num := 382, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO III Do Adimplemento e Extinção das Obrigações", "CAPÍTULO VIII Da Confusão"],
@@ -850,6 +1159,9 @@ def art_382 : Art :=
       words := "A confusão pode verificar-se a respeito de toda a dívida, ou só de parte dela.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO III Do Adimplemento e Extinção das Obrigações › CAPÍTULO VIII Da Confusão
+
+Art. 383. A confusão operada na pessoa do credor ou devedor solidário só extingue a obrigação até a concorrência da respectiva parte no crédito, ou na dívida, subsistindo quanto ao mais a solidariedade. -/
 def art_383 : Art :=
   { label := "383", num := 383, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO III Do Adimplemento e Extinção das Obrigações", "CAPÍTULO VIII Da Confusão"],
@@ -859,6 +1171,9 @@ def art_383 : Art :=
       words := "A confusão operada na pessoa do credor ou devedor solidário só extingue a obrigação até a concorrência da respectiva parte no crédito, ou na dívida, subsistindo quanto ao mais a solidariedade.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO III Do Adimplemento e Extinção das Obrigações › CAPÍTULO VIII Da Confusão
+
+Art. 384. Cessando a confusão, para logo se restabelece, com todos os seus acessórios, a obrigação anterior. -/
 def art_384 : Art :=
   { label := "384", num := 384, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO III Do Adimplemento e Extinção das Obrigações", "CAPÍTULO VIII Da Confusão"],
@@ -868,6 +1183,9 @@ def art_384 : Art :=
       words := "Cessando a confusão, para logo se restabelece, com todos os seus acessórios, a obrigação anterior.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO III Do Adimplemento e Extinção das Obrigações › CAPÍTULO IX Da Remissão das Dívidas
+
+Art. 385. A remissão da dívida, aceita pelo devedor, extingue a obrigação, mas sem prejuízo de terceiro. -/
 def art_385 : Art :=
   { label := "385", num := 385, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO III Do Adimplemento e Extinção das Obrigações", "CAPÍTULO IX Da Remissão das Dívidas"],
@@ -877,6 +1195,9 @@ def art_385 : Art :=
       words := "A remissão da dívida, aceita pelo devedor, extingue a obrigação, mas sem prejuízo de terceiro.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO III Do Adimplemento e Extinção das Obrigações › CAPÍTULO IX Da Remissão das Dívidas
+
+Art. 386. A devolução voluntária do título da obrigação, quando por escrito particular, prova desoneração do devedor e seus co-obrigados, se o credor for capaz de alienar, e o devedor capaz de adquirir. -/
 def art_386 : Art :=
   { label := "386", num := 386, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO III Do Adimplemento e Extinção das Obrigações", "CAPÍTULO IX Da Remissão das Dívidas"],
@@ -886,6 +1207,9 @@ def art_386 : Art :=
       words := "A devolução voluntária do título da obrigação, quando por escrito particular, prova desoneração do devedor e seus co-obrigados, se o credor for capaz de alienar, e o devedor capaz de adquirir.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO III Do Adimplemento e Extinção das Obrigações › CAPÍTULO IX Da Remissão das Dívidas
+
+Art. 387. A restituição voluntária do objeto empenhado prova a renúncia do credor à garantia real, não a extinção da dívida. -/
 def art_387 : Art :=
   { label := "387", num := 387, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO III Do Adimplemento e Extinção das Obrigações", "CAPÍTULO IX Da Remissão das Dívidas"],
@@ -895,6 +1219,9 @@ def art_387 : Art :=
       words := "A restituição voluntária do objeto empenhado prova a renúncia do credor à garantia real, não a extinção da dívida.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO III Do Adimplemento e Extinção das Obrigações › CAPÍTULO IX Da Remissão das Dívidas
+
+Art. 388. A remissão concedida a um dos co-devedores extingue a dívida na parte a ele correspondente; de modo que, ainda reservando o credor a solidariedade contra os outros, já lhes não pode cobrar o débito sem dedução da parte remitida. -/
 def art_388 : Art :=
   { label := "388", num := 388, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO III Do Adimplemento e Extinção das Obrigações", "CAPÍTULO IX Da Remissão das Dívidas"],
@@ -904,6 +1231,11 @@ def art_388 : Art :=
       words := "A remissão concedida a um dos co-devedores extingue a dívida na parte a ele correspondente; de modo que, ainda reservando o credor a solidariedade contra os outros, já lhes não pode cobrar o débito sem dedução da parte remitida.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO IV Do Inadimplemento das Obrigações › CAPÍTULO I Disposições Gerais
+
+Art. 389. Não cumprida a obrigação, responde o devedor por perdas e danos, mais juros, atualização monetária e honorários de advogado.
+
+Parágrafo único Na hipótese de o índice de atualização monetária não ter sido convencionado ou não estar previsto em lei específica, será aplicada a variação do Índice Nacional de Preços ao Consumidor Amplo (IPCA), apurado e divulgado pela Fundação Instituto Brasileiro de Geografia e Estatística (IBGE), ou do índice que vier a substituí-lo. -/
 def art_389 : Art :=
   { label := "389", num := 389, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO IV Do Inadimplemento das Obrigações", "CAPÍTULO I Disposições Gerais"],
@@ -916,6 +1248,9 @@ def art_389 : Art :=
       words := "Na hipótese de o índice de atualização monetária não ter sido convencionado ou não estar previsto em lei específica, será aplicada a variação do Índice Nacional de Preços ao Consumidor Amplo (IPCA), apurado e divulgado pela Fundação Instituto Brasileiro de Geografia e Estatística (IBGE), ou do índice que vier a substituí-lo.",
       notes := ["Incluído pela Lei nº 14.905, de 2024", "Produção de efeitos"] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO IV Do Inadimplemento das Obrigações › CAPÍTULO I Disposições Gerais
+
+Art. 390. Nas obrigações negativas o devedor é havido por inadimplente desde o dia em que executou o ato de que se devia abster. -/
 def art_390 : Art :=
   { label := "390", num := 390, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO IV Do Inadimplemento das Obrigações", "CAPÍTULO I Disposições Gerais"],
@@ -925,6 +1260,9 @@ def art_390 : Art :=
       words := "Nas obrigações negativas o devedor é havido por inadimplente desde o dia em que executou o ato de que se devia abster.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO IV Do Inadimplemento das Obrigações › CAPÍTULO I Disposições Gerais
+
+Art. 391. Pelo inadimplemento das obrigações respondem todos os bens do devedor. -/
 def art_391 : Art :=
   { label := "391", num := 391, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO IV Do Inadimplemento das Obrigações", "CAPÍTULO I Disposições Gerais"],
@@ -934,6 +1272,9 @@ def art_391 : Art :=
       words := "Pelo inadimplemento das obrigações respondem todos os bens do devedor.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO IV Do Inadimplemento das Obrigações › CAPÍTULO I Disposições Gerais
+
+Art. 392. Nos contratos benéficos, responde por simples culpa o contratante, a quem o contrato aproveite, e por dolo aquele a quem não favoreça. Nos contratos onerosos, responde cada uma das partes por culpa, salvo as exceções previstas em lei. -/
 def art_392 : Art :=
   { label := "392", num := 392, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO IV Do Inadimplemento das Obrigações", "CAPÍTULO I Disposições Gerais"],
@@ -943,6 +1284,11 @@ def art_392 : Art :=
       words := "Nos contratos benéficos, responde por simples culpa o contratante, a quem o contrato aproveite, e por dolo aquele a quem não favoreça. Nos contratos onerosos, responde cada uma das partes por culpa, salvo as exceções previstas em lei.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO IV Do Inadimplemento das Obrigações › CAPÍTULO I Disposições Gerais
+
+Art. 393. O devedor não responde pelos prejuízos resultantes de caso fortuito ou força maior, se expressamente não se houver por eles responsabilizado.
+
+Parágrafo único O caso fortuito ou de força maior verifica-se no fato necessário, cujos efeitos não era possível evitar ou impedir. -/
 def art_393 : Art :=
   { label := "393", num := 393, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO IV Do Inadimplemento das Obrigações", "CAPÍTULO I Disposições Gerais"],
@@ -955,6 +1301,9 @@ def art_393 : Art :=
       words := "O caso fortuito ou de força maior verifica-se no fato necessário, cujos efeitos não era possível evitar ou impedir.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO IV Do Inadimplemento das Obrigações › CAPÍTULO II Da Mora
+
+Art. 394. Considera-se em mora o devedor que não efetuar o pagamento e o credor que não quiser recebê-lo no tempo, lugar e forma que a lei ou a convenção estabelecer. -/
 def art_394 : Art :=
   { label := "394", num := 394, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO IV Do Inadimplemento das Obrigações", "CAPÍTULO II Da Mora"],
@@ -964,6 +1313,11 @@ def art_394 : Art :=
       words := "Considera-se em mora o devedor que não efetuar o pagamento e o credor que não quiser recebê-lo no tempo, lugar e forma que a lei ou a convenção estabelecer.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO IV Do Inadimplemento das Obrigações › CAPÍTULO II Da Mora
+
+Art. 395. Responde o devedor pelos prejuízos a que sua mora der causa, mais juros, atualização dos valores monetários e honorários de advogado.
+
+Parágrafo único Se a prestação, devido à mora, se tornar inútil ao credor, este poderá enjeitá-la, e exigir a satisfação das perdas e danos. -/
 def art_395 : Art :=
   { label := "395", num := 395, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO IV Do Inadimplemento das Obrigações", "CAPÍTULO II Da Mora"],
@@ -976,6 +1330,9 @@ def art_395 : Art :=
       words := "Se a prestação, devido à mora, se tornar inútil ao credor, este poderá enjeitá-la, e exigir a satisfação das perdas e danos.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO IV Do Inadimplemento das Obrigações › CAPÍTULO II Da Mora
+
+Art. 396. Não havendo fato ou omissão imputável ao devedor, não incorre este em mora. -/
 def art_396 : Art :=
   { label := "396", num := 396, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO IV Do Inadimplemento das Obrigações", "CAPÍTULO II Da Mora"],
@@ -985,6 +1342,11 @@ def art_396 : Art :=
       words := "Não havendo fato ou omissão imputável ao devedor, não incorre este em mora.",
       notes := [] }] }
 
+/-- PARTE ESPECIAL › LIVRO I DO DIREITO DAS OBRIGAÇÕES › TÍTULO IV Do Inadimplemento das Obrigações › CAPÍTULO II Da Mora
+
+Art. 397. O inadimplemento da obrigação, positiva e líquida, no seu termo, constitui de pleno direito em mora o devedor.
+
+Parágrafo único Não havendo termo, a mora se constitui mediante interpelação judicial ou extrajudicial. -/
 def art_397 : Art :=
   { label := "397", num := 397, suffix := "", ordinal := false, artDot := true,
     ctx := ["PARTE ESPECIAL", "LIVRO I DO DIREITO DAS OBRIGAÇÕES", "TÍTULO IV Do Inadimplemento das Obrigações", "CAPÍTULO II Da Mora"],

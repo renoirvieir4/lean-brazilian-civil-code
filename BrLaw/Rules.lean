@@ -10,3 +10,11 @@ import BrLaw.Rules.B08
 import BrLaw.Rules.B09
 import BrLaw.Rules.B10
 import BrLaw.Rules.B11
+
+namespace BrLaw.Rules
+open BrLaw
+
+/-- Every item of the rules layer, in the Code's order. -/
+def allItems : List Item := B01.items ++ B02.items ++ B03.items ++ B04.items ++ B05.items ++ B06.items ++ B07.items ++ B08.items ++ B09.items ++ B10.items ++ B11.items
+
+end BrLaw.Rules

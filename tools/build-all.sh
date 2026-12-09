@@ -12,7 +12,19 @@ python3 -I tools/harvest_faults.py
 python3 -I tools/faults_gen.py
 python3 -I tools/verify_faults.py | grep "units checked"
 python3 -I tools/rules_gen.py
+# PL nº 4/2025: the filed bill (linted in Lean) and the avulso (linted to compare)
+python3 -I tools/bill_parse.py filed
+python3 -I tools/bill_parse.py avulso
+python3 -I tools/bill_lint.py filed > /dev/null
+python3 -I tools/bill_lint.py avulso > /dev/null
+python3 -I tools/bill_verify.py | head -1
+python3 -I tools/bill_faults.py
+python3 -I tools/bill_gen.py
+# the text index and the search page
+python3 -I tools/index.py
+# proofs
 lake build BrLaw 2>&1 | grep -v '^trace' | tail -3
 python3 -I tools/no_sorry.py
 lake env lean tools/axioms.lean
+python3 -I tools/results.py > /dev/null
 echo "BUILD-ALL DONE"

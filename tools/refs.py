@@ -400,7 +400,17 @@ def find_refs(cc):
 
 def main():
     cc = json.loads(CC.read_text(encoding="utf-8"))
-    refs = find_refs(cc)
+    refs = finalize(find_refs(cc), cc)
+    OUT.write_text(json.dumps(refs, ensure_ascii=False, indent=1), encoding="utf-8")
+    internal = [r for r in refs if r["form"] != "external"]
+    print(f"citations {len(refs)}  internal {len(internal)}  external {len(refs) - len(internal)}  "
+          f"targets {sum(len(r['targets']) for r in internal)}", file=sys.stderr)
+
+
+def finalize(refs, cc, strict=True):
+    """Resolve the incisos cited with no container to the unit that has them, and apply the corrections of the second
+    reading (data/refs-overrides.json). With `strict` off (another text, such as the Code as a bill would amend it), a
+    correction whose citation is not there is skipped instead of stopping the run."""
     by_label = {a["label"]: a for a in cc["articles"]}
     for r in refs:
         for t in r["targets"]:
@@ -416,7 +426,12 @@ def main():
         for o in json.loads(ovf.read_text(encoding="utf-8")):
             tg = [{"art": t["article"], "path": t["path"]} for t in o["targets"]]
             if o.get("add"):
-                w = next(u["words"] for u in by_label[o["siteArticle"]]["units"] if u["path"] == o["sitePath"])
+                site = by_label.get(o["siteArticle"])
+                w = next((u["words"] for u in site["units"] if u["path"] == o["sitePath"]), "") if site else ""
+                if o["citation"] not in w:
+                    if strict:
+                        sys.exit(f"override citation not found: {o}")
+                    continue
                 at = w.find(o["citation"])
                 refs.append({"site": {"art": o["siteArticle"], "path": o["sitePath"]}, "start": at, "end": at + len(o["citation"]),
                              "words": o["citation"], "context": w[max(0, at - 60): at + len(o["citation"]) + 60],
@@ -424,14 +439,13 @@ def main():
                 continue
             hit = [r for r in refs if r["site"] == {"art": o["siteArticle"], "path": o["sitePath"]} and r["words"] == o["citation"]]
             if len(hit) != 1:
-                sys.exit(f"override does not match exactly one citation: {o}")
+                if strict:
+                    sys.exit(f"override does not match exactly one citation: {o}")
+                continue
             hit[0]["targets"] = tg
             hit[0]["readBy"] = o["source"]
             hit[0]["note"] = o["note"]
-    OUT.write_text(json.dumps(refs, ensure_ascii=False, indent=1), encoding="utf-8")
-    internal = [r for r in refs if r["form"] != "external"]
-    print(f"citations {len(refs)}  internal {len(internal)}  external {len(refs) - len(internal)}  "
-          f"targets {sum(len(r['targets']) for r in internal)}", file=sys.stderr)
+    return refs
 
 
 if __name__ == "__main__":
