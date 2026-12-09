@@ -1,0 +1,90 @@
+# Clean build, 2026-12-09T01:32Z, Lean 4.23.0
+✔ [2/51] Built BrLaw.Kernel.Basic (379ms)
+✔ [3/51] Built BrLaw.Code.A02 (662ms)
+✔ [4/51] Built BrLaw.Code.A06 (684ms)
+✔ [5/51] Built BrLaw.Code.A12 (636ms)
+✔ [6/51] Built BrLaw.Code.A15 (690ms)
+✔ [7/51] Built BrLaw.Code.A19 (608ms)
+✔ [8/51] Built BrLaw.Code.A21 (687ms)
+✔ [9/51] Built BrLaw.Kernel.Words (729ms)
+✔ [10/51] Built BrLaw.Code.A01 (771ms)
+✔ [11/51] Built BrLaw.Code.A04 (785ms)
+✔ [12/51] Built BrLaw.Code.A05 (731ms)
+✔ [13/51] Built BrLaw.Code.A07 (739ms)
+✔ [14/51] Built BrLaw.Code.A08 (732ms)
+✔ [15/51] Built BrLaw.Code.A09 (734ms)
+✔ [16/51] Built BrLaw.Code.A10 (719ms)
+✔ [17/51] Built BrLaw.Code.A11 (775ms)
+✔ [18/51] Built BrLaw.Code.A13 (736ms)
+✔ [19/51] Built BrLaw.Code.A16 (799ms)
+✔ [20/51] Built BrLaw.Code.A17 (727ms)
+✔ [21/51] Built BrLaw.Code.A18 (772ms)
+✔ [22/51] Built BrLaw.Code.A20 (740ms)
+✔ [23/51] Built BrLaw.Code.A03 (816ms)
+✔ [24/51] Built BrLaw.Code.A14 (874ms)
+✔ [25/51] Built BrLaw.Kernel.Norm (246ms)
+✔ [26/51] Built BrLaw.Kernel.Numbering (261ms)
+✔ [27/51] Built BrLaw.Kernel.Fault (345ms)
+✔ [28/51] Built BrLaw.Code (1.7s)
+✔ [29/51] Built BrLaw.Logic.Basic (164ms)
+✔ [30/51] Built BrLaw.Logic.Prescription (653ms)
+✔ [31/51] Built BrLaw.Figures (3.2s)
+✔ [32/51] Built BrLaw.Logic.Capacity (3.4s)
+✔ [33/51] Built BrLaw.Logic.Succession (3.8s)
+✔ [34/51] Built BrLaw.Logic.Marriage (4.9s)
+✔ [35/51] Built BrLaw.Rules.B01 (22s)
+✔ [36/51] Built BrLaw.Checks (25s)
+✔ [37/51] Built BrLaw.Rules.B02 (29s)
+✔ [38/51] Built BrLaw.Rules.B03 (32s)
+✔ [39/51] Built BrLaw.Rules.B11 (38s)
+✔ [40/51] Built BrLaw.Rules.B05 (40s)
+✔ [41/51] Built BrLaw.Rules.B06 (42s)
+✔ [42/51] Built BrLaw.Rules.B04 (44s)
+✔ [43/51] Built BrLaw.Rules.B07 (45s)
+✔ [44/51] Built BrLaw.Rules.B08 (47s)
+✔ [45/51] Built BrLaw.Rules.B09 (51s)
+✔ [46/51] Built BrLaw.Rules.B10 (54s)
+✔ [47/51] Built BrLaw.Rules (119ms)
+✔ [48/51] Built BrLaw.Refs (60s)
+✔ [49/51] Built BrLaw.Faults (31s)
+✔ [50/51] Built BrLaw (112ms)
+Build completed successfully (51 jobs).
+wall 94.35 s, max RSS 6655220 KB
+no sorry, admit or native_decide
+'BrLaw.code_length' does not depend on any axioms
+'BrLaw.refs_bad' does not depend on any axioms
+'BrLaw.refs_forms' does not depend on any axioms
+'BrLaw.check_sequence' does not depend on any axioms
+'BrLaw.check_gaps' depends on axioms: [propext]
+'BrLaw.check_dups' does not depend on any axioms
+'BrLaw.check_loneParagraph' does not depend on any axioms
+'BrLaw.figures_agree' depends on axioms: [propext]
+'BrLaw.faults_ok' depends on axioms: [propext]
+'BrLaw.faults_cover_refs' does not depend on any axioms
+'BrLaw.Logic.Capacity.capacity_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BrLaw.Logic.Capacity.sixteen_everywhere' does not depend on any axioms
+'BrLaw.Logic.Marriage.forbidden_yet_unannullable' does not depend on any axioms
+'BrLaw.Logic.Succession.companion_less_than_spouse' depends on axioms: [propext, Quot.sound]
+'BrLaw.Logic.Prescription.paragraph_n_is_n_years' depends on axioms: [propext]
+'BrLaw.Rules.B01.items_ok' does not depend on any axioms
+'BrLaw.Rules.B01.items_cover' does not depend on any axioms
+'BrLaw.Rules.B02.items_ok' does not depend on any axioms
+'BrLaw.Rules.B02.items_cover' does not depend on any axioms
+'BrLaw.Rules.B03.items_ok' does not depend on any axioms
+'BrLaw.Rules.B03.items_cover' does not depend on any axioms
+'BrLaw.Rules.B04.items_ok' does not depend on any axioms
+'BrLaw.Rules.B04.items_cover' does not depend on any axioms
+'BrLaw.Rules.B05.items_ok' does not depend on any axioms
+'BrLaw.Rules.B05.items_cover' does not depend on any axioms
+'BrLaw.Rules.B06.items_ok' does not depend on any axioms
+'BrLaw.Rules.B06.items_cover' does not depend on any axioms
+'BrLaw.Rules.B07.items_ok' does not depend on any axioms
+'BrLaw.Rules.B07.items_cover' does not depend on any axioms
+'BrLaw.Rules.B08.items_ok' does not depend on any axioms
+'BrLaw.Rules.B08.items_cover' does not depend on any axioms
+'BrLaw.Rules.B09.items_ok' does not depend on any axioms
+'BrLaw.Rules.B09.items_cover' does not depend on any axioms
+'BrLaw.Rules.B10.items_ok' does not depend on any axioms
+'BrLaw.Rules.B10.items_cover' does not depend on any axioms
+'BrLaw.Rules.B11.items_ok' does not depend on any axioms
+'BrLaw.Rules.B11.items_cover' does not depend on any axioms

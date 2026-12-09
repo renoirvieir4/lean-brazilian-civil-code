@@ -1,0 +1,15 @@
+import BrLaw.Kernel.Basic
+import BrLaw.Kernel.Words
+import BrLaw.Kernel.Numbering
+import BrLaw.Kernel.Fault
+import BrLaw.Kernel.Norm
+import BrLaw.Code
+import BrLaw.Refs
+import BrLaw.Checks
+import BrLaw.Figures
+import BrLaw.Faults
+import BrLaw.Logic.Capacity
+import BrLaw.Logic.Marriage
+import BrLaw.Logic.Succession
+import BrLaw.Logic.Prescription
+import BrLaw.Rules

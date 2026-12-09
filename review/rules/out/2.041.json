@@ -1,0 +1,35 @@
+{
+  "art": "2.041",
+  "units": [
+    {
+      "path": "",
+      "rules": [
+        {
+          "kind": "other",
+          "who": "sucessões abertas antes da vigência deste Código",
+          "what": "Regra transitória: as disposições deste Código sobre a ordem da vocação hereditária (arts. 1.829 a 1.844) não se aplicam às sucessões abertas antes de sua vigência, que seguem a lei anterior.",
+          "cond": [
+            "sucessão aberta antes da vigência deste Código"
+          ],
+          "exc": [],
+          "when": "",
+          "amt": "",
+          "scope": "",
+          "refs": [
+            {
+              "art": "1.829",
+              "path": ""
+            },
+            {
+              "art": "1.844",
+              "path": ""
+            }
+          ],
+          "quote": "As disposições deste Código relativas à ordem da vocação hereditária (arts. 1.829 a 1.844) não se aplicam à sucessão aberta antes de sua vigência, prevalecendo o disposto na lei anterior."
+        }
+      ],
+      "faults": [],
+      "note": ""
+    }
+  ]
+}

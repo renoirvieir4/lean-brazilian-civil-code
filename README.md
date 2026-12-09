@@ -1,0 +1,375 @@
+# Lean Brazilian Civil Code
+
+**O Código Civil brasileiro em Lean.** The Brazilian Civil Code, Lei nº 10.406, de 10 de janeiro de 2002, written in
+Lean 4, so a proof checker can check what the Code says about itself and find where it fails.
+
+Every article and every unit below it (caput, incisos, alíneas, parágrafo único, parágrafos) is a Lean value: its
+words, the amendment notes the official compilation prints beside it, and whether it is in force, revoked or
+vetoed. Every cross-reference in the words is read and resolved, and the kernel proves exactly which ones point at
+nothing or at law no longer in force. Every unit in force is encoded as typed rules (duties, prohibitions,
+permissions, definitions, invalidities, ...), by one reader and checked by a second. Faults are listed with their
+evidence, and with the law that introduced them where the compilation records it.
+
+*Leia em português: [README.pt-BR.md](README.pt-BR.md).*
+
+## Purpose
+
+Laws are amended for decades by different hands, and their text drifts: a citation is left pointing at a revoked
+article, a word is mistyped and never corrected, a deadline expires but is still worded as live, an institution is
+abolished but still named. Lawyers find these one at a time. This project makes the Civil Code checkable as a whole:
+the text becomes data a proof checker reads, the checks that can be proved are proved, and the rest is read
+carefully, twice, and recorded with its evidence. The aims are
+
+- **a list of the Code's faults**, each with the words, the evidence and, where the record shows it, the law that
+  introduced it: material for whoever drafts the next amendment, or the reform of the Code now in Congress;
+- **a machine-readable Civil Code**: every unit, its words, its amendment history and its status, plus a typed rule
+  for every provision in force, which other tools (search, comparison of versions, legal AI evaluation) can build on;
+- **a method that can be repeated** on a new version of the Code, or on another Brazilian code, by running the same
+  tools.
+
+## The two projects this follows
+
+- **Lexifina, United States.** [Formally detecting logical errors in US law](https://lexifina.com/blog/logical-errors-in-us-law)
+  and [lexifina/lean-us-law](https://github.com/lexifina/lean-us-law) put the US Constitution, the US Code and the
+  Code of Federal Regulations in Lean: about 300,000 sections, every cross-reference with a theorem that it names a
+  provision that exists and is in force, every section's words as typed rules (duties, permissions, definitions,
+  penalties), and a list of the logical errors found, each proved or confirmed by a second reading. It also linted a
+  bill before Congress (H.R. 930) by applying its amendments in Lean. This project takes from it the kernel design
+  (places with positions, references proved sound, faults with evidence, families of fault kinds) and the rule of
+  two readings for anything not proved.
+- **Canada.** [richardsondx/lean-canadian-law](https://github.com/richardsondx/lean-canadian-law) did the same for
+  every consolidated Canadian federal Act and regulation, in English and in French, from the Justice Canada XML: the
+  structure, kernel-proved reference checks per instrument with exact fault lists, executable checks for duplicates
+  and English/French divergence, a measured finder for plain-text citations, and a pilot of the rules layer on two
+  Acts. This project takes from it the exact-fault-list theorems, the position form of the checks, the measured
+  precision of every program that reads text, and the habit of stating every limit.
+
+This repo is independent work from the Brazilian official source. Unlike those two, it covers one code rather than a
+whole body of federal law, and so it goes further on that code: the rules layer covers every unit in force (the
+Canadian build piloted 63 rules), a drafting-rules layer checks the Code against the law on how laws are written (LC
+95/1998), figures written in words are read by the kernel, a small semantic layer proves how some provisions fit
+together, and the amendment notes give each fault its origin.
+
+## How to use it
+
+**Read the results.** No tools needed:
+
+- [results/faults.csv](results/faults.csv): the 43 faults (also [faults.json](results/faults.json)), with words,
+  evidence, origin and a note;
+- [results/rules.jsonl](results/rules.jsonl): the 4,189 typed rules, one JSON object per line (`art`, `path`, `kind`,
+  `who`, `what`, `cond`, `exc`, `when`, `amt`, `scope`, `refs`, `quote`);
+- [data/cc.json](data/cc.json): the whole Code as structured data (articles, units, words, notes, status);
+- [data/refs.json](data/refs.json): every citation, its words and the units it resolves to;
+- [results/counts.json](results/counts.json): every number in this README.
+
+For example, every rule of art. 1.829 with `jq`, or every prohibition in the family law book with Python:
+
+```sh
+jq -c 'select(.art == "1.829") | {path, kind, what}' results/rules.jsonl
+python3 -c "import json; [print(r['art'], r['path'], r['what']) for r in map(json.loads, open('results/rules.jsonl'))
+  if r['kind'] == 'prohibition' and 1511 <= int(r['art'].split('-')[0].replace('.', '')) <= 1783]"
+```
+
+**Use it in Lean.** Build once (`lake build BrLaw`, about a minute and a half), then import it:
+
+```lean
+import BrLaw
+open BrLaw
+
+#eval Logic.wordsAt "1.829" "I"                    -- the words of art. 1.829, I
+#eval badRefs code refs                            -- the references that fail, as proved
+#eval (faults.filter (·.kind == .staleName)).map (fun f => (f.site.label, f.words))
+```
+
+More in [examples/Use.lean](examples/Use.lean) (`lake env lean examples/Use.lean`). To state and prove a new fact
+about the Code, write a theorem over `code` and prove it with `decide +kernel`, as `BrLaw/Checks.lean` does; to model a
+provision, follow `BrLaw/Logic/`, tying each definition to its words with `says`.
+
+**Rerun it on a new version of the Code.** Fetch the compilation again and run `sh tools/build-all.sh`
+([REPRODUCE.md](REPRODUCE.md)). Structure, references, numbering, figures and the reference faults are regenerated and
+re-proved. Rules for articles whose words changed fail the quote check, which shows exactly which encodings to
+re-read.
+
+## Repository layout
+
+| path | what |
+|---|---|
+| `BrLaw/Kernel/` | the hand-written kernel: types, places, references, numbering and drafting checks, fault kinds and evidence, rules |
+| `BrLaw/Code/`, `BrLaw/Code.lean` | the Code as Lean values (generated) |
+| `BrLaw/Refs.lean`, `BrLaw/Checks.lean`, `BrLaw/Figures.lean`, `BrLaw/Faults.lean` | references, numbering checks, figures and faults, with their theorems (generated) |
+| `BrLaw/Rules/` | the rules layer, one module per batch of articles (generated from `review/rules/out/`) |
+| `BrLaw/Logic/` | hand-written models of a few provisions |
+| `tools/` | the parser, the reference finder, the generators, the checks, the build script |
+| `data/` | the source page, the parsed Code, the references, the curated faults and the readers' confirmations |
+| `review/` | the readers' specs, inputs, encodings and logs: everything behind the rules layer and the reference census |
+| `results/` | generated lists and counts, and the build log |
+
+## What was formalized
+
+Counts are generated from the official page by the tools, not typed by hand. Full machine-readable counts:
+[results/counts.json](results/counts.json).
+
+- Articles: 2,092 (arts. 1 to 2.046, plus 46 lettered articles added by later laws, 48-A to 1.815-A)
+  - in force 2,017; revoked 74; vetoed 1
+- Units: 3,866 (2,092 caputs, 857 incisos, 12 alíneas, 380 parágrafos únicos, 525 numbered paragraphs)
+  - in force 3,764; revoked 95; vetoed 7
+  - 495 units carry the compilation's amendment notes (302 "Incluído", 99 "Redação dada", 95 "Revogado")
+- Cross-references: 330 citations read in the words, 322 of them internal, resolving to 446 cited units; 8 cite
+  another law
+- Figures printed in digits and words: 23
+- Typed rules: 4,189, covering every one of the 3,764 units in force (188 of them lead-ins or units with no rule of
+  their own, each with a note saying why)
+- Faults: 43, listed below, each with its evidence
+
+## How the checking works
+
+Seven layers. Each states where its evidence comes from: **proved** means the Lean kernel checked it with `decide`;
+**read** means a reading of the words, by one reader and checked by a second, never presented as a proof.
+
+1. **Structure** (`tools/parse.py` → `BrLaw/Code/`). The parser reads the compilation's HTML into articles and
+   units, with each unit's path (`"I"`, `"pu"`, `"p2/I"`), words, notes and status. The compilation prints only the
+   current text; a revoked unit is printed as "(Revogado pela Lei nº ...)" and a vetoed one as "(VETADO)". Each
+   article is one Lean value; `code` is the Code in order.
+2. **References** (`tools/refs.py` → `BrLaw/Refs.lean`). The Code's citations are plain text: nothing in the page
+   tags them, unlike the LIMS XML Canada had. A finder reads the forms the Code uses ("inciso II do § 1º do art.
+   1.829", "arts. 1.829 a 1.844", "artigo antecedente", "seu § 1º", "§ 2º" alone), resolves each to a unit, and the
+   generator writes each reference with its target's position. The kernel then proves: every citing place exists;
+   every relative citation resolves as its words say (the article before, after, or itself: `Ref.formOk`); and
+   **exactly** these references fail (`refs_bad`), out of all of them. The finder is a program, so its reading was
+   measured: an independent second reader judged every one of its citations and every keyword it did not read (see
+   Results).
+3. **Numbering and drafting rules** (`BrLaw/Kernel/Numbering.lean` → `BrLaw/Checks.lean`, proved). Brazilian law
+   states how laws are numbered: Lei Complementar nº 95/1998, art. 10 (articles and paragraphs ordinal to the ninth,
+   cardinal from the tenth; a single paragraph is "parágrafo único"; incisos in Roman numerals, alíneas in letters)
+   and art. 12, III, b (an added article takes the number before it and a capital letter, in order). The kernel
+   checks every article and unit against these rules, and for skipped and repeated designations.
+4. **Figures** (`BrLaw/Figures.lean`, proved). Where the Code prints a figure in digits and words ("16 (dezesseis)
+   anos", "2% (dois por cento)", "2/3 (dois terços)", "R$ 200,00 (duzentos reais)"), the kernel reads the Portuguese
+   words as a number (`ptValue`) and proves every pair agrees.
+5. **Rules** (`review/rules/` → `BrLaw/Rules/`, read, then checked). Every unit in force is encoded as typed rules: the
+   kind of norm, who bears it, what it says (in Portuguese, in our words), its conditions, exceptions, periods,
+   amounts, the provisions it relies on, and a quote of its words. The first reading was made by Claude Haiku 5.5, the
+   second reading by Claude Opus 5.5, both at extra-high effort, batch by batch, under a written spec
+   (`review/rules/SPEC.md`) and review protocol (`review/rules/REVIEW.md`). The kernel then proves, for every batch:
+   every rule sits on a unit in force; every quote occurs word for word in its unit; every cited provision exists;
+   every unit in force is accounted for. The rule's content is a reading, not a proof.
+6. **Models** (`BrLaw/Logic/`, proved over a reading). A few provisions are modelled as Lean definitions, each tied to
+   the words it models by a theorem that those words occur at that place in the official text. The theorems about the
+   model are ordinary proofs (see Results).
+7. **Faults** (`BrLaw/Faults.lean`). Every fault, with its evidence: proved outright where the evidence is the
+   official structure or words (a cited unit absent or revoked, a printing slip, a past date); for a court's holding,
+   a constitutional amendment, or a reading confirmed by a second reading, the kernel checks the half the official
+   text can show (the provision is still printed in force; the quoted words are there) and the rest is recorded.
+   `faults_cover_refs` proves the reference faults are exactly the failing references.
+
+## Results
+
+### The numbering is clean
+
+The kernel proves the Code's numbering against the drafting rules of LC 95/1998 and finds no fault (`BrLaw/Checks.lean`):
+the articles run from 1 to 2.046 with every added article lettered after the one before it (48-A, 49-A, 1.358-A to
+1.358-U, 1.368-A to 1.368-F, 1.510-A to 1.510-E, ...); no designation is skipped or repeated inside any article; no
+article or paragraph breaks the ordinal-to-ninth, cardinal-from-tenth rule; no article has a lone "§ 1º" or a
+"parágrafo único" beside numbered paragraphs. The two printing slips below are in the compilation's page, not in the numbering.
+
+### Every figure agrees with its words
+
+All 23 figures the Code prints in digits and words agree, read by the kernel (`figures_agree`): "16 (dezesseis)",
+"1/5 (um quinto)", "180 (cento e oitenta)", "2/3 (dois terços)", "2% (dois por cento)", "R$ 500,00 (quinhentos
+reais)", "70 (setenta)" and the rest ([results/figures.json](results/figures.json)).
+
+### References
+
+Of the 446 cited units, exactly 4 are not in force (`refs_bad`, proved). All four are real: three broke later, when a
+law revoked the cited unit and left the citing words as they were, and one was born broken: Lei 13.777/2018 added both art. 1.358-J and art. 1.358-L, the
+President vetoed § 5º of art. 1.358-J, and § 2º of art. 1.358-L, enacted by the same law, still cites it. No citation points at a unit that does not exist.
+
+Measured precision of the finder: an independent second reader judged all 328 citations it read and all 99 keyword
+occurrences it did not ([review/refs-census-verdicts.json](review/refs-census-verdicts.json)). Every target it
+produced was the unit the words cite (0 wrong); 19 citations were only partly read (16 of them plural "artigos
+antecedentes", which the finder reduced to one article) and 3 were missed. All 22 are corrected from that reading in
+[data/refs-overrides.json](data/refs-overrides.json), and each corrected reference records it.
+
+### The rules layer
+
+4,189 typed rules ([results/rules.jsonl](results/rules.jsonl)): effect 993, duty 650, procedure 504, permission 475,
+right 406, prohibition 282, definition 278, power 155, exemption 155, invalidity 143, presumption 84, other 64.
+
+The second reading judged every unit in force, field by field ([review/rules/review/](review/rules/review/)): **3,406
+of 3,764 units (90.5 percent) were right on every field at the first reading**; 358 were fixed. The fields most often
+wrong: references (111 units, mostly provisions the words do not cite), conditions (104, mostly alternatives "ou"
+read as if all were required, and concessive "ainda que" clauses read as conditions), the statement itself (93),
+amounts (44), exceptions (37) and kind (31). By batch, the first reading was right on 86 to 94 percent of units.
+
+### Faults
+
+43 faults. A fault found by reading is listed only when two independent readings agree on it: the first reader
+flagged 22 candidates, of which the second confirmed 14 and rejected 8 (among them two claimed contradictions and
+three claimed conflicting figures, each in fact a rule and its special exception, or two rules on different matters,
+that can both be followed); the second reader added 20, of which a third
+confirmed 19 and rejected 1. The full list, with every reason, is [results/faults.csv](results/faults.csv) and
+[results/faults.json](results/faults.json); every candidate and its fate is in
+[results/fault-candidates.json](results/fault-candidates.json).
+
+| family | kind | where | words | evidence | introduced by |
+|---|---|---|---|---|---|
+| reference | refToInactive | art. 1.358-L, § 2º | § 5º do art. 1.358-J | proved | vetoed at sanction; the citing words came in with the same law (Incluído pela Lei nº 13.777, de 2018) |
+| reference | refToInactive | art. 1.559 | incisos III e IV do art. 1.557 | proved | Revogado (Lei nº 13.146, de 2015) (broke later: the citing words were left as they were) |
+| reference | refToInactive | art. 1.560, III | incisos I a IV do art. 1.557 | proved | Revogado (Lei nº 13.146, de 2015) (broke later: the citing words were left as they were) |
+| reference | refToInactive | art. 1.781 | art. 1.772 | proved | Revogado pela Lei n º 13.105, de 2015 (broke later: the citing words were left as they were) |
+| reference | wrongReference | art. 1.182 | Sem prejuízo do disposto no art. 1.174 | quote proved, two readings agree | Lei nº 10.406, de 2002 (original text) |
+| reference | wrongReference | art. 1.349 | especialmente convocada para o fim estabelecido no § 2 o do artigo ... | quote proved, two readings agree | Lei nº 10.406, de 2002 (original text) |
+| reference | wrongReference | art. 1.829, I | (art. 1.640, parágrafo único) | words proved, intent read | Lei nº 10.406, de 2002 (original text) |
+| reference | wrongReference | art. 1.943 | nas condições do artigo antecedente | quote proved, two readings agree | Lei nº 10.406, de 2002 (original text) |
+| wording | extraWord | art. 496, p.u. | Em ambos os casos | quote proved, two readings agree | Lei nº 10.406, de 2002 (original text) |
+| wording | extraWord | art. 1.078 | nos quatro meses seguintes à ao término do exercício social | quote proved, two readings agree | Lei nº 10.406, de 2002 (original text) |
+| wording | punctuation | art. 1.337 | Art. 1337. | proved |  |
+| wording | punctuation | art. 1.636 | Art 1.636. | proved |  |
+| wording | wrongWord | art. 301 | salvo as garantias prestadas por terceiros, exceto se este conhecia... | quote proved, two readings agree | Lei nº 10.406, de 2002 (original text) |
+| wording | wrongWord | art. 465 | Se o estipulante não der execução ao contrato preliminar | quote proved, two readings agree | Lei nº 10.406, de 2002 (original text) |
+| wording | wrongWord | art. 698 | com as pessoas com que houver tratado em nome do comitente | quote proved, two readings agree | Lei nº 10.406, de 2002 (original text) |
+| wording | wrongWord | art. 862 | ainda quando se houvesse abatido | quote proved, two readings agree | Lei nº 10.406, de 2002 (original text) |
+| wording | wrongWord | art. 872 | Nas despesas do enterro | quote proved, two readings agree | Lei nº 10.406, de 2002 (original text) |
+| wording | wrongWord | art. 890 | termos e formalidade prescritas | quote proved, two readings agree | Lei nº 10.406, de 2002 (original text) |
+| wording | wrongWord | art. 1.098, II | possuídas por sociedades ou sociedades por esta já controladas | quote proved, two readings agree | Lei nº 10.406, de 2002 (original text) |
+| wording | wrongWord | art. 1.117 | A deliberação dos sócios da sociedade incorporada deverá aprovar as... | quote proved, two readings agree | Lei nº 10.406, de 2002 (original text) |
+| wording | wrongWord | art. 1.187, p.u. | desde que se preceda, anualmente, à sua amortização | quote proved, two readings agree | Lei nº 10.406, de 2002 (original text) |
+| wording | wrongWord | art. 1.224 | se abstém de retornar a coisa | quote proved, two readings agree | Lei nº 10.406, de 2002 (original text) |
+| wording | wrongWord | art. 1.273 | Se a confusão, comissão ou adjunção se operou de má-fé | quote proved, two readings agree | Lei nº 10.406, de 2002 (original text) |
+| wording | wrongWord | art. 1.274 | à confusão, comissão ou adjunção aplicam-se as normas dos arts. 1.2... | quote proved, two readings agree | Lei nº 10.406, de 2002 (original text) |
+| wording | wrongWord | art. 1.339 | correspondentes as unidades imobiliárias | quote proved, two readings agree | Lei nº 10.406, de 2002 (original text) |
+| wording | wrongWord | art. 1.550, § 2º | em idade núbia | quote proved, two readings agree | Lei nº 13.146, de 2015 |
+| wording | wrongWord | art. 1.573 | Podem caracterizar a impossibilidade da comunhão de vida a ocorrênc... | quote proved, two readings agree | Lei nº 10.406, de 2002 (original text) |
+| wording | wrongWord | art. 1.642, I | com as limitações estabelecida no inciso I do art. 1.647 | quote proved, two readings agree | Lei nº 10.406, de 2002 (original text) |
+| wording | wrongWord | art. 1.717 | constituídos como bem da família | quote proved, two readings agree | Lei nº 10.406, de 2002 (original text) |
+| wording | wrongWord | art. 1.792 | demostrando o valor dos bens herdados | quote proved, two readings agree | Lei nº 10.406, de 2002 (original text) |
+| wording | wrongWord | art. 1.968, § 2º | de preferencia aos outros | quote proved, two readings agree | Lei nº 10.406, de 2002 (original text) |
+| logic | conflictingDefinition | art. 1.099 | Diz-se coligada ou filiada a sociedade de cujo capital outra socied... | quote proved, two readings agree | Lei nº 10.406, de 2002 (original text) |
+| logic | gap | art. 599, p.u., III | de véspera, quando se tenha contratado por menos de sete dias. | quote proved, two readings agree | Lei nº 10.406, de 2002 (original text) |
+| outdated | expired | art. 2.029 | Até dois anos após a entrada em vigor deste Código | quote proved, two readings agree | Lei nº 10.406, de 2002 (original text) |
+| outdated | expired | art. 2.031 | até 11 de janeiro de 2007 | proved | Lei nº 11.127, de 2005 (redação) |
+| outdated | expired | art. 2.042 | no prazo de um ano após a entrada em vigor deste Código | quote proved, two readings agree | Lei nº 10.406, de 2002 (original text) |
+| outdated | heldUnconstitutional | art. 1.790 | A companheira ou o companheiro participará da sucessão do outro, qu... | in force proved, holding recorded | Lei nº 10.406, de 2002 (original text) |
+| outdated | staleName | art. 1.071, VIII | o pedido de concordata. | quote proved, two readings agree | Lei nº 10.406, de 2002 (original text) (the words; the institution they name was abolished later) |
+| outdated | staleName | art. 1.072, § 4º | concordata preventiva | quote proved, two readings agree | Lei nº 10.406, de 2002 (original text) (the words; the institution they name was abolished later) |
+| outdated | staleName | art. 1.103, VII | confessar a falência da sociedade e pedir concordata | quote proved, two readings agree | Lei nº 10.406, de 2002 (original text) (the words; the institution they name was abolished later) |
+| outdated | supersededByAmendment | art. 1.571, III | pela separação judicial; | in force proved, holding recorded | Emenda Constitucional nº 66, de 2010 (broke later) |
+| outdated | supersededByAmendment | art. 1.580 | Decorrido um ano do trânsito em julgado da sentença que houver decr... | in force proved, holding recorded | Emenda Constitucional nº 66, de 2010 (broke later) |
+| outdated | supersededByAmendment | art. 1.580, § 2º | no caso de comprovada separação de fato por mais de dois anos | in force proved, holding recorded | Emenda Constitucional nº 66, de 2010 (broke later) |
+
+Evidence: **proved** means the kernel checks the fault itself from the official structure or words. **Words proved,
+intent read**: the kernel checks that the citation's words share a term with the provision meant and not with the
+one cited; that it is the one meant is the reading. **Quote proved, two readings agree**: the kernel checks that the
+quoted words are at that place; what is wrong with them is the readers' judgment. **In force proved, holding
+recorded**: the kernel checks that the compilation still prints the provision in force (and, for art. 1.790, that its
+own note cites the case); the Court's holding is recorded, not proved. "Introduced by" comes from the compilation's
+notes beside the unit; "original text" means the unit carries no amendment note.
+
+What the list shows:
+
+- **Most faults were born with the Code.** 32 of the 43 sit in words the compilation records as the original text of
+  2002, and several of the wording slips are departures from the 1916 Code whose wording the 2002 text carried over ("abstido"
+  became "abatido" in art. 862; "retomar" became "retornar" in art. 1.224; "As despesas" became "Nas despesas" in art.
+  872; "comistão" became "comissão" in arts. 1.273 and 1.274). Art. 496's "Em ambos os casos", left behind when the
+  bill lost its second case, is the one the Conselho da Justiça Federal's Enunciado 177 already tells courts to
+  disregard; art. 1.829, I's citation of art. 1.640 for the mandatory separation regime of art. 1.641 is a
+  slip long noted in doctrine.
+- **Later laws broke what was sound.** The Estatuto da Pessoa com Deficiência (Lei 13.146/2015) revoked art. 1.557,
+  IV and left arts. 1.559 and 1.560, III citing it; the 2015 Code of Civil Procedure revoked art. 1.772 and left art.
+  1.781 citing it; Lei 13.146/2015 also wrote "idade núbia" for "idade núbil" into art. 1.550, § 2º. The insolvency
+  law of 2005 (Lei 11.101) abolished the concordata three provisions still name.
+- **The Constitution and the Court overtook some of it.** Art. 1.790 (the companion's succession) is printed in
+  force though the Supreme Federal Court held it unconstitutional; arts. 1.571, III and 1.580 still make divorce wait
+  on separação judicial, which Constitutional Amendment 66/2010 removed.
+- **Spent transitional rules.** Arts. 2.029, 2.031 and 2.042 still state deadlines that ran out between 2004 and 2007.
+
+### Models
+
+Proved over small models of the provisions, each tied to its words by a proved quote (`BrLaw/Logic/`):
+
+- **Capacity (arts. 3, 4, 5).** The three classes by age, absolutely incapable, relatively incapable and capable,
+  cover every age once (`capacity_partition`). Read strictly, "maiores de dezesseis" would leave a person of exactly
+  sixteen in no class (`strict_reading_gap`); the Code's counting in completed years closes it. Emancipation by grant
+  reaches exactly the relatively incapable minors.
+- **The age of sixteen** is one figure in all six provisions that name it, arts. 3, 4 I, 5 p.u. I, 1.517, 1.552 and
+  1.560 § 1 (`sixteen_everywhere`).
+- **Marriage below the minimum age.** Since Lei 13.811/2019, art. 1.520 forbids it "em qualquer caso", but art. 1.551
+  still bars annulment for age when a pregnancy resulted: there is a forbidden marriage the Code will not annul
+  (`forbidden_yet_unannullable`). Not a contradiction, both rules can be followed; the pregnancy exception the 2019 law
+  removed from art. 1.520 survives in art. 1.551.
+- **Succession.** With only collaterals surviving, the companion of art. 1.790 always takes less than a spouse would
+  (`companion_less_than_spouse`), the difference the Court struck down. And read as its caput says, art. 1.790 with
+  art. 1.844 leaves a lone companion's non-onerous goods to no one.
+- **Prescription (arts. 205, 206).** § n of art. 206 sets n years, for n from 1 to 5, each shorter than art. 205's ten.
+
+## Build
+
+You need Lean 4.23.0 (pinned in `lean-toolchain`) and Python 3 (standard library only).
+
+```sh
+lake build BrLaw          # every theorem, checked by the kernel
+sh tools/build-all.sh     # regenerate everything from the source page, then build and audit
+```
+
+No `sorry`, no `native_decide`, no `admit` (`tools/no_sorry.py` checks). Every data theorem is proved by
+`decide +kernel`, which the kernel checks by evaluation: most depend on no axiom at all, the rest only on `propext`.
+The model theorems use `omega` and `simp`, which use Lean's standard axioms (`propext`, `Quot.sound`,
+`Classical.choice`). `tools/axioms.lean` prints the axioms of every headline theorem; the clean build that counts,
+about a minute and a half and 6.6 GB of memory at peak, is recorded in [results/build-log.txt](results/build-log.txt).
+
+## Reproduce from the official source
+
+See [REPRODUCE.md](REPRODUCE.md).
+
+## Sources and provenance
+
+- The Civil Code: Presidência da República, Casa Civil, Subchefia para Assuntos Jurídicos, the compiled text
+  (texto compilado), `https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm`, read Dec 8, 2026. The
+  page read is in `data/source/`; its SHA-256 is in `data/cc.json` and in `BrLaw/Code.lean`.
+- The compilation is not the official text. The page itself says so: "Este texto não substitui o publicado no DOU de
+  11.1.2002". The official text is the one published in the Diário Oficial da União, with its amendments. The
+  printing slips listed under Results are slips of the compilation, checked against its own page, not against the DOU.
+- Court decisions are cited from the compilation's own notes ("Vide Recurso Extraordinário nº 878.694") and from the
+  Supreme Federal Court's published theses, as recorded holdings, not proofs.
+- Licence of the law: Brazilian statutes are not protected by copyright (Lei nº 9.610/1998, art. 8º, IV). Code: MIT,
+  see [LICENSE](LICENSE).
+
+## Limits, stated plainly
+
+- **One code.** This is the Civil Code only. The Constitution, the Lei de Introdução às normas do Direito Brasileiro,
+  the Code of Civil Procedure and the rest of federal law are not formalized. The 8 citations of other laws are read
+  and listed, not checked against those laws.
+- **The compilation, not the DOU.** The source is the Planalto compilation, which says it does not replace the text
+  published in the Diário Oficial da União. The two printing slips are slips of the compilation. A fault in the words
+  is reported as the compilation prints them.
+- **The parser reads the page.** Every structural theorem is about `data/cc.json`, which a program read from HTML.
+  The kernel proves facts about that data, not that the data is the page. Three parser errors were caught and
+  fixed during the build (a revoked unit printed "(revogado)" in lower case, one printed "( Revogado)" with a space,
+  and amendment notes printed as plain text rather than links); one was reported by a rules-layer reader, who read
+  every unit, and the others by sweeps over the parsed data. Each fault quotes its words so a reader can check them
+  against the official page.
+- **References are plain text.** The finder is a program. Its census found every target it produced right, with 19
+  citations only partly read (mostly plural "artigos antecedentes") and 3 missed; those 22 are corrected in
+  `data/refs-overrides.json` from the second reading, and the correction is stated in each reference's record. A
+  citation the finder did not see is not checked.
+- **The rules layer is a reading.** The kernel proves the encoding's form (place, quote, references, coverage), not
+  its content. The content was read by one model and checked by a second, which judged 90.5 percent of units right on
+  every field and fixed the rest; there was no third full reading, so some errors remain. The rules are data, not a
+  logic: no conflict between rules is found by computation over them. Logical faults were found by the readers, and
+  only those two readings agree on are listed.
+- **Faults by reading are recorded, not proved.** A wrong word, a stale name, a misaimed citation, a gap: for these the
+  kernel proves the words are there and the readers agree on what is wrong with them. The judgment is theirs.
+- **Court holdings are curated, not surveyed.** Two lines of decisions are recorded: art. 1.790 (held
+  unconstitutional, Temas 498 and 809) and the separação judicial provisions (EC 66/2010, Tema 1.053). Decisions that
+  read a provision in conformity with the Constitution without striking it (for example on art. 1.723 and same-sex
+  unions, or on art. 1.641, II) are not faults and are not listed. A full table of the Court's decisions on the Code
+  is not built.
+- **The models are small.** `BrLaw/Logic/` models a few provisions. Each model is a reading tied to the words by a
+  proved quote; its theorems are proofs about the model, not about the law beyond it.
+- **Not done, queued:** linting the bill that would reform the Code (PL nº 4/2025, in the Senate) the way Lexifina
+  linted H.R. 930; a third full reading of the rules layer; tracing each fault through the full history of amending
+  laws beyond the compilation's notes; the same work for the Code of Civil Procedure and the Constitution.
+
+## Em português
+
+A versão completa deste documento em português está em [README.pt-BR.md](README.pt-BR.md).

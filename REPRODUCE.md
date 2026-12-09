@@ -1,0 +1,56 @@
+# Reproduce from the official source
+
+*Em português: [REPRODUCE.pt-BR.md](REPRODUCE.pt-BR.md).*
+
+## 1. The source
+
+The Civil Code as compiled by the Presidency of the Republic (Casa Civil, Subchefia para Assuntos Jurídicos), the
+current text with every amendment noted beside the unit it changed:
+
+```
+https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm
+```
+
+The page read for this build is saved at `data/source/l10406compilada.htm` (Windows-1252, as served). Its SHA-256
+is recorded in `data/cc.json` and in the header of `BrLaw/Code.lean`. To fetch a fresh copy (the server resets
+connections from clients that send no browser user agent):
+
+```sh
+curl -L -A "Mozilla/5.0" -H "Accept-Language: pt-BR" \
+  -o data/source/l10406compilada.htm \
+  https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm
+```
+
+A fresh copy will differ when the Code has been amended since; every count is regenerated from it.
+
+## 2. Regenerate and build
+
+Python 3 (standard library only) and Lean 4.23.0 (pinned in `lean-toolchain`; install with
+[elan](https://github.com/leanprover/elan)).
+
+```sh
+sh tools/build-all.sh
+```
+
+which runs, in order:
+
+| step | program | output |
+|---|---|---|
+| structure | `tools/parse.py` | `data/cc.json`: articles, units, words, notes, status |
+| references | `tools/refs.py` (+ `data/refs-overrides.json`) | `data/refs.json` |
+| Lean data and checks | `tools/generate.py` | `BrLaw/Code/*.lean`, `BrLaw/Code.lean`, `BrLaw/Refs.lean`, `BrLaw/Checks.lean` |
+| faults found by reading | `tools/harvest_faults.py` | `data/faults-reading.json`, `results/fault-candidates.json` |
+| faults and figures | `tools/faults_gen.py` (+ `data/faults-curated.json`) | `BrLaw/Faults.lean`, `BrLaw/Figures.lean`, `results/faults.*` |
+| rules layer | `tools/rules_gen.py` (from `review/rules/out/`) | `BrLaw/Rules/B*.lean` |
+| proof | `lake build BrLaw` | every theorem checked by the kernel |
+| audit | `tools/no_sorry.py`, `tools/axioms.lean` | no forbidden tactic; the axioms each headline theorem uses |
+
+Then `python3 -I tools/results.py` writes `results/counts.json`, the source of every number in the README.
+
+## 3. The rules layer
+
+The rules layer is a reading, not a program: `review/rules/SPEC.md` is the encoding spec the first reader followed,
+`review/rules/REVIEW.md` the protocol of the second reading, `review/rules/input/` the words each reader was given,
+`review/rules/out/` the reviewed encoding (one file per article), and `review/rules/review/` the second reader's log,
+unit by unit. `tools/rules_check.py --all` re-runs the mechanical checks on it; the kernel re-runs them in
+`BrLaw/Rules/`.

@@ -1,0 +1,57 @@
+# Reprodução a partir da fonte oficial
+
+*English: [REPRODUCE.md](REPRODUCE.md).*
+
+## 1. A fonte
+
+O Código Civil compilado pela Presidência da República (Casa Civil, Subchefia para Assuntos Jurídicos), o texto
+vigente com cada alteração anotada ao lado do dispositivo que mudou:
+
+```
+https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm
+```
+
+A página lida neste trabalho está em `data/source/l10406compilada.htm` (Windows-1252, como servida). Seu SHA-256
+está em `data/cc.json` e no cabeçalho de `BrLaw/Code.lean`. Para baixar uma cópia nova (o servidor derruba conexões
+de clientes que não enviam um user agent de navegador):
+
+```sh
+curl -L -A "Mozilla/5.0" -H "Accept-Language: pt-BR" \
+  -o data/source/l10406compilada.htm \
+  https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm
+```
+
+Uma cópia nova será diferente se o Código tiver sido alterado desde então; todas as contagens são regeradas a partir
+dela.
+
+## 2. Regerar e compilar
+
+Python 3 (só a biblioteca padrão) e Lean 4.23.0 (fixado em `lean-toolchain`; instale com
+[elan](https://github.com/leanprover/elan)).
+
+```sh
+sh tools/build-all.sh
+```
+
+que roda, em ordem:
+
+| etapa | programa | saída |
+|---|---|---|
+| estrutura | `tools/parse.py` | `data/cc.json`: artigos, dispositivos, palavras, notas, situação |
+| remissões | `tools/refs.py` (+ `data/refs-overrides.json`) | `data/refs.json` |
+| dados e verificações em Lean | `tools/generate.py` | `BrLaw/Code/*.lean`, `BrLaw/Code.lean`, `BrLaw/Refs.lean`, `BrLaw/Checks.lean` |
+| defeitos achados por leitura | `tools/harvest_faults.py` | `data/faults-reading.json`, `results/fault-candidates.json` |
+| defeitos e números por extenso | `tools/faults_gen.py` (+ `data/faults-curated.json`) | `BrLaw/Faults.lean`, `BrLaw/Figures.lean`, `results/faults.*` |
+| camada de normas | `tools/rules_gen.py` (de `review/rules/out/`) | `BrLaw/Rules/B*.lean` |
+| prova | `lake build BrLaw` | cada teorema verificado pelo núcleo |
+| auditoria | `tools/no_sorry.py`, `tools/axioms.lean` | nenhuma tática proibida; os axiomas de cada teorema principal |
+
+Depois, `python3 -I tools/results.py` escreve `results/counts.json`, a fonte de todos os números dos READMEs.
+
+## 3. A camada de normas
+
+A camada de normas é uma leitura, não um programa: `review/rules/SPEC.md` é a especificação que o primeiro leitor
+seguiu, `review/rules/REVIEW.md` o protocolo da segunda leitura, `review/rules/input/` as palavras que cada leitor
+recebeu, `review/rules/out/` a codificação revista (um arquivo por artigo) e `review/rules/review/` o registro do
+segundo leitor, dispositivo por dispositivo. `tools/rules_check.py --all` refaz as verificações mecânicas; o núcleo as
+refaz em `BrLaw/Rules/`.

@@ -1,0 +1,6 @@
+name = "lean-brazilian-civil-code"
+version = "0.1.0"
+defaultTargets = ["BrLaw"]
+
+[[lean_lib]]
+name = "BrLaw"

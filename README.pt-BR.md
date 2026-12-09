@@ -1,0 +1,391 @@
+# O Código Civil brasileiro em Lean
+
+**Lean Brazilian Civil Code.** O Código Civil, Lei nº 10.406, de 10 de janeiro de 2002, escrito em Lean 4, para que
+um verificador de provas confira o que o Código diz sobre si mesmo e encontre onde ele falha.
+
+Cada artigo e cada dispositivo abaixo dele (caput, incisos, alíneas, parágrafo único, parágrafos) é um valor em
+Lean: suas palavras, as notas de alteração que a compilação oficial imprime ao lado dele e sua situação (vigente,
+revogado ou vetado). Cada remissão do texto foi lida e resolvida, e o núcleo do Lean prova exatamente quais remetem
+a nada ou a dispositivo que não está mais em vigor. Cada dispositivo vigente foi codificado como normas tipadas
+(deveres, proibições, permissões, definições, invalidades...), por um leitor e revisto por um segundo. Os defeitos
+estão listados com sua evidência e, quando a compilação o registra, com a lei que os introduziu.
+
+*Read in English: [README.md](README.md).*
+
+## Propósito
+
+As leis são alteradas por décadas, por mãos diferentes, e o texto se desencontra: uma remissão fica apontando para
+um artigo revogado, uma palavra sai errada e nunca é corrigida, um prazo vence mas continua redigido como vigente, um
+instituto é extinto mas continua nomeado. Os juristas encontram esses problemas um a um. Este projeto torna o Código
+Civil verificável como um todo: o texto vira dado que um verificador de provas lê, o que pode ser provado é provado,
+e o resto é lido com cuidado, duas vezes, e registrado com sua evidência. Os objetivos são
+
+- **uma lista dos defeitos do Código**, cada um com as palavras, a evidência e, quando o registro mostra, a lei que o
+  introduziu: material para quem redigir a próxima alteração, ou a reforma do Código hoje em tramitação no Congresso;
+- **um Código Civil legível por máquina**: cada dispositivo, suas palavras, seu histórico de alterações e sua
+  situação, mais uma norma tipada para cada dispositivo vigente, sobre os quais outras ferramentas (busca, comparação
+  de versões, avaliação de IA jurídica) podem ser construídas;
+- **um método repetível** numa nova versão do Código, ou em outro código brasileiro, rodando as mesmas ferramentas.
+
+## Os dois projetos que este segue
+
+- **Lexifina, Estados Unidos.** [Formally detecting logical errors in US law](https://lexifina.com/blog/logical-errors-in-us-law)
+  e [lexifina/lean-us-law](https://github.com/lexifina/lean-us-law) puseram em Lean a Constituição dos EUA, o US Code
+  e o Code of Federal Regulations: cerca de 300 mil seções, cada remissão com um teorema de que aponta para um
+  dispositivo existente e vigente, as palavras de cada seção como normas tipadas (deveres, permissões, definições,
+  penalidades) e uma lista dos erros lógicos encontrados, cada um provado ou confirmado por uma segunda leitura.
+  Também revisaram um projeto de lei em tramitação no Congresso (H.R. 930), aplicando suas alterações em Lean. Deste
+  projeto vêm o desenho do núcleo (lugares com posições, remissões provadas, defeitos com evidência, famílias de tipos
+  de defeito) e a regra das duas leituras para tudo o que não é provado.
+- **Canadá.** [richardsondx/lean-canadian-law](https://github.com/richardsondx/lean-canadian-law) fez o mesmo para
+  todas as leis e regulamentos federais consolidados do Canadá, em inglês e em francês, a partir do XML do Justice
+  Canada: a estrutura, verificações de remissões provadas pelo núcleo para cada instrumento com a lista exata de
+  falhas, verificações executáveis de designações duplicadas e de divergências entre as versões inglesa e francesa,
+  um localizador medido de remissões em texto corrido e um piloto da camada de normas em duas leis. Deste projeto vêm
+  os teoremas de lista exata de falhas, a forma posicional das verificações, a precisão medida de todo programa que lê
+  texto e o hábito de declarar cada limite.
+
+Este repositório é trabalho independente a partir da fonte oficial brasileira. Diferente daqueles dois, cobre um
+código, e não todo o direito federal, e por isso vai mais fundo nesse código: a camada de normas cobre todos os
+dispositivos vigentes (o projeto canadense fez um piloto de 63 normas), uma camada de técnica legislativa confere o
+Código com a lei que rege a redação das leis (LC nº 95/1998), os números escritos por extenso são lidos pelo núcleo,
+uma pequena camada semântica prova como algumas disposições se encaixam, e as notas de alteração dão a origem de
+cada defeito.
+
+## Como usar
+
+**Leia os resultados.** Sem nenhuma ferramenta:
+
+- [results/faults.csv](results/faults.csv): os 43 defeitos (também em [faults.json](results/faults.json)), com as
+  palavras, a evidência, a origem e uma nota;
+- [results/rules.jsonl](results/rules.jsonl): as 4.189 normas tipadas, um objeto JSON por linha (`art`, `path`,
+  `kind`, `who`, `what`, `cond`, `exc`, `when`, `amt`, `scope`, `refs`, `quote`);
+- [data/cc.json](data/cc.json): o Código inteiro como dado estruturado (artigos, dispositivos, palavras, notas,
+  situação);
+- [data/refs.json](data/refs.json): cada remissão, suas palavras e os dispositivos a que remete;
+- [results/counts.json](results/counts.json): todos os números deste documento.
+
+Por exemplo, as normas do art. 1.829 com `jq`, ou todas as proibições do livro de Direito de Família com Python:
+
+```sh
+jq -c 'select(.art == "1.829") | {path, kind, what}' results/rules.jsonl
+python3 -c "import json; [print(r['art'], r['path'], r['what']) for r in map(json.loads, open('results/rules.jsonl'))
+  if r['kind'] == 'prohibition' and 1511 <= int(r['art'].split('-')[0].replace('.', '')) <= 1783]"
+```
+
+**Use em Lean.** Compile uma vez (`lake build BrLaw`, cerca de um minuto e meio) e importe:
+
+```lean
+import BrLaw
+open BrLaw
+
+#eval Logic.wordsAt "1.829" "I"                    -- as palavras do art. 1.829, I
+#eval badRefs code refs                            -- as remissões que falham, como provado
+#eval (faults.filter (·.kind == .staleName)).map (fun f => (f.site.label, f.words))
+```
+
+Mais em [examples/Use.lean](examples/Use.lean) (`lake env lean examples/Use.lean`). Para enunciar e provar um fato
+novo sobre o Código, escreva um teorema sobre `code` e prove-o com `decide +kernel`, como faz `BrLaw/Checks.lean`;
+para modelar uma disposição, siga `BrLaw/Logic/`, ligando cada definição às suas palavras com `says`.
+
+**Rode de novo numa nova versão do Código.** Baixe a compilação outra vez e rode `sh tools/build-all.sh`
+([REPRODUCE.md](REPRODUCE.md)). Estrutura, remissões, numeração, números por extenso e defeitos de remissão são
+regerados e provados de novo. As normas de artigos cujas palavras mudaram falham na verificação da citação, o que
+mostra exatamente quais codificações reler.
+
+Notação dos caminhos (`path`): `""` o caput, `"I"` inciso I do caput, `"I/a"` alínea a, `"pu"` parágrafo único,
+`"p2"` § 2º, `"p2/I"` inciso I do § 2º. Os rótulos dos artigos seguem o texto: `"1.829"`, `"980-A"`.
+
+## Organização do repositório
+
+| caminho | conteúdo |
+|---|---|
+| `BrLaw/Kernel/` | o núcleo escrito à mão: tipos, lugares, remissões, verificações de numeração e de técnica legislativa, tipos de defeito e evidência, normas |
+| `BrLaw/Code/`, `BrLaw/Code.lean` | o Código como valores em Lean (gerado) |
+| `BrLaw/Refs.lean`, `BrLaw/Checks.lean`, `BrLaw/Figures.lean`, `BrLaw/Faults.lean` | remissões, numeração, números por extenso e defeitos, com seus teoremas (gerado) |
+| `BrLaw/Rules/` | a camada de normas, um módulo por lote de artigos (gerado de `review/rules/out/`) |
+| `BrLaw/Logic/` | modelos, escritos à mão, de algumas disposições |
+| `tools/` | o analisador, o localizador de remissões, os geradores, as verificações, o script de compilação |
+| `data/` | a página-fonte, o Código analisado, as remissões, os defeitos curados e as confirmações dos leitores |
+| `review/` | especificações, entradas, codificações e registros dos leitores: tudo o que está por trás da camada de normas e do censo de remissões |
+| `results/` | listas e contagens geradas, e o registro da compilação |
+
+## O que foi formalizado
+
+As contagens são geradas pelas ferramentas a partir da página oficial, não digitadas à mão. Contagens completas:
+[results/counts.json](results/counts.json).
+
+- Artigos: 2.092 (arts. 1 a 2.046, mais 46 artigos com letra acrescidos por leis posteriores, do 48-A ao 1.815-A)
+  - vigentes 2.017; revogados 74; vetado 1
+- Dispositivos: 3.866 (2.092 capita, 857 incisos, 12 alíneas, 380 parágrafos únicos, 525 parágrafos numerados)
+  - vigentes 3.764; revogados 95; vetados 7
+  - 495 dispositivos trazem notas de alteração da compilação (302 "Incluído", 99 "Redação dada", 95 "Revogado")
+- Remissões: 330 lidas no texto, 322 internas, que remetem a 446 dispositivos; 8 remetem a outra lei
+- Números impressos em algarismos e por extenso: 23
+- Normas tipadas: 4.189, cobrindo todos os 3.764 dispositivos vigentes (188 deles são frases introdutórias ou
+  dispositivos sem norma própria, cada um com uma nota dizendo por quê)
+- Defeitos: 43, listados abaixo, cada um com sua evidência
+
+## Como a verificação funciona
+
+Sete camadas. Cada uma diz de onde vem sua evidência: **provado** significa que o núcleo do Lean verificou com
+`decide`; **lido** significa uma leitura das palavras, feita por um leitor e conferida por um segundo, nunca
+apresentada como prova.
+
+1. **Estrutura** (`tools/parse.py` → `BrLaw/Code/`). O analisador lê o HTML da compilação em artigos e
+   dispositivos, com o caminho de cada dispositivo (`"I"`, `"pu"`, `"p2/I"`), palavras, notas e situação. A
+   compilação imprime só o texto vigente; um dispositivo revogado aparece como "(Revogado pela Lei nº ...)" e um
+   vetado como "(VETADO)". Cada artigo é um valor em Lean; `code` é o Código em ordem.
+2. **Remissões** (`tools/refs.py` → `BrLaw/Refs.lean`). As remissões do Código são texto corrido: nada na página as
+   marca, ao contrário do XML que o Canadá tinha. Um localizador lê as formas que o Código usa ("inciso II do § 1º
+   do art. 1.829", "arts. 1.829 a 1.844", "artigo antecedente", "seu § 1º", "§ 2º" sozinho), resolve cada uma para um
+   dispositivo, e o gerador escreve cada remissão com a posição do alvo. O núcleo prova então: todo lugar que remete
+   existe; toda remissão relativa resolve como suas palavras dizem (o artigo anterior, o seguinte, ou o próprio:
+   `Ref.formOk`); e **exatamente** estas remissões falham (`refs_bad`), entre todas. O localizador é um programa, por
+   isso sua leitura foi medida: um segundo leitor independente julgou cada remissão que ele leu e cada palavra-chave
+   que ele não leu (ver Resultados).
+3. **Numeração e técnica legislativa** (`BrLaw/Kernel/Numbering.lean` → `BrLaw/Checks.lean`, provado). A lei
+   brasileira diz como as leis são numeradas: Lei Complementar nº 95/1998, art. 10 (artigos e parágrafos em ordinal
+   até o nono e cardinal a partir do décimo; um único parágrafo é "parágrafo único"; incisos em algarismos romanos,
+   alíneas em letras) e art. 12, III, b (artigo acrescido leva o número do anterior e uma letra maiúscula, em ordem).
+   O núcleo confere cada artigo e dispositivo com essas regras, e procura designações saltadas ou repetidas.
+4. **Números por extenso** (`BrLaw/Figures.lean`, provado). Onde o Código imprime um número em algarismos e por
+   extenso ("16 (dezesseis) anos", "2% (dois por cento)", "2/3 (dois terços)", "R$ 200,00 (duzentos reais)"), o núcleo
+   lê as palavras em português como número (`ptValue`) e prova que cada par concorda.
+5. **Normas** (`review/rules/` → `BrLaw/Rules/`, lido e depois verificado). Cada dispositivo vigente foi codificado
+   como normas tipadas: o tipo de norma, a quem se dirige, o que diz (em português, com nossas palavras), suas
+   condições, exceções, prazos, valores, os dispositivos em que se apoia e uma citação literal de suas palavras. A
+   primeira leitura foi feita pelo Claude Haiku 5.5 e a segunda pelo Claude Opus 5.5, ambos em esforço extra-alto,
+   lote por lote, sob uma especificação escrita (`review/rules/SPEC.md`) e um protocolo de revisão
+   (`review/rules/REVIEW.md`). O núcleo prova então, para cada lote: cada norma está num dispositivo vigente; cada
+   citação ocorre literalmente no seu dispositivo; cada dispositivo citado existe; todo dispositivo vigente está
+   coberto. O conteúdo da norma é uma leitura, não uma prova.
+6. **Modelos** (`BrLaw/Logic/`, provados sobre uma leitura). Algumas disposições são modeladas como definições em
+   Lean, cada uma ligada às palavras que modela por um teorema de que essas palavras ocorrem naquele lugar do texto
+   oficial. Os teoremas sobre o modelo são provas comuns (ver Resultados).
+7. **Defeitos** (`BrLaw/Faults.lean`). Cada defeito, com sua evidência: provado por inteiro quando a evidência é a
+   estrutura ou as palavras oficiais (um dispositivo citado ausente ou revogado, um erro de impressão, uma data
+   passada); para uma decisão do Supremo, uma emenda constitucional ou uma leitura confirmada por segunda leitura, o
+   núcleo verifica a metade que o texto oficial pode mostrar (o dispositivo continua impresso como vigente; as
+   palavras citadas estão lá) e o resto é registrado. `faults_cover_refs` prova que os defeitos de remissão são
+   exatamente as remissões que falham.
+
+## Resultados
+
+### A numeração está limpa
+
+O núcleo prova a numeração do Código contra as regras da LC nº 95/1998 e não encontra falha (`BrLaw/Checks.lean`):
+os artigos vão de 1 a 2.046, cada artigo acrescido com a letra seguinte à do anterior (48-A, 49-A, 1.358-A a
+1.358-U, 1.368-A a 1.368-F, 1.510-A a 1.510-E...); nenhuma designação é saltada ou repetida dentro de um artigo;
+nenhum artigo ou parágrafo viola a regra do ordinal até o nono e cardinal a partir do décimo; nenhum artigo tem um
+"§ 1º" sozinho ou um "parágrafo único" ao lado de parágrafos numerados. Os dois erros de impressão abaixo estão na
+página da compilação, não na numeração.
+
+### Todo número por extenso concorda
+
+Os 23 números que o Código imprime em algarismos e por extenso concordam, lidos pelo núcleo (`figures_agree`):
+"16 (dezesseis)", "1/5 (um quinto)", "180 (cento e oitenta)", "2/3 (dois terços)", "2% (dois por cento)",
+"R$ 500,00 (quinhentos reais)", "70 (setenta)" e os demais ([results/figures.json](results/figures.json)).
+
+### Remissões
+
+Dos 446 dispositivos citados, exatamente 4 não estão em vigor (`refs_bad`, provado). Os quatro são reais: três
+quebraram depois, quando uma lei revogou o dispositivo citado e deixou as palavras que remetem como estavam; e um já
+nasceu quebrado: a Lei nº 13.777/2018 acrescentou o art. 1.358-J e o art. 1.358-L, o Presidente vetou o § 5º do
+art. 1.358-J, e o § 2º do art. 1.358-L, da mesma lei, continua remetendo a ele. Nenhuma remissão aponta para
+dispositivo inexistente.
+
+Precisão medida do localizador: um segundo leitor independente julgou as 328 remissões que ele leu e as 99
+ocorrências de palavra-chave que ele não leu ([review/refs-census-verdicts.json](review/refs-census-verdicts.json)).
+Todo alvo que ele produziu era o dispositivo que as palavras citam (0 erros); 19 remissões foram lidas só em parte
+(16 delas no plural, "artigos antecedentes", que o localizador reduziu a um artigo) e 3 não foram lidas. As 22 foram
+corrigidas a partir dessa leitura em [data/refs-overrides.json](data/refs-overrides.json), e cada remissão corrigida
+registra isso.
+
+### A camada de normas
+
+4.189 normas tipadas ([results/rules.jsonl](results/rules.jsonl)): efeito 993, dever 650, procedimento 504,
+permissão 475, direito 406, proibição 282, definição 278, poder 155, isenção 155, invalidade 143, presunção 84,
+outras 64.
+
+A segunda leitura julgou cada dispositivo vigente, campo a campo ([review/rules/review/](review/rules/review/)):
+**3.406 de 3.764 dispositivos (90,5%) estavam certos em todos os campos na primeira leitura**; 358 foram corrigidos.
+Os campos mais errados: remissões (111 dispositivos, quase sempre dispositivos que as palavras não citam), condições
+(104, quase sempre alternativas com "ou" lidas como se todas fossem exigidas, e cláusulas concessivas com "ainda que"
+lidas como condições), o próprio enunciado (93), valores (44), exceções (37) e tipo (31). Por lote, a primeira
+leitura acertou de 86% a 94% dos dispositivos.
+
+### Defeitos
+
+43 defeitos. Um defeito achado por leitura só entra na lista quando duas leituras independentes concordam: o
+primeiro leitor apontou 22 candidatos, dos quais o segundo confirmou 14 e rejeitou 8 (entre eles duas alegadas
+contradições e três alegados conflitos de números, que eram na verdade uma regra e sua exceção especial, ou duas
+regras sobre matérias diferentes, que podem ser cumpridas juntas); o segundo leitor acrescentou 20, dos quais um
+terceiro confirmou 19 e rejeitou 1. A lista completa, com cada razão, está em [results/faults.csv](results/faults.csv)
+e [results/faults.json](results/faults.json); cada candidato e seu destino estão em
+[results/fault-candidates.json](results/fault-candidates.json).
+
+| família | tipo | onde | palavras | evidência | introduzido por |
+|---|---|---|---|---|---|
+| remissão | refToInactive | art. 1.358-L, § 2º | § 5º do art. 1.358-J | provado | vetado na sanção; as palavras que remetem vieram com a mesma lei (Incluído pela Lei nº 13.777, de 2018) |
+| remissão | refToInactive | art. 1.559 | incisos III e IV do art. 1.557 | provado | Revogado (Lei nº 13.146, de 2015) (quebrou depois: as palavras que remetem ficaram como estavam) |
+| remissão | refToInactive | art. 1.560, III | incisos I a IV do art. 1.557 | provado | Revogado (Lei nº 13.146, de 2015) (quebrou depois: as palavras que remetem ficaram como estavam) |
+| remissão | refToInactive | art. 1.781 | art. 1.772 | provado | Revogado pela Lei n º 13.105, de 2015 (quebrou depois: as palavras que remetem ficaram como estavam) |
+| remissão | wrongReference | art. 1.182 | Sem prejuízo do disposto no art. 1.174 | citação provada, duas leituras concordam | Lei nº 10.406, de 2002 (texto original) |
+| remissão | wrongReference | art. 1.349 | especialmente convocada para o fim estabelecido no § 2 o do artigo ... | citação provada, duas leituras concordam | Lei nº 10.406, de 2002 (texto original) |
+| remissão | wrongReference | art. 1.829, I | (art. 1.640, parágrafo único) | palavras provadas, intenção lida | Lei nº 10.406, de 2002 (texto original) |
+| remissão | wrongReference | art. 1.943 | nas condições do artigo antecedente | citação provada, duas leituras concordam | Lei nº 10.406, de 2002 (texto original) |
+| redação | extraWord | art. 496, p.u. | Em ambos os casos | citação provada, duas leituras concordam | Lei nº 10.406, de 2002 (texto original) |
+| redação | extraWord | art. 1.078 | nos quatro meses seguintes à ao término do exercício social | citação provada, duas leituras concordam | Lei nº 10.406, de 2002 (texto original) |
+| redação | punctuation | art. 1.337 | Art. 1337. | provado |  |
+| redação | punctuation | art. 1.636 | Art 1.636. | provado |  |
+| redação | wrongWord | art. 301 | salvo as garantias prestadas por terceiros, exceto se este conhecia... | citação provada, duas leituras concordam | Lei nº 10.406, de 2002 (texto original) |
+| redação | wrongWord | art. 465 | Se o estipulante não der execução ao contrato preliminar | citação provada, duas leituras concordam | Lei nº 10.406, de 2002 (texto original) |
+| redação | wrongWord | art. 698 | com as pessoas com que houver tratado em nome do comitente | citação provada, duas leituras concordam | Lei nº 10.406, de 2002 (texto original) |
+| redação | wrongWord | art. 862 | ainda quando se houvesse abatido | citação provada, duas leituras concordam | Lei nº 10.406, de 2002 (texto original) |
+| redação | wrongWord | art. 872 | Nas despesas do enterro | citação provada, duas leituras concordam | Lei nº 10.406, de 2002 (texto original) |
+| redação | wrongWord | art. 890 | termos e formalidade prescritas | citação provada, duas leituras concordam | Lei nº 10.406, de 2002 (texto original) |
+| redação | wrongWord | art. 1.098, II | possuídas por sociedades ou sociedades por esta já controladas | citação provada, duas leituras concordam | Lei nº 10.406, de 2002 (texto original) |
+| redação | wrongWord | art. 1.117 | A deliberação dos sócios da sociedade incorporada deverá aprovar as... | citação provada, duas leituras concordam | Lei nº 10.406, de 2002 (texto original) |
+| redação | wrongWord | art. 1.187, p.u. | desde que se preceda, anualmente, à sua amortização | citação provada, duas leituras concordam | Lei nº 10.406, de 2002 (texto original) |
+| redação | wrongWord | art. 1.224 | se abstém de retornar a coisa | citação provada, duas leituras concordam | Lei nº 10.406, de 2002 (texto original) |
+| redação | wrongWord | art. 1.273 | Se a confusão, comissão ou adjunção se operou de má-fé | citação provada, duas leituras concordam | Lei nº 10.406, de 2002 (texto original) |
+| redação | wrongWord | art. 1.274 | à confusão, comissão ou adjunção aplicam-se as normas dos arts. 1.2... | citação provada, duas leituras concordam | Lei nº 10.406, de 2002 (texto original) |
+| redação | wrongWord | art. 1.339 | correspondentes as unidades imobiliárias | citação provada, duas leituras concordam | Lei nº 10.406, de 2002 (texto original) |
+| redação | wrongWord | art. 1.550, § 2º | em idade núbia | citação provada, duas leituras concordam | Lei nº 13.146, de 2015 |
+| redação | wrongWord | art. 1.573 | Podem caracterizar a impossibilidade da comunhão de vida a ocorrênc... | citação provada, duas leituras concordam | Lei nº 10.406, de 2002 (texto original) |
+| redação | wrongWord | art. 1.642, I | com as limitações estabelecida no inciso I do art. 1.647 | citação provada, duas leituras concordam | Lei nº 10.406, de 2002 (texto original) |
+| redação | wrongWord | art. 1.717 | constituídos como bem da família | citação provada, duas leituras concordam | Lei nº 10.406, de 2002 (texto original) |
+| redação | wrongWord | art. 1.792 | demostrando o valor dos bens herdados | citação provada, duas leituras concordam | Lei nº 10.406, de 2002 (texto original) |
+| redação | wrongWord | art. 1.968, § 2º | de preferencia aos outros | citação provada, duas leituras concordam | Lei nº 10.406, de 2002 (texto original) |
+| lógica | conflictingDefinition | art. 1.099 | Diz-se coligada ou filiada a sociedade de cujo capital outra socied... | citação provada, duas leituras concordam | Lei nº 10.406, de 2002 (texto original) |
+| lógica | gap | art. 599, p.u., III | de véspera, quando se tenha contratado por menos de sete dias. | citação provada, duas leituras concordam | Lei nº 10.406, de 2002 (texto original) |
+| desatualização | expired | art. 2.029 | Até dois anos após a entrada em vigor deste Código | citação provada, duas leituras concordam | Lei nº 10.406, de 2002 (texto original) |
+| desatualização | expired | art. 2.031 | até 11 de janeiro de 2007 | provado | Lei nº 11.127, de 2005 (redação) |
+| desatualização | expired | art. 2.042 | no prazo de um ano após a entrada em vigor deste Código | citação provada, duas leituras concordam | Lei nº 10.406, de 2002 (texto original) |
+| desatualização | heldUnconstitutional | art. 1.790 | A companheira ou o companheiro participará da sucessão do outro, qu... | vigência provada, decisão registrada | Lei nº 10.406, de 2002 (texto original) |
+| desatualização | staleName | art. 1.071, VIII | o pedido de concordata. | citação provada, duas leituras concordam | Lei nº 10.406, de 2002 (texto original) (as palavras; o instituto que nomeiam foi extinto depois) |
+| desatualização | staleName | art. 1.072, § 4º | concordata preventiva | citação provada, duas leituras concordam | Lei nº 10.406, de 2002 (texto original) (as palavras; o instituto que nomeiam foi extinto depois) |
+| desatualização | staleName | art. 1.103, VII | confessar a falência da sociedade e pedir concordata | citação provada, duas leituras concordam | Lei nº 10.406, de 2002 (texto original) (as palavras; o instituto que nomeiam foi extinto depois) |
+| desatualização | supersededByAmendment | art. 1.571, III | pela separação judicial; | vigência provada, decisão registrada | Emenda Constitucional nº 66, de 2010 (quebrou depois) |
+| desatualização | supersededByAmendment | art. 1.580 | Decorrido um ano do trânsito em julgado da sentença que houver decr... | vigência provada, decisão registrada | Emenda Constitucional nº 66, de 2010 (quebrou depois) |
+| desatualização | supersededByAmendment | art. 1.580, § 2º | no caso de comprovada separação de fato por mais de dois anos | vigência provada, decisão registrada | Emenda Constitucional nº 66, de 2010 (quebrou depois) |
+
+Evidência: **provado** significa que o núcleo verifica o próprio defeito a partir da estrutura ou das palavras
+oficiais. **Palavras provadas, intenção lida**: o núcleo verifica que as palavras da remissão compartilham um termo
+com o dispositivo pretendido e não com o citado; que seja esse o pretendido é a leitura. **Citação provada, duas
+leituras concordam**: o núcleo verifica que as palavras citadas estão naquele lugar; o que há de errado com elas é o
+juízo dos leitores. **Vigência provada, decisão registrada**: o núcleo verifica que a compilação ainda imprime o
+dispositivo como vigente (e, no art. 1.790, que a própria nota dela cita o caso); a decisão do Supremo é registrada,
+não provada. "Introduzido por" vem das notas da compilação ao lado do dispositivo; "texto original" significa que o
+dispositivo não traz nota de alteração.
+
+O que a lista mostra:
+
+- **A maioria dos defeitos nasceu com o Código.** 32 dos 43 estão em palavras que a compilação registra como texto
+  original de 2002, e vários dos erros de redação são desvios do Código de 1916, cuja redação o texto de 2002
+  aproveitou ("abstido" virou "abatido" no art. 862; "retomar" virou "retornar" no art. 1.224; "As despesas" virou
+  "Nas despesas" no art. 872; "comistão" virou "comissão" nos arts. 1.273 e 1.274). O "Em ambos os casos" do art.
+  496, que sobrou quando o projeto perdeu sua segunda hipótese, é o que o Enunciado 177 do Conselho da Justiça
+  Federal já manda desconsiderar; a remissão do art. 1.829, I ao art. 1.640 para o regime da separação obrigatória do
+  art. 1.641 é um erro há muito apontado pela doutrina.
+- **Leis posteriores quebraram o que estava certo.** O Estatuto da Pessoa com Deficiência (Lei nº 13.146/2015)
+  revogou o art. 1.557, IV e deixou os arts. 1.559 e 1.560, III remetendo a ele; o Código de Processo Civil de 2015
+  revogou o art. 1.772 e deixou o art. 1.781 remetendo a ele; a Lei nº 13.146/2015 também escreveu "idade núbia" por
+  "idade núbil" no art. 1.550, § 2º. A lei de falências de 2005 (Lei nº 11.101) extinguiu a concordata que três
+  dispositivos ainda nomeiam.
+- **A Constituição e o Supremo ultrapassaram parte dele.** O art. 1.790 (sucessão do companheiro) é impresso como
+  vigente, embora o Supremo Tribunal Federal o tenha declarado inconstitucional; os arts. 1.571, III e 1.580 ainda
+  fazem o divórcio esperar a separação judicial, que a Emenda Constitucional nº 66/2010 suprimiu.
+- **Normas transitórias esgotadas.** Os arts. 2.029, 2.031 e 2.042 ainda enunciam prazos que venceram entre 2004 e
+  2007.
+
+### Modelos
+
+Provados sobre pequenos modelos das disposições, cada um ligado às suas palavras por uma citação provada
+(`BrLaw/Logic/`):
+
+- **Capacidade (arts. 3º, 4º, 5º).** As três classes por idade, absolutamente incapaz, relativamente incapaz e
+  capaz, cobrem cada idade uma única vez (`capacity_partition`). Lido estritamente, "maiores de dezesseis" deixaria
+  quem tem exatamente dezesseis anos em classe nenhuma (`strict_reading_gap`); a contagem do Código em anos completos
+  fecha essa lacuna. A emancipação por concessão alcança exatamente os menores relativamente incapazes.
+- **A idade de dezesseis anos** é um único número nos seis dispositivos que a nomeiam: arts. 3º, 4º I, 5º p.u. I,
+  1.517, 1.552 e 1.560 § 1º (`sixteen_everywhere`).
+- **Casamento abaixo da idade núbil.** Desde a Lei nº 13.811/2019, o art. 1.520 o proíbe "em qualquer caso", mas o
+  art. 1.551 ainda impede a anulação por motivo de idade quando resultou gravidez: há um casamento proibido que o
+  Código não anula (`forbidden_yet_unannullable`). Não é contradição, as duas regras podem ser cumpridas; a exceção da
+  gravidez que a lei de 2019 tirou do art. 1.520 sobrevive no art. 1.551.
+- **Sucessão.** Concorrendo só com colaterais, o companheiro do art. 1.790 sempre recebe menos do que receberia um
+  cônjuge (`companion_less_than_spouse`), a diferença que o Supremo derrubou. E, lido como diz o caput, o art. 1.790
+  com o art. 1.844 deixa os bens não onerosos de um companheiro sozinho para ninguém.
+- **Prescrição (arts. 205, 206).** O § n do art. 206 fixa n anos, de 1 a 5, cada um menor que os dez do art. 205.
+
+## Compilação
+
+É preciso Lean 4.23.0 (fixado em `lean-toolchain`) e Python 3 (só a biblioteca padrão).
+
+```sh
+lake build BrLaw          # cada teorema, verificado pelo núcleo
+sh tools/build-all.sh     # regera tudo a partir da página-fonte, compila e audita
+```
+
+Nenhum `sorry`, `native_decide` ou `admit` (`tools/no_sorry.py` verifica). Cada teorema sobre os dados é provado por
+`decide +kernel`, que o núcleo verifica por avaliação: a maioria não depende de axioma algum, os demais só de
+`propext`. Os teoremas dos modelos usam `omega` e `simp`, que usam os axiomas padrão do Lean (`propext`,
+`Quot.sound`, `Classical.choice`). `tools/axioms.lean` imprime os axiomas de cada teorema principal; a compilação
+limpa que vale, cerca de um minuto e meio e 6,6 GB de memória no pico, está registrada em
+[results/build-log.txt](results/build-log.txt).
+
+## Reprodução a partir da fonte oficial
+
+Ver [REPRODUCE.md](REPRODUCE.md).
+
+## Fontes e procedência
+
+- O Código Civil: Presidência da República, Casa Civil, Subchefia para Assuntos Jurídicos, texto compilado,
+  `https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm`, lido em 8 de dezembro de 2026. A página lida
+  está em `data/source/`; seu SHA-256 está em `data/cc.json` e em `BrLaw/Code.lean`.
+- A compilação não é o texto oficial. A própria página diz: "Este texto não substitui o publicado no DOU de
+  11.1.2002". O texto oficial é o publicado no Diário Oficial da União, com suas alterações. Os erros de impressão
+  listados em Resultados são da compilação, conferidos com a própria página, não com o DOU.
+- As decisões judiciais são citadas a partir das notas da própria compilação ("Vide Recurso Extraordinário nº
+  878.694") e das teses publicadas pelo Supremo Tribunal Federal, como decisões registradas, não provas.
+- Licença: os textos de lei não são objeto de proteção autoral (Lei nº 9.610/1998, art. 8º, IV). Código: MIT, ver
+  [LICENSE](LICENSE).
+
+## Limites, ditos com clareza
+
+- **Um código.** Só o Código Civil. A Constituição, a Lei de Introdução às normas do Direito Brasileiro, o Código
+  de Processo Civil e o restante do direito federal não foram formalizados. As 8 remissões a outras leis foram lidas
+  e listadas, não conferidas com essas leis.
+- **A compilação, não o DOU.** A fonte é a compilação do Planalto, que diz não substituir o texto publicado no Diário
+  Oficial da União. Os dois erros de impressão são da compilação. Um defeito nas palavras é relatado como a
+  compilação as imprime.
+- **O analisador lê a página.** Cada teorema estrutural é sobre `data/cc.json`, que um programa leu do HTML. O núcleo
+  prova fatos sobre esses dados, não que os dados são a página. Três erros do analisador foram encontrados e
+  corrigidos durante o trabalho (um dispositivo revogado impresso "(revogado)" em minúsculas, outro impresso
+  "( Revogado)" com espaço, e notas de alteração impressas como texto e não como link); um foi apontado por um leitor
+  da camada de normas, que leu cada dispositivo, e os outros por varreduras nos dados. Cada defeito cita suas
+  palavras para que se possa conferi-las com a página oficial.
+- **As remissões são texto corrido.** O localizador é um programa. Seu censo achou certos todos os alvos que ele
+  produziu, com 19 remissões lidas só em parte (quase todas "artigos antecedentes" no plural) e 3 não lidas; essas 22
+  foram corrigidas em `data/refs-overrides.json` a partir da segunda leitura, e a correção consta do registro de cada
+  remissão. Uma remissão que o localizador não viu não é verificada.
+- **A camada de normas é uma leitura.** O núcleo prova a forma da codificação (lugar, citação, remissões, cobertura),
+  não seu conteúdo. O conteúdo foi lido por um modelo e conferido por um segundo, que julgou 90,5% dos dispositivos
+  certos em todos os campos e corrigiu o resto; não houve terceira leitura completa, então restam erros. As normas
+  são dados, não uma lógica: nenhum conflito entre normas é encontrado por cálculo sobre elas. Os defeitos lógicos
+  foram achados pelos leitores, e só entram os que duas leituras confirmam.
+- **Defeitos achados por leitura são registrados, não provados.** Uma palavra errada, um nome desatualizado, uma
+  remissão desviada, uma lacuna: para esses, o núcleo prova que as palavras estão lá e os leitores concordam sobre o
+  que há de errado com elas. O juízo é deles.
+- **As decisões do Supremo foram curadas, não levantadas.** Duas linhas de decisões estão registradas: o art. 1.790
+  (declarado inconstitucional, Temas 498 e 809) e os dispositivos da separação judicial (EC nº 66/2010, Tema 1.053).
+  Decisões que dão a um dispositivo interpretação conforme a Constituição sem derrubá-lo (por exemplo sobre o art.
+  1.723 e a união entre pessoas do mesmo sexo, ou sobre o art. 1.641, II) não são defeitos e não estão listadas. Não
+  foi construída uma tabela completa das decisões do Supremo sobre o Código.
+- **Os modelos são pequenos.** `BrLaw/Logic/` modela poucas disposições. Cada modelo é uma leitura ligada às
+  palavras por uma citação provada; seus teoremas são provas sobre o modelo, não sobre a lei além dele.
+- **Não feito, na fila:** revisar o projeto de reforma do Código (PL nº 4/2025, no Senado) como a Lexifina revisou o
+  H.R. 930; uma terceira leitura completa da camada de normas; rastrear cada defeito por todo o histórico de leis
+  alteradoras além das notas da compilação; o mesmo trabalho para o Código de Processo Civil e a Constituição.
