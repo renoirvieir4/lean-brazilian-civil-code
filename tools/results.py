@@ -60,6 +60,8 @@ def main():
         "faults": {
             "total": len(faults),
             "byKind": Counter(f["kind"] for f in faults),
+            "byOrigin": Counter(f.get("origin", "") for f in faults),
+            "lawByKind": Counter(f["kind"] for f in faults if f.get("origin") == "law"),
             "proved": sum(1 for f in faults if f["evidence"]["type"] in ("inactive", "missing", "drafting", "pastDate", "figure", "duplicate", "gap")),
             "recorded": sum(1 for f in faults if f["evidence"]["type"] in ("held", "amendment", "reading", "misaimed")),
         },
@@ -67,6 +69,10 @@ def main():
             "total": len(rules), "byKind": Counter(r["kind"] for r in rules),
             "unitsEncoded": len({(r["art"], r["path"]) for r in rules}),
         },
+        "originAudit": (lambda o: {"unitsChecked": o["units"]["unitsChecked"],
+                                   "unitsNotInCompilationPage": len(o["units"]["notInCompilation"]),
+                                   "unannotatedUnitsNotInEnactedText": len(o["units"]["unannotatedNotInEnacted"])}
+                        )(load("results/fault-origin.json")),
         "secondReading": {
             "batchesReviewed": len(reviews),
             "units": len(rv_units),

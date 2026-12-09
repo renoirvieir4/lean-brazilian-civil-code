@@ -409,10 +409,10 @@ def art_1_584 : Art :=
     status := .inForce,
     units := [
     { path := "", status := .inForce, printed := "Art. 1.584.",
-      words := "A guarda, unilateral ou compartilhada, poderá ser:.",
+      words := "A guarda, unilateral ou compartilhada, poderá ser:",
       notes := ["Redação dada pela Lei nº 11.698, de 2008"] },
     { path := "I", status := .inForce, printed := "I -",
-      words := "requerida, por consenso, pelo pai e pela mãe, ou por qualquer deles, em ação autônoma de separação, de divórcio, de dissolução de união estável ou em medida cautelar;.",
+      words := "requerida, por consenso, pelo pai e pela mãe, ou por qualquer deles, em ação autônoma de separação, de divórcio, de dissolução de união estável ou em medida cautelar;",
       notes := ["Incluído pela Lei nº 11.698, de 2008"] },
     { path := "II", status := .inForce, printed := "II -",
       words := "decretada pelo juiz, em atenção a necessidades específicas do filho, ou em razão da distribuição de tempo necessário ao convívio deste com o pai e com a mãe.",

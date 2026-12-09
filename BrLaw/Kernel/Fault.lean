@@ -113,6 +113,15 @@ def Evidence.proves : Evidence → Bool
   | .misaimed .. => false
   | _ => true
 
+/-- Where a fault comes from. `law`: the faulty words are in the law as enacted (the Code as published in the DOU in
+2002, or the amending law that gave the unit its words), so the inconsistency is the law's own. `compilation`: the
+words are in the Planalto compilation read here but not in the enacted text, so the slip is the compiler's. Decided by
+`tools/verify_faults.py` against independent sources, and recorded, not proved. (A third origin, this project's own
+implementation, would be a bug to fix, not a fault to list; the audit found none among the listed faults.) -/
+inductive Origin where
+  | law | compilation
+  deriving DecidableEq, Repr, Inhabited
+
 structure Fault where
   id : String
   kind : FaultKind
@@ -125,6 +134,9 @@ structure Fault where
   note : String := ""
   /-- the law that gave the faulty words, or that broke them later (from the compilation's notes), "" if unknown -/
   introducedBy : String := ""
+  /-- the law or the compilation, and why (`tools/verify_faults.py`) -/
+  origin : Origin := .law
+  originReason : String := ""
   deriving Repr, Inhabited
 
 /-- A fault holds when its site exists, its words occur at the site (or are the site's designation), and its

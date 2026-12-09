@@ -1898,12 +1898,12 @@ def items : List Item := [
   { loc := { art := 2086, label := "2.041", idx := 0, path := "" },
     rules := [
       { kind := .other, who := "sucessões abertas antes da vigência deste Código",
-        what := "Regra transitória: as disposições deste Código sobre a ordem da vocação hereditária (arts. 1.829 a 1.844) não se aplicam às sucessões abertas antes de sua vigência, que seguem a lei anterior.",
+        what := "Regra transitória: as disposições deste Código sobre a ordem da vocação hereditária (arts. 1.829 a 1.844) não se aplicam às sucessões abertas antes de sua vigência, que seguem a lei anterior (o Código Civil de 1916, Lei nº 3.071, de 1º de janeiro de 1916).",
         cond := ["sucessão aberta antes da vigência deste Código"], exc := [],
         when := "", amt := "", scope := "",
         refs := [{ art := 1874, label := "1.829", idx := 0, path := "" }, { art := 1889, label := "1.844", idx := 0, path := "" }],
-        quote := "As disposições deste Código relativas à ordem da vocação hereditária (arts. 1.829 a 1.844) não se aplicam à sucessão aberta antes de sua vigência, prevalecendo o disposto na lei anterior." }],
-    note := "" },
+        quote := "As disposições deste Código relativas à ordem da vocação hereditária (arts. 1.829 a 1.844) não se aplicam à sucessão aberta antes de sua vigência, prevalecendo o disposto na lei anterior (Lei n o 3.071, de 1 o de janeiro de 1916)." }],
+    note := "Quote and statement corrected after the parser fix of the implementation audit: the parser had dropped the citation \"(Lei nº 3.071, de 1º de janeiro de 1916)\", printed as a link, from these words." },
   { loc := { art := 2087, label := "2.042", idx := 0, path := "" },
     rules := [
       { kind := .other, who := "testador",

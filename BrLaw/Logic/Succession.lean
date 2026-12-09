@@ -49,14 +49,26 @@ theorem quotes :
 theorem companion_less_than_spouse (e : Estate) (h : 0 < e.o + e.p) : companionShare3 e < 3 * spouseShare e := by
   unfold companionShare3 spouseShare; omega
 
-/-- Who takes the non-onerous goods `p` when a companion survives and no relative does. Under the caput reading, the
-companion takes only `o`; art. 1.844 sends the estate to the Municipality only if no companion survives. -/
-def companionTakesOther (caputGoverns : Bool) : Bool := !caputGoverns
-def municipalityTakes (companionSurvives : Bool) : Bool := !companionSurvives
+/-- A companion survives and no relative does. Art. 1.844: the estate goes to the Municipality only "não sobrevivendo
+cônjuge, ou companheiro, nem parente algum sucessível", so here it takes nothing. -/
+def municipalityShare (companionSurvives : Bool) (e : Estate) : Nat := if companionSurvives then 0 else e.o + e.p
 
-theorem caput_reading_leaves_goods_to_no_one :
-    companionTakesOther true = false ∧ municipalityTakes true = false := ⟨rfl, rfl⟩
+/-- Art. 1.790, IV ("terá direito à totalidade da herança") read under its caput, which confines the companion to
+"os bens adquiridos onerosamente na vigência da união estável": the companion takes the onerous goods. -/
+def companionShareCaput (e : Estate) : Nat := e.o
 
-theorem fourth_reading_closes_gap : companionTakesOther false = true := rfl
+/-- Art. 1.790, IV read over its caput: the companion takes the whole estate. -/
+def companionShareFourth (e : Estate) : Nat := e.o + e.p
+
+/-- Under the caput reading, what the companion and the Municipality take together falls short of the estate whenever
+there are goods not acquired onerously during the union: those goods go to no one. -/
+theorem caput_reading_leaves_goods_to_no_one (e : Estate) (h : 0 < e.p) :
+    companionShareCaput e + municipalityShare true e < e.o + e.p := by
+  unfold companionShareCaput municipalityShare; simp; omega
+
+/-- Under the reading of inciso IV over the caput, the whole estate is taken. -/
+theorem fourth_reading_closes_gap (e : Estate) :
+    companionShareFourth e + municipalityShare true e = e.o + e.p := by
+  unfold companionShareFourth municipalityShare; simp
 
 end BrLaw.Logic.Succession

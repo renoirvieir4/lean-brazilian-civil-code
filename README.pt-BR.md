@@ -12,6 +12,33 @@ estão listados com sua evidência e, quando a compilação o registra, com a le
 
 *Read in English: [README.md](README.md).*
 
+## Inconsistências encontradas na lei
+
+**42 inconsistências no próprio Código Civil**, cada uma conferida com o texto como promulgado (o Código como
+publicado no Diário Oficial da União em 2002, ou a lei alteradora que escreveu as palavras), nenhuma delas produto
+deste projeto (ver [Da lei ou da implementação?](#da-lei-ou-da-implementação-verificação-de-cada-defeito)):
+
+- **8 remissões que não levam aonde deveriam.** Quatro remetem a dispositivos que não estão mais em vigor: o art.
+  1.781 remete ao art. 1.772, revogado pelo Código de Processo Civil de 2015; os arts. 1.559 e 1.560, III remetem ao
+  art. 1.557, IV, revogado pelo Estatuto da Pessoa com Deficiência (Lei nº 13.146/2015); o art. 1.358-L, § 2º remete
+  a um parágrafo vetado na mesma lei que criou os dois (Lei nº 13.777/2018). Quatro remetem a dispositivo vigente que
+  não pode ser o pretendido: art. 1.829, I (art. 1.640, p.u., para o regime da separação obrigatória do art. 1.641),
+  arts. 1.182, 1.349 e 1.943.
+- **22 erros de redação** cujo sentido continua claro, entre eles "idade núbia" por "idade núbil" (art. 1.550, § 2º,
+  escrito pela Lei nº 13.146/2015), "comissão" por "comistão" (arts. 1.273 e 1.274), "abatido" por "abstido" (art.
+  862), "Em ambos os casos" onde há um só caso (art. 496, p.u.), "demostrando" (art. 1.792) e "Art. 1337." impresso
+  sem o ponto do milhar.
+- **2 defeitos lógicos**: "coligada" definida de dois modos incompatíveis (arts. 1.097 e 1.099), e um prazo de aviso
+  que nenhum inciso do art. 599 alcança.
+- **10 dispositivos desatualizados**: o art. 1.790 impresso como vigente, embora o Supremo Tribunal Federal o tenha
+  declarado inconstitucional; os arts. 1.571, III e 1.580 ainda fazendo o divórcio esperar a separação judicial, que a
+  Emenda Constitucional nº 66/2010 suprimiu; três dispositivos que ainda nomeiam a concordata, extinta pela Lei nº
+  11.101/2005; três prazos transitórios (arts. 2.029, 2.031 e 2.042) há muito esgotados.
+
+Um erro a mais, "Art 1.636." sem o ponto de "Art.", está só na compilação do Planalto, não na lei, e é listado à
+parte. A lista completa, com as palavras, a evidência e a lei que introduziu cada defeito, está abaixo e em
+[results/faults.csv](results/faults.csv).
+
 ## Propósito
 
 As leis são alteradas por décadas, por mãos diferentes, e o texto se desencontra: uma remissão fica apontando para
@@ -107,6 +134,7 @@ Notação dos caminhos (`path`): `""` o caput, `"I"` inciso I do caput, `"I/a"` 
 | `BrLaw/Logic/` | modelos, escritos à mão, de algumas disposições |
 | `tools/` | o analisador, o localizador de remissões, os geradores, as verificações, o script de compilação |
 | `data/` | a página-fonte, o Código analisado, as remissões, os defeitos curados e as confirmações dos leitores |
+| `data/source2/` | as fontes independentes com que cada defeito foi conferido: o texto promulgado, as leis alteradoras, o Código de 1916 |
 | `review/` | especificações, entradas, codificações e registros dos leitores: tudo o que está por trás da camada de normas e do censo de remissões |
 | `results/` | listas e contagens geradas, e o registro da compilação |
 
@@ -124,7 +152,7 @@ As contagens são geradas pelas ferramentas a partir da página oficial, não di
 - Números impressos em algarismos e por extenso: 23
 - Normas tipadas: 4.189, cobrindo todos os 3.764 dispositivos vigentes (188 deles são frases introdutórias ou
   dispositivos sem norma própria, cada um com uma nota dizendo por quê)
-- Defeitos: 43, listados abaixo, cada um com sua evidência
+- Defeitos: 43, listados abaixo, cada um com sua evidência: 42 na própria lei, 1 só na compilação
 
 ## Como a verificação funciona
 
@@ -178,8 +206,9 @@ O núcleo prova a numeração do Código contra as regras da LC nº 95/1998 e n�
 os artigos vão de 1 a 2.046, cada artigo acrescido com a letra seguinte à do anterior (48-A, 49-A, 1.358-A a
 1.358-U, 1.368-A a 1.368-F, 1.510-A a 1.510-E...); nenhuma designação é saltada ou repetida dentro de um artigo;
 nenhum artigo ou parágrafo viola a regra do ordinal até o nono e cardinal a partir do décimo; nenhum artigo tem um
-"§ 1º" sozinho ou um "parágrafo único" ao lado de parágrafos numerados. Os dois erros de impressão abaixo estão na
-página da compilação, não na numeração.
+"§ 1º" sozinho ou um "parágrafo único" ao lado de parágrafos numerados. Os dois erros de impressão abaixo estão no
+modo como duas designações são impressas, não na numeração: um está no texto promulgado (art. 1.337), o outro só na
+compilação (art. 1.636).
 
 ### Todo número por extenso concorda
 
@@ -217,13 +246,15 @@ leitura acertou de 86% a 94% dos dispositivos.
 
 ### Defeitos
 
-43 defeitos. Um defeito achado por leitura só entra na lista quando duas leituras independentes concordam: o
+43 defeitos: 42 na própria lei, 1 só na compilação. Um defeito achado por leitura só entra na lista quando duas leituras independentes concordam: o
 primeiro leitor apontou 22 candidatos, dos quais o segundo confirmou 14 e rejeitou 8 (entre eles duas alegadas
 contradições e três alegados conflitos de números, que eram na verdade uma regra e sua exceção especial, ou duas
 regras sobre matérias diferentes, que podem ser cumpridas juntas); o segundo leitor acrescentou 20, dos quais um
 terceiro confirmou 19 e rejeitou 1. A lista completa, com cada razão, está em [results/faults.csv](results/faults.csv)
 e [results/faults.json](results/faults.json); cada candidato e seu destino estão em
 [results/fault-candidates.json](results/fault-candidates.json).
+
+**Na lei** (42):
 
 | família | tipo | onde | palavras | evidência | introduzido por |
 |---|---|---|---|---|---|
@@ -237,8 +268,7 @@ e [results/faults.json](results/faults.json); cada candidato e seu destino estã
 | remissão | wrongReference | art. 1.943 | nas condições do artigo antecedente | citação provada, duas leituras concordam | Lei nº 10.406, de 2002 (texto original) |
 | redação | extraWord | art. 496, p.u. | Em ambos os casos | citação provada, duas leituras concordam | Lei nº 10.406, de 2002 (texto original) |
 | redação | extraWord | art. 1.078 | nos quatro meses seguintes à ao término do exercício social | citação provada, duas leituras concordam | Lei nº 10.406, de 2002 (texto original) |
-| redação | punctuation | art. 1.337 | Art. 1337. | provado |  |
-| redação | punctuation | art. 1.636 | Art 1.636. | provado |  |
+| redação | punctuation | art. 1.337 | Art. 1337. | provado | Lei nº 10.406, de 2002 (texto original) |
 | redação | wrongWord | art. 301 | salvo as garantias prestadas por terceiros, exceto se este conhecia... | citação provada, duas leituras concordam | Lei nº 10.406, de 2002 (texto original) |
 | redação | wrongWord | art. 465 | Se o estipulante não der execução ao contrato preliminar | citação provada, duas leituras concordam | Lei nº 10.406, de 2002 (texto original) |
 | redação | wrongWord | art. 698 | com as pessoas com que houver tratado em nome do comitente | citação provada, duas leituras concordam | Lei nº 10.406, de 2002 (texto original) |
@@ -271,6 +301,12 @@ e [results/faults.json](results/faults.json); cada candidato e seu destino estã
 | desatualização | supersededByAmendment | art. 1.580 | Decorrido um ano do trânsito em julgado da sentença que houver decr... | vigência provada, decisão registrada | Emenda Constitucional nº 66, de 2010 (quebrou depois) |
 | desatualização | supersededByAmendment | art. 1.580, § 2º | no caso de comprovada separação de fato por mais de dois anos | vigência provada, decisão registrada | Emenda Constitucional nº 66, de 2010 (quebrou depois) |
 
+**Só na compilação, não na lei** (1):
+
+| família | tipo | onde | palavras | evidência | introduzido por |
+|---|---|---|---|---|---|
+| redação | punctuation | art. 1.636 | Art 1.636. | provado | a compilação do Planalto (não a lei) |
+
 Evidência: **provado** significa que o núcleo verifica o próprio defeito a partir da estrutura ou das palavras
 oficiais. **Palavras provadas, intenção lida**: o núcleo verifica que as palavras da remissão compartilham um termo
 com o dispositivo pretendido e não com o citado; que seja esse o pretendido é a leitura. **Citação provada, duas
@@ -282,8 +318,7 @@ dispositivo não traz nota de alteração.
 
 O que a lista mostra:
 
-- **A maioria dos defeitos nasceu com o Código.** 32 dos 43 estão em palavras que a compilação registra como texto
-  original de 2002, e vários dos erros de redação são desvios do Código de 1916, cuja redação o texto de 2002
+- **A maioria dos defeitos nasceu com o Código.** 33 dos 42 defeitos da lei estão no texto original de 2002, e vários dos erros de redação são desvios do Código de 1916, cuja redação o texto de 2002
   aproveitou ("abstido" virou "abatido" no art. 862; "retomar" virou "retornar" no art. 1.224; "As despesas" virou
   "Nas despesas" no art. 872; "comistão" virou "comissão" nos arts. 1.273 e 1.274). O "Em ambos os casos" do art.
   496, que sobrou quando o projeto perdeu sua segunda hipótese, é o que o Enunciado 177 do Conselho da Justiça
@@ -299,6 +334,37 @@ O que a lista mostra:
   fazem o divórcio esperar a separação judicial, que a Emenda Constitucional nº 66/2010 suprimiu.
 - **Normas transitórias esgotadas.** Os arts. 2.029, 2.031 e 2.042 ainda enunciam prazos que venceram entre 2004 e
   2007.
+
+### Da lei ou da implementação? Verificação de cada defeito
+
+Um defeito listado aqui poderia vir da lei, da compilação que o projeto lê ou do próprio projeto (seu analisador, seu
+localizador de remissões, seus leitores). Cada um foi conferido com fontes que o analisador nunca leu
+([tools/verify_faults.py](tools/verify_faults.py), resultado em [results/fault-origin.json](results/fault-origin.json),
+fontes em [data/source2/](data/source2/)):
+
+1. **As palavras estão na página.** As palavras citadas de cada defeito ocorrem na página bruta da compilação, lida
+   de novo (sem marcações, entidades decodificadas), e não só nos dados analisados: 43 de 43.
+2. **As palavras estão na lei como promulgada.** As palavras do dispositivo ocorrem na transcrição da Câmara dos
+   Deputados do Código como publicado no DOU de 11 de janeiro de 2002 ou, para dispositivo escrito por uma alteração,
+   nessa lei alteradora como publicada (Leis nºs 13.146/2015, 13.777/2018, 11.127/2005). Para as quatro remissões a
+   dispositivos fora de vigor, o dispositivo que revogou ou vetou foi encontrado na lei alteradora: Lei nº
+   13.146/2015, art. 123, V ("o inciso IV do art. 1.557"); Lei nº 13.105/2015, art. 1.072, II ("1.768 a 1.773"); Lei
+   nº 13.777/2018, que imprime o art. 1.358-J, § 5º como "(VETADO)". Resultado: **42 defeitos são da lei, 1 é da
+   compilação, 0 da implementação.**
+3. **Toda a análise confere com as fontes.** Cada um dos 3.764 dispositivos vigentes ocorre literalmente na página
+   da compilação, e cada dispositivo que a compilação não marca com alteração ocorre literalmente no texto promulgado
+   de 2002. Os dados sobre os quais o núcleo raciocina são a página, e a página coincide com a lei onde diz coincidir.
+4. **Fatos externos conferidos.** As teses do Supremo (Tema 809, RE 878.694, julgado em 10 de maio de 2017, com o
+   Tema 498; Tema 1.053, RE 1.167.478, julgado em 8 de novembro de 2023), o texto do Enunciado 177 do CJF sobre o art.
+   496 e as redações do Código de 1916 citadas acima (arts. 522, 1.332, 1.342 e o título "Da confusão, comistão e
+   adjunção") foram conferidos com seus textos publicados.
+
+A auditoria achou três falhas da implementação, já corrigidas. Nenhuma tinha produzido um defeito listado, mas
+alteravam os dados: o analisador descartava texto da lei impresso como link (o art. 2.041 perdia "(Lei nº 3.071, de
+1º de janeiro de 1916)", e sua norma foi recodificada a partir das palavras corrigidas), deixava um ponto solto onde
+uma nota ficava entre dois-pontos e ponto final (art. 1.584, caput e I) e lia mal uma nota cujo parêntese fica
+dividido em volta do link (art. 228, II). Um modelo também foi reforçado: o resultado dos arts. 1.790 e 1.844 agora
+prova que os quinhões ficam aquém da herança, onde antes comparava dois sinalizadores.
 
 ### Modelos
 
@@ -317,7 +383,8 @@ Provados sobre pequenos modelos das disposições, cada um ligado às suas palav
   gravidez que a lei de 2019 tirou do art. 1.520 sobrevive no art. 1.551.
 - **Sucessão.** Concorrendo só com colaterais, o companheiro do art. 1.790 sempre recebe menos do que receberia um
   cônjuge (`companion_less_than_spouse`), a diferença que o Supremo derrubou. E, lido como diz o caput, o art. 1.790
-  com o art. 1.844 deixa os bens não onerosos de um companheiro sozinho para ninguém.
+  com o art. 1.844 deixa os bens não onerosos de um companheiro sozinho para ninguém: os quinhões que os dois artigos
+  dão ficam aquém da herança sempre que houver tais bens (`caput_reading_leaves_goods_to_no_one`).
 - **Prescrição (arts. 205, 206).** O § n do art. 206 fixa n anos, de 1 a 5, cada um menor que os dez do art. 205.
 
 ## Compilação
@@ -346,8 +413,9 @@ Ver [REPRODUCE.md](REPRODUCE.md).
   `https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm`, lido em 8 de dezembro de 2026. A página lida
   está em `data/source/`; seu SHA-256 está em `data/cc.json` e em `BrLaw/Code.lean`.
 - A compilação não é o texto oficial. A própria página diz: "Este texto não substitui o publicado no DOU de
-  11.1.2002". O texto oficial é o publicado no Diário Oficial da União, com suas alterações. Os erros de impressão
-  listados em Resultados são da compilação, conferidos com a própria página, não com o DOU.
+  11.1.2002". Por isso cada defeito foi conferido com o texto promulgado: a transcrição da Câmara dos Deputados do
+  Código como publicado no DOU ("publicação original") e as leis alteradoras como publicadas pelo Planalto, salvas em
+  `data/source2/`.
 - As decisões judiciais são citadas a partir das notas da própria compilação ("Vide Recurso Extraordinário nº
   878.694") e das teses publicadas pelo Supremo Tribunal Federal, como decisões registradas, não provas.
 - Licença: os textos de lei não são objeto de proteção autoral (Lei nº 9.610/1998, art. 8º, IV). Código: MIT, ver
@@ -358,15 +426,17 @@ Ver [REPRODUCE.md](REPRODUCE.md).
 - **Um código.** Só o Código Civil. A Constituição, a Lei de Introdução às normas do Direito Brasileiro, o Código
   de Processo Civil e o restante do direito federal não foram formalizados. As 8 remissões a outras leis foram lidas
   e listadas, não conferidas com essas leis.
-- **A compilação, não o DOU.** A fonte é a compilação do Planalto, que diz não substituir o texto publicado no Diário
-  Oficial da União. Os dois erros de impressão são da compilação. Um defeito nas palavras é relatado como a
-  compilação as imprime.
+- **A compilação, depois o texto promulgado.** A estrutura é lida da compilação do Planalto, que diz não substituir o
+  texto publicado no Diário Oficial da União. Cada defeito foi depois conferido com uma transcrição do texto
+  promulgado, não com a imagem da página do DOU; onde as duas transcrições concordam (art. 1.337), o erro é tido como
+  da lei.
 - **O analisador lê a página.** Cada teorema estrutural é sobre `data/cc.json`, que um programa leu do HTML. O núcleo
-  prova fatos sobre esses dados, não que os dados são a página. Três erros do analisador foram encontrados e
-  corrigidos durante o trabalho (um dispositivo revogado impresso "(revogado)" em minúsculas, outro impresso
-  "( Revogado)" com espaço, e notas de alteração impressas como texto e não como link); um foi apontado por um leitor
-  da camada de normas, que leu cada dispositivo, e os outros por varreduras nos dados. Cada defeito cita suas
-  palavras para que se possa conferi-las com a página oficial.
+  prova fatos sobre esses dados, não que os dados são a página; a auditoria acima confere que são (cada dispositivo
+  vigente ocorre literalmente na página). Seis erros do analisador foram encontrados e corrigidos: três durante o
+  trabalho (um dispositivo revogado impresso "(revogado)" em minúsculas, outro "( Revogado)" com espaço, notas de
+  alteração impressas como texto), um apontado por um leitor da camada de normas, e três pela auditoria (texto da lei
+  impresso como link, pontos soltos deixados por notas, um parêntese dividido). Cada defeito cita suas palavras para
+  que se possa conferi-las com a página.
 - **As remissões são texto corrido.** O localizador é um programa. Seu censo achou certos todos os alvos que ele
   produziu, com 19 remissões lidas só em parte (quase todas "artigos antecedentes" no plural) e 3 não lidas; essas 22
   foram corrigidas em `data/refs-overrides.json` a partir da segunda leitura, e a correção consta do registro de cada

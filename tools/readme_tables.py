@@ -44,7 +44,8 @@ def intro_pt(t):
              .replace(" (the words; the institution they name was abolished later)", " (as palavras; o instituto que nomeiam foi extinto depois)")
              .replace(" (broke later: the citing words were left as they were)", " (quebrou depois: as palavras que remetem ficaram como estavam)")
              .replace("vetoed at sanction; the citing words came in with the same law", "vetado na sanção; as palavras que remetem vieram com a mesma lei")
-             .replace("(broke later)", "(quebrou depois)").replace("(redação)", "(redação)"))
+             .replace("(broke later)", "(quebrou depois)").replace("(redação)", "(redação)")
+             .replace("the Planalto compilation (not the law)", "a compilação do Planalto (não a lei)"))
 
 
 if PT:
@@ -52,7 +53,8 @@ if PT:
 else:
     print("| family | kind | where | words | evidence | introduced by |")
 print("|---|---|---|---|---|---|")
-for f in sorted(F, key=key):
+ONLY = "compilation" if "--compilation" in sys.argv else "law"
+for f in sorted((f for f in F if f.get("origin", "law") == ONLY), key=key):
     w = f["words"].replace("|", "\\|")
     w = w if len(w) <= 70 else w[:67] + "..."
     fam, ev, ib = FAM[f["kind"]], EV[f["evidence"]["type"]], f.get("introducedBy", "")

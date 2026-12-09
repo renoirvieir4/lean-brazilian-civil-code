@@ -13567,11 +13567,11 @@
      "path": "II",
      "kind": "inciso",
      "printed": "II -",
-     "words": ";",
+     "words": "",
      "notes": [
+      "Revogado",
       "Redação dada pela Lei nº 13.146, de 2015",
-      "Vigência",
-      "Revogado"
+      "Vigência"
      ],
      "status": "revoked",
      "line": "II - ( ⟦ Revogado); ⟧ ⟦ (Redação dada pela Lei nº 13.146, de 2015) ⟧ ⟦ (Vigência) ⟧"
@@ -13580,11 +13580,11 @@
      "path": "III",
      "kind": "inciso",
      "printed": "III -",
-     "words": ";",
+     "words": "",
      "notes": [
+      "Revogado",
       "Redação dada pela Lei nº 13.146, de 2015",
-      "Vigência",
-      "Revogado"
+      "Vigência"
      ],
      "status": "revoked",
      "line": "III - ⟦ (Revogado); ⟧ ⟦ (Redação dada pela Lei nº 13.146, de 2015) ⟧ ⟦ (Vigência) ⟧"
@@ -96537,7 +96537,7 @@
      "path": "",
      "kind": "caput",
      "printed": "Art. 1.584.",
-     "words": "A guarda, unilateral ou compartilhada, poderá ser:.",
+     "words": "A guarda, unilateral ou compartilhada, poderá ser:",
      "notes": [
       "Redação dada pela Lei nº 11.698, de 2008"
      ],
@@ -96548,7 +96548,7 @@
      "path": "I",
      "kind": "inciso",
      "printed": "I -",
-     "words": "requerida, por consenso, pelo pai e pela mãe, ou por qualquer deles, em ação autônoma de separação, de divórcio, de dissolução de união estável ou em medida cautelar;.",
+     "words": "requerida, por consenso, pelo pai e pela mãe, ou por qualquer deles, em ação autônoma de separação, de divórcio, de dissolução de união estável ou em medida cautelar;",
      "notes": [
       "Incluído pela Lei nº 11.698, de 2008"
      ],
@@ -122984,10 +122984,8 @@
      "path": "",
      "kind": "caput",
      "printed": "Art. 2.041.",
-     "words": "As disposições deste Código relativas à ordem da vocação hereditária (arts. 1.829 a 1.844) não se aplicam à sucessão aberta antes de sua vigência, prevalecendo o disposto na lei anterior.",
-     "notes": [
-      "Lei n o 3.071, de 1 o de janeiro de 1916"
-     ],
+     "words": "As disposições deste Código relativas à ordem da vocação hereditária (arts. 1.829 a 1.844) não se aplicam à sucessão aberta antes de sua vigência, prevalecendo o disposto na lei anterior (Lei n o 3.071, de 1 o de janeiro de 1916).",
+     "notes": [],
      "status": "inForce",
      "line": "Art. 2.041. As disposições deste Código relativas à ordem da vocação hereditária (arts. 1.829 a 1.844) não se aplicam à sucessão aberta antes de sua vigência, prevalecendo o disposto na lei anterior ⟦ (Lei n o 3.071, de 1 o de janeiro de 1916)⟧."
     }

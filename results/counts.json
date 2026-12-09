@@ -32,7 +32,7 @@
   }
  },
  "amendmentNotes": {
-  "unitsWithNotes": 495,
+  "unitsWithNotes": 494,
   "redacaoDada": 99,
   "incluido": 302,
   "revogado": 95
@@ -96,6 +96,23 @@
    "conflictingDefinition": 1,
    "gap": 1
   },
+  "byOrigin": {
+   "law": 42,
+   "compilation": 1
+  },
+  "lawByKind": {
+   "refToInactive": 4,
+   "wrongReference": 4,
+   "punctuation": 1,
+   "expired": 3,
+   "heldUnconstitutional": 1,
+   "supersededByAmendment": 3,
+   "staleName": 3,
+   "extraWord": 2,
+   "wrongWord": 19,
+   "conflictingDefinition": 1,
+   "gap": 1
+  },
   "proved": 7,
   "recorded": 36
  },
@@ -116,6 +133,11 @@
    "exemption": 155
   },
   "unitsEncoded": 3576
+ },
+ "originAudit": {
+  "unitsChecked": 3764,
+  "unitsNotInCompilationPage": 0,
+  "unannotatedUnitsNotInEnactedText": 0
  },
  "secondReading": {
   "batchesReviewed": 11,

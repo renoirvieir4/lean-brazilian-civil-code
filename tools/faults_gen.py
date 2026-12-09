@@ -124,11 +124,19 @@ def main():
                 (" (the words; the institution they name was abolished later)" if f["kind"] == "staleName" else "")
         faults.append(f)
 
+    # where each fault comes from: the law as enacted, or the compilation (tools/verify_faults.py); an implementation
+    # origin means this project misread the page, which must be fixed before the list is published
+    import verify_faults as VF  # noqa: E402
+    for f in faults:
+        f["origin"], f["originReason"] = VF.origin_of(f)
+        if f["origin"] == "implementation":
+            raise SystemExit(f"fault {f['id']} at {f['site']} comes from the implementation: {f['originReason']}")
     entries = []
     for f in faults:
         site, _ = loc(*f["site"])
         entries.append("  { id := %s, kind := .%s,\n    site := %s,\n    words := %s,\n    evidence := %s,\n    note := %s,\n    introducedBy := %s }" % (
             lstr(f["id"]), f["kind"], site, lstr(f["words"]), evidence_lean(f["evidence"], site), lstr(f.get("note", "")), lstr(f.get("introducedBy", ""))))
+        entries[-1] = entries[-1][:-2] + ",\n    origin := .%s, originReason := %s }" % (f["origin"], lstr(f["originReason"]))
     ref_pairs = [(f["site"][0] + ":" + f["site"][1], f["evidence"]["dst"][0] + ":" + f["evidence"]["dst"][1])
                  for f in faults if f["evidence"]["type"] in ("inactive", "missing")]
     lean = [G.HEADER.replace("data/cc.json", "data/faults-curated.json, data/faults-reading.json and data/refs.json"),
@@ -140,6 +148,9 @@ def main():
             "namespace BrLaw\n",
             "def faults : List Fault := [\n" + ",\n".join(entries) + "]\n",
             "theorem faults_length : faults.length = %d := by decide +kernel\n" % len(faults),
+            "/-- How many faults are the law's own, and how many the compilation's. -/\n"
+            "theorem faults_law : (faults.filter (·.origin == .law)).length = %d := by decide +kernel\n" % sum(f["origin"] == "law" for f in faults),
+            "theorem faults_compilation : (faults.filter (·.origin == .compilation)).length = %d := by decide +kernel\n" % sum(f["origin"] == "compilation" for f in faults),
             "theorem faults_ok : faults.all (Fault.ok code) = true := by decide +kernel\n",
             "/-- The reference faults are the failing references, no more and no fewer. -/\n"
             "theorem faults_cover_refs :\n    ((badRefs code refs).map (fun x => (x.1, x.2.1))).eraseDups =\n"
@@ -177,11 +188,11 @@ def main():
     (ROOT / "results/faults.json").write_text(json.dumps(faults, ensure_ascii=False, indent=1), encoding="utf-8")
     with open(ROOT / "results/faults.csv", "w", newline="", encoding="utf-8") as fh:
         w = csv.writer(fh)
-        w.writerow(["id", "kind", "article", "path", "words", "evidence", "proved", "introducedBy", "note"])
+        w.writerow(["id", "origin", "kind", "article", "path", "words", "evidence", "proved", "introducedBy", "originReason", "note"])
         for f in faults:
-            w.writerow([f["id"], f["kind"], f["site"][0], f["site"][1], f["words"], f["evidence"]["type"],
+            w.writerow([f["id"], f["origin"], f["kind"], f["site"][0], f["site"][1], f["words"], f["evidence"]["type"],
                         "yes" if f["evidence"]["type"] in ("inactive", "missing", "drafting", "pastDate", "figure", "duplicate", "gap") else "recorded",
-                        f.get("introducedBy", ""), f.get("note", "")])
+                        f.get("introducedBy", ""), f["originReason"], f.get("note", "")])
     print(len(faults), "faults;", len(figs), "figures")
 
 

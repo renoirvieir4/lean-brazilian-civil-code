@@ -898,8 +898,8 @@ def art_2_041 : Art :=
     status := .inForce,
     units := [
     { path := "", status := .inForce, printed := "Art. 2.041.",
-      words := "As disposições deste Código relativas à ordem da vocação hereditária (arts. 1.829 a 1.844) não se aplicam à sucessão aberta antes de sua vigência, prevalecendo o disposto na lei anterior.",
-      notes := ["Lei n o 3.071, de 1 o de janeiro de 1916"] }] }
+      words := "As disposições deste Código relativas à ordem da vocação hereditária (arts. 1.829 a 1.844) não se aplicam à sucessão aberta antes de sua vigência, prevalecendo o disposto na lei anterior (Lei n o 3.071, de 1 o de janeiro de 1916).",
+      notes := [] }] }
 
 def art_2_042 : Art :=
   { label := "2.042", num := 2042, suffix := "", ordinal := false, artDot := true,

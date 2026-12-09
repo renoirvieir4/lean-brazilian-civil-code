@@ -10,6 +10,7 @@ python3 -I tools/refs.py
 python3 -I tools/generate.py > /dev/null
 python3 -I tools/harvest_faults.py
 python3 -I tools/faults_gen.py
+python3 -I tools/verify_faults.py | grep "units checked"
 python3 -I tools/rules_gen.py
 lake build BrLaw 2>&1 | grep -v '^trace' | tail -3
 python3 -I tools/no_sorry.py

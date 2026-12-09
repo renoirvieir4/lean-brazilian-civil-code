@@ -23,6 +23,12 @@ curl -L -A "Mozilla/5.0" -H "Accept-Language: pt-BR" \
 
 A fresh copy will differ when the Code has been amended since; every count is regenerated from it.
 
+The independent sources each fault is checked against are in `data/source2/`: the Câmara dos Deputados transcription
+of the Code as published in the DOU (`camara-original.html`, from
+`https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-publicacaooriginal-1-pl.html`), the
+Planalto pages of the amending laws (Leis 13.146/2015, 13.105/2015, 13.777/2018, 11.127/2005), the Planalto page of the
+Code with superseded wording struck through, and the Civil Code of 1916 (`L3071.htm`).
+
 ## 2. Regenerate and build
 
 Python 3 (standard library only) and Lean 4.23.0 (pinned in `lean-toolchain`; install with
@@ -40,7 +46,8 @@ which runs, in order:
 | references | `tools/refs.py` (+ `data/refs-overrides.json`) | `data/refs.json` |
 | Lean data and checks | `tools/generate.py` | `BrLaw/Code/*.lean`, `BrLaw/Code.lean`, `BrLaw/Refs.lean`, `BrLaw/Checks.lean` |
 | faults found by reading | `tools/harvest_faults.py` | `data/faults-reading.json`, `results/fault-candidates.json` |
-| faults and figures | `tools/faults_gen.py` (+ `data/faults-curated.json`) | `BrLaw/Faults.lean`, `BrLaw/Figures.lean`, `results/faults.*` |
+| faults and figures | `tools/faults_gen.py` (+ `data/faults-curated.json`; each fault's origin from `tools/verify_faults.py`) | `BrLaw/Faults.lean`, `BrLaw/Figures.lean`, `results/faults.*` |
+| origin audit | `tools/verify_faults.py` (against `data/source2/`) | `results/fault-origin.json`: each fault's origin, and every unit checked against the page and the enacted text |
 | rules layer | `tools/rules_gen.py` (from `review/rules/out/`) | `BrLaw/Rules/B*.lean` |
 | proof | `lake build BrLaw` | every theorem checked by the kernel |
 | audit | `tools/no_sorry.py`, `tools/axioms.lean` | no forbidden tactic; the axioms each headline theorem uses |

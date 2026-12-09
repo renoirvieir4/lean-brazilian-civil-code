@@ -24,6 +24,12 @@ curl -L -A "Mozilla/5.0" -H "Accept-Language: pt-BR" \
 Uma cópia nova será diferente se o Código tiver sido alterado desde então; todas as contagens são regeradas a partir
 dela.
 
+As fontes independentes com que cada defeito é conferido estão em `data/source2/`: a transcrição da Câmara dos
+Deputados do Código como publicado no DOU (`camara-original.html`, de
+`https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-publicacaooriginal-1-pl.html`), as
+páginas do Planalto das leis alteradoras (Leis nºs 13.146/2015, 13.105/2015, 13.777/2018, 11.127/2005), a página do
+Planalto do Código com as redações anteriores riscadas, e o Código Civil de 1916 (`L3071.htm`).
+
 ## 2. Regerar e compilar
 
 Python 3 (só a biblioteca padrão) e Lean 4.23.0 (fixado em `lean-toolchain`; instale com
@@ -41,7 +47,8 @@ que roda, em ordem:
 | remissões | `tools/refs.py` (+ `data/refs-overrides.json`) | `data/refs.json` |
 | dados e verificações em Lean | `tools/generate.py` | `BrLaw/Code/*.lean`, `BrLaw/Code.lean`, `BrLaw/Refs.lean`, `BrLaw/Checks.lean` |
 | defeitos achados por leitura | `tools/harvest_faults.py` | `data/faults-reading.json`, `results/fault-candidates.json` |
-| defeitos e números por extenso | `tools/faults_gen.py` (+ `data/faults-curated.json`) | `BrLaw/Faults.lean`, `BrLaw/Figures.lean`, `results/faults.*` |
+| defeitos e números por extenso | `tools/faults_gen.py` (+ `data/faults-curated.json`; a origem de cada defeito vem de `tools/verify_faults.py`) | `BrLaw/Faults.lean`, `BrLaw/Figures.lean`, `results/faults.*` |
+| auditoria de origem | `tools/verify_faults.py` (contra `data/source2/`) | `results/fault-origin.json`: a origem de cada defeito, e cada dispositivo conferido com a página e com o texto promulgado |
 | camada de normas | `tools/rules_gen.py` (de `review/rules/out/`) | `BrLaw/Rules/B*.lean` |
 | prova | `lake build BrLaw` | cada teorema verificado pelo núcleo |
 | auditoria | `tools/no_sorry.py`, `tools/axioms.lean` | nenhuma tática proibida; os axiomas de cada teorema principal |

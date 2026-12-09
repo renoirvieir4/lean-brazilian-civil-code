@@ -83,6 +83,8 @@ def clean_markers(line):
 
 
 NOTE_RE = re.compile(A_OPEN + r"([^" + A_CLOSE + r"]*)" + A_CLOSE)
+NOTE_WORDS = re.compile(r"^(Reda[çc][ãa]o|Inclu[íi]d|Revogad|Revigorad|Renumerad|VETAD|Vetad|Vide|Vig[êe]ncia|"
+                        r"Produ[çc][ãa]o de efeito|Regulamento|Mensagem de veto)", re.I)
 
 
 def split_notes(line):
@@ -98,13 +100,20 @@ def split_notes(line):
 
     def take(m):
         inner = re.sub(r"\s+", " ", m.group(1)).strip()
-        if inner.startswith("(") and inner.endswith(")"):
-            for part in re.findall(r"\(([^()]*(?:\([^()]*\)[^()]*)*)\)", inner):
-                notes.append(part.strip())
-            return " "
-        if re.match(r"^(Vide|Vigência|Regulamento|Mensagem de veto|Produção de efeito)", inner):
-            notes.append(inner)
-            return " "
+        # the compiler's punctuation after a note sits inside the link: "(Redação dada pela Lei ...)."
+        core = inner.rstrip(" .;,")
+        if core.startswith("(") and core.endswith(")"):
+            parts = [p.strip() for p in re.findall(r"\(([^()]*(?:\([^()]*\)[^()]*)*)\)", core)]
+            # a parenthesised link is a note only when it reads as one; otherwise it is the law's own words, such
+            # as the citation "(Lei nº 3.071, de 1º de janeiro de 1916)" in art. 2.041, linked to that law
+            if parts and all(NOTE_WORDS.match(p) for p in parts):
+                notes.extend(parts)
+                return " "
+            return " " + inner + " "
+        if NOTE_WORDS.match(inner):
+            # a note whose opening parenthesis is printed outside the link: "( ⟦Revogado);⟧"
+            notes.append(inner.rstrip(" ();,."))
+            return ")" if inner.rstrip(" ;,.").endswith(")") else " "
         return " " + inner + " "
 
     words = NOTE_RE.sub(take, line)
@@ -115,6 +124,7 @@ def split_notes(line):
         for m in re.finditer(pat, words):
             notes.append(m.group(1).strip())
         words = re.sub(pat, " ", words)
+    words = re.sub(r"\(\s*\)", " ", words)  # the parentheses of a note split around its link
     words = re.sub(r"\s+", " ", words).strip()
     words = re.sub(r"\s+([;.,:])", r"\1", words)
     words = re.sub(r"\.(\s*\.)+", ".", words)  # a point left on each side of a removed note

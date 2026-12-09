@@ -12,6 +12,32 @@ evidence, and with the law that introduced them where the compilation records it
 
 *Leia em português: [README.pt-BR.md](README.pt-BR.md).*
 
+## Inconsistencies found in the law
+
+**42 inconsistencies in the Civil Code itself**, each checked against the text as enacted (the Code as published in
+the Diário Oficial da União in 2002, or the amending law that wrote the words), none of them an artifact of this
+project (see [Law or implementation?](#law-or-implementation-verifying-each-fault)):
+
+- **8 citations that lead nowhere they should.** Four cite provisions no longer in force: art. 1.781 cites art. 1.772,
+  revoked by the 2015 Code of Civil Procedure; arts. 1.559 and 1.560, III cite art. 1.557, IV, revoked by the
+  Estatuto da Pessoa com Deficiência (Lei 13.146/2015); art. 1.358-L, § 2º cites a paragraph vetoed in the same law
+  that enacted both (Lei 13.777/2018). Four cite a provision in force that cannot be the one meant: art. 1.829, I
+  (art. 1.640, p.u., for the mandatory separation regime of art. 1.641), arts. 1.182, 1.349 and 1.943.
+- **22 wording slips** whose meaning is still clear, among them "idade núbia" for "idade núbil" (art. 1.550, § 2º,
+  written by Lei 13.146/2015), "comissão" for "comistão" (arts. 1.273, 1.274), "abatido" for "abstido" (art. 862),
+  "Em ambos os casos" where there is one case (art. 496, p.u.), "demostrando" (art. 1.792), and "Art. 1337." printed
+  without its thousands point.
+- **2 logic faults**: "coligada" defined two incompatible ways (arts. 1.097 and 1.099), and a notice period no branch
+  of art. 599 reaches.
+- **10 outdated provisions**: art. 1.790 printed in force though the Supreme Federal Court held it unconstitutional;
+  arts. 1.571, III and 1.580 still making divorce wait on separação judicial, which Constitutional Amendment 66/2010
+  removed; three provisions still naming the concordata that Lei 11.101/2005 abolished; three transitional deadlines
+  (arts. 2.029, 2.031, 2.042) long spent.
+
+One more slip, "Art 1.636." without the point of "Art.", is in the Planalto compilation only, not in the law, and is
+listed separately. The full list, with the words, the evidence and the law that introduced each one, is below and in
+[results/faults.csv](results/faults.csv).
+
 ## Purpose
 
 Laws are amended for decades by different hands, and their text drifts: a citation is left pointing at a revoked
@@ -101,6 +127,7 @@ re-read.
 | `BrLaw/Logic/` | hand-written models of a few provisions |
 | `tools/` | the parser, the reference finder, the generators, the checks, the build script |
 | `data/` | the source page, the parsed Code, the references, the curated faults and the readers' confirmations |
+| `data/source2/` | the independent sources each fault was checked against: the enacted text, the amending laws, the 1916 Code |
 | `review/` | the readers' specs, inputs, encodings and logs: everything behind the rules layer and the reference census |
 | `results/` | generated lists and counts, and the build log |
 
@@ -119,7 +146,7 @@ Counts are generated from the official page by the tools, not typed by hand. Ful
 - Figures printed in digits and words: 23
 - Typed rules: 4,189, covering every one of the 3,764 units in force (188 of them lead-ins or units with no rule of
   their own, each with a note saying why)
-- Faults: 43, listed below, each with its evidence
+- Faults: 43, listed below, each with its evidence: 42 in the law itself, 1 in the compilation only
 
 ## How the checking works
 
@@ -170,7 +197,8 @@ The kernel proves the Code's numbering against the drafting rules of LC 95/1998 
 the articles run from 1 to 2.046 with every added article lettered after the one before it (48-A, 49-A, 1.358-A to
 1.358-U, 1.368-A to 1.368-F, 1.510-A to 1.510-E, ...); no designation is skipped or repeated inside any article; no
 article or paragraph breaks the ordinal-to-ninth, cardinal-from-tenth rule; no article has a lone "§ 1º" or a
-"parágrafo único" beside numbered paragraphs. The two printing slips below are in the compilation's page, not in the numbering.
+"parágrafo único" beside numbered paragraphs. The two printing slips below are in how two designations are printed,
+not in the numbering: one is in the enacted text (art. 1.337), the other only in the compilation (art. 1.636).
 
 ### Every figure agrees with its words
 
@@ -203,13 +231,15 @@ amounts (44), exceptions (37) and kind (31). By batch, the first reading was rig
 
 ### Faults
 
-43 faults. A fault found by reading is listed only when two independent readings agree on it: the first reader
+43 faults: 42 in the law itself, 1 in the compilation only. A fault found by reading is listed only when two independent readings agree on it: the first reader
 flagged 22 candidates, of which the second confirmed 14 and rejected 8 (among them two claimed contradictions and
 three claimed conflicting figures, each in fact a rule and its special exception, or two rules on different matters,
 that can both be followed); the second reader added 20, of which a third
 confirmed 19 and rejected 1. The full list, with every reason, is [results/faults.csv](results/faults.csv) and
 [results/faults.json](results/faults.json); every candidate and its fate is in
 [results/fault-candidates.json](results/fault-candidates.json).
+
+**In the law** (42):
 
 | family | kind | where | words | evidence | introduced by |
 |---|---|---|---|---|---|
@@ -223,8 +253,7 @@ confirmed 19 and rejected 1. The full list, with every reason, is [results/fault
 | reference | wrongReference | art. 1.943 | nas condições do artigo antecedente | quote proved, two readings agree | Lei nº 10.406, de 2002 (original text) |
 | wording | extraWord | art. 496, p.u. | Em ambos os casos | quote proved, two readings agree | Lei nº 10.406, de 2002 (original text) |
 | wording | extraWord | art. 1.078 | nos quatro meses seguintes à ao término do exercício social | quote proved, two readings agree | Lei nº 10.406, de 2002 (original text) |
-| wording | punctuation | art. 1.337 | Art. 1337. | proved |  |
-| wording | punctuation | art. 1.636 | Art 1.636. | proved |  |
+| wording | punctuation | art. 1.337 | Art. 1337. | proved | Lei nº 10.406, de 2002 (original text) |
 | wording | wrongWord | art. 301 | salvo as garantias prestadas por terceiros, exceto se este conhecia... | quote proved, two readings agree | Lei nº 10.406, de 2002 (original text) |
 | wording | wrongWord | art. 465 | Se o estipulante não der execução ao contrato preliminar | quote proved, two readings agree | Lei nº 10.406, de 2002 (original text) |
 | wording | wrongWord | art. 698 | com as pessoas com que houver tratado em nome do comitente | quote proved, two readings agree | Lei nº 10.406, de 2002 (original text) |
@@ -257,6 +286,12 @@ confirmed 19 and rejected 1. The full list, with every reason, is [results/fault
 | outdated | supersededByAmendment | art. 1.580 | Decorrido um ano do trânsito em julgado da sentença que houver decr... | in force proved, holding recorded | Emenda Constitucional nº 66, de 2010 (broke later) |
 | outdated | supersededByAmendment | art. 1.580, § 2º | no caso de comprovada separação de fato por mais de dois anos | in force proved, holding recorded | Emenda Constitucional nº 66, de 2010 (broke later) |
 
+**In the compilation only, not in the law** (1):
+
+| family | kind | where | words | evidence | introduced by |
+|---|---|---|---|---|---|
+| wording | punctuation | art. 1.636 | Art 1.636. | proved | the Planalto compilation (not the law) |
+
 Evidence: **proved** means the kernel checks the fault itself from the official structure or words. **Words proved,
 intent read**: the kernel checks that the citation's words share a term with the provision meant and not with the
 one cited; that it is the one meant is the reading. **Quote proved, two readings agree**: the kernel checks that the
@@ -267,8 +302,7 @@ notes beside the unit; "original text" means the unit carries no amendment note.
 
 What the list shows:
 
-- **Most faults were born with the Code.** 32 of the 43 sit in words the compilation records as the original text of
-  2002, and several of the wording slips are departures from the 1916 Code whose wording the 2002 text carried over ("abstido"
+- **Most faults were born with the Code.** 33 of the 42 faults in the law sit in the original text of 2002, and several of the wording slips are departures from the 1916 Code whose wording the 2002 text carried over ("abstido"
   became "abatido" in art. 862; "retomar" became "retornar" in art. 1.224; "As despesas" became "Nas despesas" in art.
   872; "comistão" became "comissão" in arts. 1.273 and 1.274). Art. 496's "Em ambos os casos", left behind when the
   bill lost its second case, is the one the Conselho da Justiça Federal's Enunciado 177 already tells courts to
@@ -282,6 +316,36 @@ What the list shows:
   force though the Supreme Federal Court held it unconstitutional; arts. 1.571, III and 1.580 still make divorce wait
   on separação judicial, which Constitutional Amendment 66/2010 removed.
 - **Spent transitional rules.** Arts. 2.029, 2.031 and 2.042 still state deadlines that ran out between 2004 and 2007.
+
+### Law or implementation? Verifying each fault
+
+A fault listed here could come from the law, from the compilation the project reads, or from the project itself
+(its parser, its reference finder, its readers). Each was checked against sources the parser never read
+([tools/verify_faults.py](tools/verify_faults.py), result in [results/fault-origin.json](results/fault-origin.json),
+sources in [data/source2/](data/source2/)):
+
+1. **The words are in the page.** Every fault's quoted words occur in the raw compilation page, read afresh (tags
+   stripped, entities decoded), not only in the parsed data: 43 of 43.
+2. **The words are in the law as enacted.** The unit's words occur in the Câmara dos Deputados transcription of the
+   Code as published in the DOU on 11 January 2002 or, for a unit an amendment wrote, in that amending law as
+   published (Leis 13.146/2015, 13.777/2018, 11.127/2005). For the four references to provisions not in force, the
+   revoking or vetoing provision is found in the amending law: Lei 13.146/2015, art. 123, V ("o inciso IV do art.
+   1.557"); Lei 13.105/2015, art. 1.072, II ("1.768 a 1.773"); Lei 13.777/2018, which prints art. 1.358-J, § 5º
+   "(VETADO)". Result: **42 faults are the law's own, 1 is the compilation's, 0 the implementation's.**
+3. **The whole parse matches the sources.** Every one of the 3,764 units in force occurs word for word in the
+   compilation page, and every unit the compilation marks with no amendment occurs word for word in the 2002 enacted
+   text. So the data the kernel reasons about is the page, and the page matches the law where it says it does.
+4. **Outside facts checked.** The Court's theses (Tema 809, RE 878.694, judged 10 May 2017, with Tema 498; Tema
+   1.053, RE 1.167.478, judged 8 November 2023), the text of CJF Enunciado 177 on art. 496, and the 1916 Code's
+   wordings cited above (arts. 522, 1.332, 1.342, and its heading "Da confusão, comistão e adjunção") were checked
+   against their published texts.
+
+The audit found three faults of the implementation, now corrected. None had produced a listed fault, but they had
+changed the data: the parser dropped law text printed as a link (art. 2.041 lost "(Lei nº 3.071, de 1º de janeiro
+de 1916)", and its rule was re-encoded from the corrected words), left a stray point where a note sat between a
+colon and a full stop (art. 1.584, caput and I), and misread a note whose parenthesis is split around its link (art.
+228, II). A model was also strengthened: the art. 1.790 / art. 1.844 result now proves that the shares fall short of
+the estate, where it first compared two flags.
 
 ### Models
 
@@ -299,7 +363,8 @@ Proved over small models of the provisions, each tied to its words by a proved q
   removed from art. 1.520 survives in art. 1.551.
 - **Succession.** With only collaterals surviving, the companion of art. 1.790 always takes less than a spouse would
   (`companion_less_than_spouse`), the difference the Court struck down. And read as its caput says, art. 1.790 with
-  art. 1.844 leaves a lone companion's non-onerous goods to no one.
+  art. 1.844 leaves a lone companion's non-onerous goods to no one: the shares the two articles give fall short of the
+  estate whenever there are such goods (`caput_reading_leaves_goods_to_no_one`).
 - **Prescription (arts. 205, 206).** § n of art. 206 sets n years, for n from 1 to 5, each shorter than art. 205's ten.
 
 ## Build
@@ -327,8 +392,9 @@ See [REPRODUCE.md](REPRODUCE.md).
   (texto compilado), `https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm`, read Dec 8, 2026. The
   page read is in `data/source/`; its SHA-256 is in `data/cc.json` and in `BrLaw/Code.lean`.
 - The compilation is not the official text. The page itself says so: "Este texto não substitui o publicado no DOU de
-  11.1.2002". The official text is the one published in the Diário Oficial da União, with its amendments. The
-  printing slips listed under Results are slips of the compilation, checked against its own page, not against the DOU.
+  11.1.2002". Every fault was therefore checked against the enacted text: the Câmara dos Deputados transcription of
+  the Code as published in the DOU ("publicação original") and the amending laws as published by Planalto, saved in
+  `data/source2/`.
 - Court decisions are cited from the compilation's own notes ("Vide Recurso Extraordinário nº 878.694") and from the
   Supreme Federal Court's published theses, as recorded holdings, not proofs.
 - Licence of the law: Brazilian statutes are not protected by copyright (Lei nº 9.610/1998, art. 8º, IV). Code: MIT,
@@ -339,15 +405,16 @@ See [REPRODUCE.md](REPRODUCE.md).
 - **One code.** This is the Civil Code only. The Constitution, the Lei de Introdução às normas do Direito Brasileiro,
   the Code of Civil Procedure and the rest of federal law are not formalized. The 8 citations of other laws are read
   and listed, not checked against those laws.
-- **The compilation, not the DOU.** The source is the Planalto compilation, which says it does not replace the text
-  published in the Diário Oficial da União. The two printing slips are slips of the compilation. A fault in the words
-  is reported as the compilation prints them.
+- **The compilation, then the enacted text.** The structure is read from the Planalto compilation, which says it does
+  not replace the text published in the Diário Oficial da União. Each fault was then checked against a transcription
+  of the enacted text, not against an image of the DOU page itself; where the two transcriptions agree (art. 1.337)
+  the slip is taken to be the law's.
 - **The parser reads the page.** Every structural theorem is about `data/cc.json`, which a program read from HTML.
-  The kernel proves facts about that data, not that the data is the page. Three parser errors were caught and
-  fixed during the build (a revoked unit printed "(revogado)" in lower case, one printed "( Revogado)" with a space,
-  and amendment notes printed as plain text rather than links); one was reported by a rules-layer reader, who read
-  every unit, and the others by sweeps over the parsed data. Each fault quotes its words so a reader can check them
-  against the official page.
+  The kernel proves facts about that data, not that the data is the page; the audit above checks that it is (every unit
+  in force occurs word for word in the page). Six parser errors were caught and fixed: three during the build (a
+  revoked unit printed "(revogado)" in lower case, one printed "( Revogado)" with a space, amendment notes printed as
+  plain text), one reported by a rules-layer reader, and three by the audit (law text printed as a link, stray points
+  left by notes, a split parenthesis). Each fault quotes its words so a reader can check them against the page.
 - **References are plain text.** The finder is a program. Its census found every target it produced right, with 19
   citations only partly read (mostly plural "artigos antecedentes") and 3 missed; those 22 are corrected in
   `data/refs-overrides.json` from the second reading, and the correction is stated in each reference's record. A
