@@ -14,7 +14,7 @@ estão listados com sua evidência e, quando a compilação o registra, com a le
 
 ## Inconsistências encontradas na lei
 
-**42 inconsistências no próprio Código Civil**, cada uma conferida com o texto como promulgado (o Código como
+**44 inconsistências no próprio Código Civil**, cada uma conferida com o texto como promulgado (o Código como
 publicado no Diário Oficial da União em 2002, ou a lei alteradora que escreveu as palavras), nenhuma delas produto
 deste projeto (ver [Da lei ou da implementação?](#da-lei-ou-da-implementação-verificação-de-cada-defeito)):
 
@@ -28,8 +28,11 @@ deste projeto (ver [Da lei ou da implementação?](#da-lei-ou-da-implementação
   escrito pela Lei nº 13.146/2015), "comissão" por "comistão" (arts. 1.273 e 1.274), "abatido" por "abstido" (art.
   862), "Em ambos os casos" onde há um só caso (art. 496, p.u.), "demostrando" (art. 1.792) e "Art. 1337." impresso
   sem o ponto do milhar.
-- **2 defeitos lógicos**: "coligada" definida de dois modos incompatíveis (arts. 1.097 e 1.099), e um prazo de aviso
-  que nenhum inciso do art. 599 alcança.
+- **4 defeitos lógicos**: "coligada" definida de dois modos incompatíveis (arts. 1.097 e 1.099); o art. 1.790, que
+  limita o companheiro sobrevivente aos bens adquiridos onerosamente no caput e lhe dá "a totalidade da herança" no
+  inciso IV, de modo que, lido como diz o caput, os demais bens não vão a ninguém (provado em Lean); o casamento abaixo
+  da idade núbil, proibido "em qualquer caso" desde 2019 (art. 1.520), sem sanção quando dele resultou gravidez (art.
+  1.551, provado em Lean); e um prazo de aviso que nenhum inciso do art. 599 alcança.
 - **10 dispositivos desatualizados**: o art. 1.790 impresso como vigente, embora o Supremo Tribunal Federal o tenha
   declarado inconstitucional; os arts. 1.571, III e 1.580 ainda fazendo o divórcio esperar a separação judicial, que a
   Emenda Constitucional nº 66/2010 suprimiu; três dispositivos que ainda nomeiam a concordata, extinta pela Lei nº
@@ -37,7 +40,35 @@ deste projeto (ver [Da lei ou da implementação?](#da-lei-ou-da-implementação
 
 Um erro a mais, "Art 1.636." sem o ponto de "Art.", está só na compilação do Planalto, não na lei, e é listado à
 parte. A lista completa, com as palavras, a evidência e a lei que introduziu cada defeito, está abaixo e em
-[results/faults.csv](results/faults.csv).
+[results/faults.csv](results/faults.csv), nas colunas dos relatórios da Lexifina ([results/SCHEMA.md](results/SCHEMA.md));
+contagens e mudanças estão em [REPORT.md](REPORT.md).
+
+## Defeitos lógicos: os cinco tipos que a Lexifina procurou
+
+Definições conflitantes, números conflitantes, normas conflitantes, definições circulares e condições vazias,
+procurados em todo o Código com os critérios e o padrão de evidência da Lexifina, e descritos um a um em
+**[LOGIC.md](LOGIC.md)** (em inglês):
+
+| tipo | encontrados | evidência |
+|---|---|---|
+| definições conflitantes | **1**: "coligada" é o gênero das sociedades ligadas no art. 1.097 e sinônimo de "filiada" (10% ou mais, sem controle) no art. 1.099, no mesmo capítulo, sem regra de prevalência | duas leituras concordam |
+| números conflitantes | nenhum | |
+| normas conflitantes | **1**: o caput do art. 1.790 (o companheiro só herda os bens adquiridos onerosamente) contra o seu inciso IV ("a totalidade da herança"); com o art. 1.844, a leitura do caput deixa os demais bens sem ninguém | provado sobre um modelo (`BrLaw.Logic.Succession`) |
+| definições circulares | nenhuma | |
+| condições vazias | nenhuma | |
+
+Duas lacunas os acompanham (um caso que a norma claramente quer cobrir e que nenhum de seus ramos alcança): os prazos
+de aviso do art. 599, e o casamento abaixo da idade núbil que o art. 1.551 deixa sem sanção (provado sobre um modelo).
+
+Como foram achados: um programa ([tools/logic_sweep.py](tools/logic_sweep.py)) reuniu todo lugar onde um dos cinco
+poderia estar, a partir das normas tipadas: as 278 definições agrupadas pelo termo que definem (113 cujo termo se
+repete nas próprias palavras), 58 pares de normas que fixam números diferentes para assuntos próximos, 109 pares de
+força oposta e 551 condições que fixam um limite, uma idade, um prazo ou um estado. Um primeiro leitor (Claude Haiku
+5.5) percorreu cada candidato, um segundo (Claude Opus 5.5) julgou cada achado e releu os candidatos, e uma terceira
+leitura decidiu o único achado em que os dois divergiram. Como a Lexifina constatou, *um padrão não é um erro*: os oito
+supostos conflitos de números da primeira leitura eram, cada um, uma regra especial ao lado de uma geral (o quórum da
+limitada diante do da sociedade simples, um prazo prescricional específico diante do geral etc.) e foram rejeitados com
+suas razões, listadas no [LOGIC.md](LOGIC.md).
 
 ## O projeto de reforma, PL nº 4/2025, revisado
 
@@ -112,7 +143,7 @@ cada defeito.
 
 **Leia os resultados.** Sem nenhuma ferramenta:
 
-- [results/faults.csv](results/faults.csv): os 43 defeitos (também em [faults.json](results/faults.json)), com as
+- [results/faults.csv](results/faults.csv): os 45 defeitos (também em [faults.json](results/faults.json)), com as
   palavras, a evidência, a origem e uma nota;
 - [results/rules.jsonl](results/rules.jsonl): as 4.189 normas tipadas, um objeto JSON por linha (`art`, `path`,
   `kind`, `who`, `what`, `cond`, `exc`, `when`, `amt`, `scope`, `refs`, `quote`);
@@ -188,6 +219,9 @@ Notação dos caminhos (`path`): `""` o caput, `"I"` inciso I do caput, `"I/a"` 
 | `review/bill/` | a revisão por leitura do projeto: especificação, entradas, achados da primeira leitura, veredictos da segunda |
 | `index/` | o índice em texto: uma página por artigo, o sumário, a página de achados do projeto, `search.jsonl`, `codigo-civil.sqlite` |
 | `docs/` | a página de busca (GitHub Pages) e seus dados |
+| `REPORT.md`, `LOGIC.md` | contagens e mudanças; cada defeito lógico descrito por inteiro |
+| `results/faults.csv`, `results/faults.jsonl`, `results/by-family/`, `results/logical.csv`, `results/summary.json`, `results/SCHEMA.md` | os defeitos nas colunas dos relatórios da Lexifina, por família, só a família lógica, as contagens, o significado das colunas |
+| `review/logic/` | a varredura lógica: especificação, candidatos, primeira, segunda e terceira leituras |
 
 ## O que foi formalizado
 
@@ -203,7 +237,7 @@ As contagens são geradas pelas ferramentas a partir da página oficial, não di
 - Números impressos em algarismos e por extenso: 23
 - Normas tipadas: 4.189, cobrindo todos os 3.764 dispositivos vigentes (188 deles são frases introdutórias ou
   dispositivos sem norma própria, cada um com uma nota dizendo por quê)
-- Defeitos: 43, listados abaixo, cada um com sua evidência: 42 na própria lei, 1 só na compilação
+- Defeitos: 45, listados abaixo, cada um com sua evidência: 44 na própria lei, 1 só na compilação
 
 ## Como a verificação funciona
 
@@ -297,7 +331,7 @@ leitura acertou de 86% a 94% dos dispositivos.
 
 ### Defeitos
 
-43 defeitos: 42 na própria lei, 1 só na compilação. Um defeito achado por leitura só entra na lista quando duas leituras independentes concordam: o
+45 defeitos: 44 na própria lei, 1 só na compilação. Um defeito achado por leitura só entra na lista quando duas leituras independentes concordam: o
 primeiro leitor apontou 22 candidatos, dos quais o segundo confirmou 14 e rejeitou 8 (entre eles duas alegadas
 contradições e três alegados conflitos de números, que eram na verdade uma regra e sua exceção especial, ou duas
 regras sobre matérias diferentes, que podem ser cumpridas juntas); o segundo leitor acrescentou 20, dos quais um
@@ -305,7 +339,7 @@ terceiro confirmou 19 e rejeitou 1. A lista completa, com cada razão, está em 
 e [results/faults.json](results/faults.json); cada candidato e seu destino estão em
 [results/fault-candidates.json](results/fault-candidates.json).
 
-**Na lei** (42):
+**Na lei** (44):
 
 | família | tipo | onde | palavras | evidência | introduzido por |
 |---|---|---|---|---|---|
@@ -340,7 +374,9 @@ e [results/faults.json](results/faults.json); cada candidato e seu destino estã
 | redação | wrongWord | art. 1.792 | demostrando o valor dos bens herdados | citação provada, duas leituras concordam | Lei nº 10.406, de 2002 (texto original) |
 | redação | wrongWord | art. 1.968, § 2º | de preferencia aos outros | citação provada, duas leituras concordam | Lei nº 10.406, de 2002 (texto original) |
 | lógica | conflictingDefinition | art. 1.099 | Diz-se coligada ou filiada a sociedade de cujo capital outra socied... | citação provada, duas leituras concordam | Lei nº 10.406, de 2002 (texto original) |
+| lógica | contradiction | art. 1.790 | quanto aos bens adquiridos onerosamente na vigência da união estável | provado sobre um modelo das palavras | Lei nº 10.406, de 2002 (texto original) |
 | lógica | gap | art. 599, p.u., III | de véspera, quando se tenha contratado por menos de sete dias. | citação provada, duas leituras concordam | Lei nº 10.406, de 2002 (texto original) |
+| lógica | gap | art. 1.551 | Não se anulará, por motivo de idade, o casamento de que resultou gr... | provado sobre um modelo das palavras | Lei nº 13.811, de 2019 (rewrote art. 1.520 and left art. 1.551) |
 | desatualização | expired | art. 2.029 | Até dois anos após a entrada em vigor deste Código | citação provada, duas leituras concordam | Lei nº 10.406, de 2002 (texto original) |
 | desatualização | expired | art. 2.031 | até 11 de janeiro de 2007 | provado | Lei nº 11.127, de 2005 (redação) |
 | desatualização | expired | art. 2.042 | no prazo de um ano após a entrada em vigor deste Código | citação provada, duas leituras concordam | Lei nº 10.406, de 2002 (texto original) |
@@ -369,7 +405,7 @@ dispositivo não traz nota de alteração.
 
 O que a lista mostra:
 
-- **A maioria dos defeitos nasceu com o Código.** 33 dos 42 defeitos da lei estão no texto original de 2002, e vários dos erros de redação são desvios do Código de 1916, cuja redação o texto de 2002
+- **A maioria dos defeitos nasceu com o Código.** 34 dos 44 defeitos da lei estão no texto original de 2002, e vários dos erros de redação são desvios do Código de 1916, cuja redação o texto de 2002
   aproveitou ("abstido" virou "abatido" no art. 862; "retomar" virou "retornar" no art. 1.224; "As despesas" virou
   "Nas despesas" no art. 872; "comistão" virou "comissão" nos arts. 1.273 e 1.274). O "Em ambos os casos" do art.
   496, que sobrou quando o projeto perdeu sua segunda hipótese, é o que o Enunciado 177 do Conselho da Justiça
@@ -394,13 +430,13 @@ localizador de remissões, seus leitores). Cada um foi conferido com fontes que 
 fontes em [data/source2/](data/source2/)):
 
 1. **As palavras estão na página.** As palavras citadas de cada defeito ocorrem na página bruta da compilação, lida
-   de novo (sem marcações, entidades decodificadas), e não só nos dados analisados: 43 de 43.
+   de novo (sem marcações, entidades decodificadas), e não só nos dados analisados: 45 de 45.
 2. **As palavras estão na lei como promulgada.** As palavras do dispositivo ocorrem na transcrição da Câmara dos
    Deputados do Código como publicado no DOU de 11 de janeiro de 2002 ou, para dispositivo escrito por uma alteração,
    nessa lei alteradora como publicada (Leis nºs 13.146/2015, 13.777/2018, 11.127/2005). Para as quatro remissões a
    dispositivos fora de vigor, o dispositivo que revogou ou vetou foi encontrado na lei alteradora: Lei nº
    13.146/2015, art. 123, V ("o inciso IV do art. 1.557"); Lei nº 13.105/2015, art. 1.072, II ("1.768 a 1.773"); Lei
-   nº 13.777/2018, que imprime o art. 1.358-J, § 5º como "(VETADO)". Resultado: **42 defeitos são da lei, 1 é da
+   nº 13.777/2018, que imprime o art. 1.358-J, § 5º como "(VETADO)". Resultado: **44 defeitos são da lei, 1 é da
    compilação, 0 da implementação.**
 3. **Toda a análise confere com as fontes.** Cada um dos 3.764 dispositivos vigentes ocorre literalmente na página
    da compilação, e cada dispositivo que a compilação não marca com alteração ocorre literalmente no texto promulgado
@@ -577,7 +613,10 @@ Ver [REPRODUCE.md](REPRODUCE.md).
   não seu conteúdo. O conteúdo foi lido por um modelo e conferido por um segundo, que julgou 90,5% dos dispositivos
   certos em todos os campos e corrigiu o resto; não houve terceira leitura completa, então restam erros. As normas
   são dados, não uma lógica: nenhum conflito entre normas é encontrado por cálculo sobre elas. Os defeitos lógicos
-  foram achados pelos leitores, e só entram os que duas leituras confirmam.
+  foram achados pelos leitores, e só entram os que duas leituras confirmam. A varredura dos cinco tipos da Lexifina
+  leu toda definição, todo par de normas sobre um mesmo assunto com números diferentes ou força oposta, e toda
+  condição com limite que as normas tipadas contêm; um conflito entre dispositivos que a camada de normas não
+  codificou como normas sobre o mesmo assunto ainda pode escapar.
 - **Defeitos achados por leitura são registrados, não provados.** Uma palavra errada, um nome desatualizado, uma
   remissão desviada, uma lacuna: para esses, o núcleo prova que as palavras estão lá e os leitores concordam sobre o
   que há de errado com elas. O juízo é deles.

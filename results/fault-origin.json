@@ -217,6 +217,42 @@
    "originReason": "the unit's words are in the text as enacted in 2002 (DOU, Câmara transcription)"
   },
   {
+   "id": "CC-L-1790",
+   "kind": "contradiction",
+   "site": [
+    "1.790",
+    ""
+   ],
+   "words": "quanto aos bens adquiridos onerosamente na vigência da união estável",
+   "evidence": "model",
+   "introducedBy": "Lei nº 10.406, de 2002 (original text)",
+   "compilation": true,
+   "enacted2002": true,
+   "planaltoOriginal": true,
+   "amendingLaw": null,
+   "inAmendingLaw": null,
+   "origin": "law",
+   "originReason": "the unit's words are in the text as enacted in 2002 (DOU, Câmara transcription)"
+  },
+  {
+   "id": "CC-L-1520",
+   "kind": "gap",
+   "site": [
+    "1.551",
+    ""
+   ],
+   "words": "Não se anulará, por motivo de idade, o casamento de que resultou gravidez.",
+   "evidence": "model",
+   "introducedBy": "Lei nº 13.811, de 2019 (rewrote art. 1.520 and left art. 1.551)",
+   "compilation": true,
+   "enacted2002": true,
+   "planaltoOriginal": true,
+   "amendingLaw": null,
+   "inAmendingLaw": null,
+   "origin": "law",
+   "originReason": "the unit's words are in the text as enacted in 2002 (DOU, Câmara transcription)"
+  },
+  {
    "id": "CC-R-a89d7315",
    "kind": "staleName",
    "site": [

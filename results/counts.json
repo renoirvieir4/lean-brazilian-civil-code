@@ -82,7 +82,7 @@
   "disagree": 0
  },
  "faults": {
-  "total": 43,
+  "total": 45,
   "byKind": {
    "refToInactive": 4,
    "wrongReference": 4,
@@ -90,14 +90,15 @@
    "expired": 3,
    "heldUnconstitutional": 1,
    "supersededByAmendment": 3,
+   "contradiction": 1,
+   "gap": 2,
    "staleName": 3,
    "extraWord": 2,
    "wrongWord": 19,
-   "conflictingDefinition": 1,
-   "gap": 1
+   "conflictingDefinition": 1
   },
   "byOrigin": {
-   "law": 42,
+   "law": 44,
    "compilation": 1
   },
   "lawByKind": {
@@ -107,11 +108,12 @@
    "expired": 3,
    "heldUnconstitutional": 1,
    "supersededByAmendment": 3,
+   "contradiction": 1,
+   "gap": 2,
    "staleName": 3,
    "extraWord": 2,
    "wrongWord": 19,
-   "conflictingDefinition": 1,
-   "gap": 1
+   "conflictingDefinition": 1
   },
   "proved": 7,
   "recorded": 36

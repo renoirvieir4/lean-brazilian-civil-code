@@ -14,7 +14,7 @@ evidence, and with the law that introduced them where the compilation records it
 
 ## Inconsistencies found in the law
 
-**42 inconsistencies in the Civil Code itself**, each checked against the text as enacted (the Code as published in
+**44 inconsistencies in the Civil Code itself**, each checked against the text as enacted (the Code as published in
 the Diário Oficial da União in 2002, or the amending law that wrote the words), none of them an artifact of this
 project (see [Law or implementation?](#law-or-implementation-verifying-each-fault)):
 
@@ -27,8 +27,11 @@ project (see [Law or implementation?](#law-or-implementation-verifying-each-faul
   written by Lei 13.146/2015), "comissão" for "comistão" (arts. 1.273, 1.274), "abatido" for "abstido" (art. 862),
   "Em ambos os casos" where there is one case (art. 496, p.u.), "demostrando" (art. 1.792), and "Art. 1337." printed
   without its thousands point.
-- **2 logic faults**: "coligada" defined two incompatible ways (arts. 1.097 and 1.099), and a notice period no branch
-  of art. 599 reaches.
+- **4 logic faults**: "coligada" defined two incompatible ways (arts. 1.097 and 1.099); art. 1.790 confining the
+  surviving companion to goods acquired for value in its caput and giving "a totalidade da herança" in its inciso IV,
+  so that, read as the caput says, the other goods go to no one (proved in Lean); a marriage below the minimum age,
+  forbidden "em qualquer caso" since 2019 (art. 1.520), left with no sanction when it resulted in pregnancy (art.
+  1.551, proved in Lean); and a notice period no branch of art. 599 reaches.
 - **10 outdated provisions**: art. 1.790 printed in force though the Supreme Federal Court held it unconstitutional;
   arts. 1.571, III and 1.580 still making divorce wait on separação judicial, which Constitutional Amendment 66/2010
   removed; three provisions still naming the concordata that Lei 11.101/2005 abolished; three transitional deadlines
@@ -36,7 +39,35 @@ project (see [Law or implementation?](#law-or-implementation-verifying-each-faul
 
 One more slip, "Art 1.636." without the point of "Art.", is in the Planalto compilation only, not in the law, and is
 listed separately. The full list, with the words, the evidence and the law that introduced each one, is below and in
-[results/faults.csv](results/faults.csv).
+[results/faults.csv](results/faults.csv), in the columns of Lexifina's reports ([results/SCHEMA.md](results/SCHEMA.md));
+counts and changes are in [REPORT.md](REPORT.md).
+
+## Logical faults: the five kinds Lexifina looked for
+
+Conflicting definitions, conflicting figures, conflicting rules, circular definitions and vacuous conditions, looked
+for across the whole Code with Lexifina's criteria and evidence standards, and described one by one in
+**[LOGIC.md](LOGIC.md)**:
+
+| kind | found | evidence |
+|---|---|---|
+| conflicting definitions | **1**: "coligada" is the whole class of linked companies in art. 1.097 and a synonym of "filiada" (10% or more, no control) in art. 1.099, in the same chapter, with no rule of priority | two readings agree |
+| conflicting figures | none | |
+| conflicting rules | **1**: art. 1.790, caput (the companion takes only goods acquired for value) against its inciso IV ("a totalidade da herança"); with art. 1.844, the caput's reading leaves the other goods to no one | proved over a model (`BrLaw.Logic.Succession`) |
+| circular definitions | none | |
+| vacuous conditions | none | |
+
+Two gaps go with them (a case the rule plainly means to cover that none of its branches reaches): art. 599's notice
+periods, and the marriage below the minimum age that art. 1.551 leaves without its sanction (proved over a model).
+
+How they were found: a program ([tools/logic_sweep.py](tools/logic_sweep.py)) gathered every place one of the five
+could be, from the typed rules: the 278 definitions grouped by the term they define (113 whose term recurs in their
+own words), 58 pairs of rules setting different figures for close subjects, 109 pairs with opposite force, and 551
+conditions setting a bound, an age, a period or a status. A first reader (Claude Haiku 5.5) went through every
+candidate, a second (Claude Opus 5.5) judged each finding and read the candidates afresh, and a third reading settled
+the one finding the two did not share. As Lexifina found, *a pattern is not an error*: the first reading's eight
+candidate conflicts of figures were each a special rule beside a general one (the limitada's quorum against the
+sociedade simples', a specific prescription period against the general one, and so on), and were rejected with their
+reasons, which [LOGIC.md](LOGIC.md) lists.
 
 ## The reform bill, PL nº 4/2025, linted
 
@@ -109,7 +140,7 @@ together, and the amendment notes give each fault its origin.
 
 **Read the results.** No tools needed:
 
-- [results/faults.csv](results/faults.csv): the 43 faults (also [faults.json](results/faults.json)), with words,
+- [results/faults.csv](results/faults.csv): the 45 faults (also [faults.json](results/faults.json)), with words,
   evidence, origin and a note;
 - [results/rules.jsonl](results/rules.jsonl): the 4,189 typed rules, one JSON object per line (`art`, `path`, `kind`,
   `who`, `what`, `cond`, `exc`, `when`, `amt`, `scope`, `refs`, `quote`);
@@ -181,6 +212,9 @@ re-read.
 | `review/bill/` | the reading lint of the bill: spec, inputs, first-reading findings, second-reading verdicts |
 | `index/` | the text index: one page per article, the table of contents, the bill's findings page, `search.jsonl`, `codigo-civil.sqlite` |
 | `docs/` | the search page (GitHub Pages) and its data |
+| `REPORT.md`, `LOGIC.md` | counts and changes; every logical fault described in full |
+| `results/faults.csv`, `results/faults.jsonl`, `results/by-family/`, `results/logical.csv`, `results/summary.json`, `results/SCHEMA.md` | the faults in the columns of Lexifina's reports, by family, the logic family alone, the counts, the columns' meaning |
+| `review/logic/` | the logic sweep: its spec, the candidates, the first, second and third readings |
 
 ## What was formalized
 
@@ -197,7 +231,7 @@ Counts are generated from the official page by the tools, not typed by hand. Ful
 - Figures printed in digits and words: 23
 - Typed rules: 4,189, covering every one of the 3,764 units in force (188 of them lead-ins or units with no rule of
   their own, each with a note saying why)
-- Faults: 43, listed below, each with its evidence: 42 in the law itself, 1 in the compilation only
+- Faults: 45, listed below, each with its evidence: 44 in the law itself, 1 in the compilation only
 
 ## How the checking works
 
@@ -282,7 +316,7 @@ amounts (44), exceptions (37) and kind (31). By batch, the first reading was rig
 
 ### Faults
 
-43 faults: 42 in the law itself, 1 in the compilation only. A fault found by reading is listed only when two independent readings agree on it: the first reader
+45 faults: 44 in the law itself, 1 in the compilation only. A fault found by reading is listed only when two independent readings agree on it: the first reader
 flagged 22 candidates, of which the second confirmed 14 and rejected 8 (among them two claimed contradictions and
 three claimed conflicting figures, each in fact a rule and its special exception, or two rules on different matters,
 that can both be followed); the second reader added 20, of which a third
@@ -290,7 +324,7 @@ confirmed 19 and rejected 1. The full list, with every reason, is [results/fault
 [results/faults.json](results/faults.json); every candidate and its fate is in
 [results/fault-candidates.json](results/fault-candidates.json).
 
-**In the law** (42):
+**In the law** (44):
 
 | family | kind | where | words | evidence | introduced by |
 |---|---|---|---|---|---|
@@ -325,7 +359,9 @@ confirmed 19 and rejected 1. The full list, with every reason, is [results/fault
 | wording | wrongWord | art. 1.792 | demostrando o valor dos bens herdados | quote proved, two readings agree | Lei nº 10.406, de 2002 (original text) |
 | wording | wrongWord | art. 1.968, § 2º | de preferencia aos outros | quote proved, two readings agree | Lei nº 10.406, de 2002 (original text) |
 | logic | conflictingDefinition | art. 1.099 | Diz-se coligada ou filiada a sociedade de cujo capital outra socied... | quote proved, two readings agree | Lei nº 10.406, de 2002 (original text) |
+| logic | contradiction | art. 1.790 | quanto aos bens adquiridos onerosamente na vigência da união estável | proved over a model of the words | Lei nº 10.406, de 2002 (original text) |
 | logic | gap | art. 599, p.u., III | de véspera, quando se tenha contratado por menos de sete dias. | quote proved, two readings agree | Lei nº 10.406, de 2002 (original text) |
+| logic | gap | art. 1.551 | Não se anulará, por motivo de idade, o casamento de que resultou gr... | proved over a model of the words | Lei nº 13.811, de 2019 (rewrote art. 1.520 and left art. 1.551) |
 | outdated | expired | art. 2.029 | Até dois anos após a entrada em vigor deste Código | quote proved, two readings agree | Lei nº 10.406, de 2002 (original text) |
 | outdated | expired | art. 2.031 | até 11 de janeiro de 2007 | proved | Lei nº 11.127, de 2005 (redação) |
 | outdated | expired | art. 2.042 | no prazo de um ano após a entrada em vigor deste Código | quote proved, two readings agree | Lei nº 10.406, de 2002 (original text) |
@@ -353,7 +389,7 @@ notes beside the unit; "original text" means the unit carries no amendment note.
 
 What the list shows:
 
-- **Most faults were born with the Code.** 33 of the 42 faults in the law sit in the original text of 2002, and several of the wording slips are departures from the 1916 Code whose wording the 2002 text carried over ("abstido"
+- **Most faults were born with the Code.** 34 of the 44 faults in the law sit in the original text of 2002, and several of the wording slips are departures from the 1916 Code whose wording the 2002 text carried over ("abstido"
   became "abatido" in art. 862; "retomar" became "retornar" in art. 1.224; "As despesas" became "Nas despesas" in art.
   872; "comistão" became "comissão" in arts. 1.273 and 1.274). Art. 496's "Em ambos os casos", left behind when the
   bill lost its second case, is the one the Conselho da Justiça Federal's Enunciado 177 already tells courts to
@@ -376,13 +412,13 @@ A fault listed here could come from the law, from the compilation the project re
 sources in [data/source2/](data/source2/)):
 
 1. **The words are in the page.** Every fault's quoted words occur in the raw compilation page, read afresh (tags
-   stripped, entities decoded), not only in the parsed data: 43 of 43.
+   stripped, entities decoded), not only in the parsed data: 45 of 45.
 2. **The words are in the law as enacted.** The unit's words occur in the Câmara dos Deputados transcription of the
    Code as published in the DOU on 11 January 2002 or, for a unit an amendment wrote, in that amending law as
    published (Leis 13.146/2015, 13.777/2018, 11.127/2005). For the four references to provisions not in force, the
    revoking or vetoing provision is found in the amending law: Lei 13.146/2015, art. 123, V ("o inciso IV do art.
    1.557"); Lei 13.105/2015, art. 1.072, II ("1.768 a 1.773"); Lei 13.777/2018, which prints art. 1.358-J, § 5º
-   "(VETADO)". Result: **42 faults are the law's own, 1 is the compilation's, 0 the implementation's.**
+   "(VETADO)". Result: **44 faults are the law's own, 1 is the compilation's, 0 the implementation's.**
 3. **The whole parse matches the sources.** Every one of the 3,764 units in force occurs word for word in the
    compilation page, and every unit the compilation marks with no amendment occurs word for word in the 2002 enacted
    text. So the data the kernel reasons about is the page, and the page matches the law where it says it does.
@@ -552,7 +588,10 @@ See [REPRODUCE.md](REPRODUCE.md).
   its content. The content was read by one model and checked by a second, which judged 90.5 percent of units right on
   every field and fixed the rest; there was no third full reading, so some errors remain. The rules are data, not a
   logic: no conflict between rules is found by computation over them. Logical faults were found by the readers, and
-  only those two readings agree on are listed.
+  only those two readings agree on are listed. The logic sweep for Lexifina's five kinds read every definition, every
+  pair of rules on one subject setting different figures or with opposite force, and every bounded condition the
+  typed rules hold; a conflict between provisions the rules layer did not encode as rules on the same subject could
+  still be missed.
 - **Faults by reading are recorded, not proved.** A wrong word, a stale name, a misaimed citation, a gap: for these the
   kernel proves the words are there and the readers agree on what is wrong with them. The judgment is theirs.
 - **Court holdings are curated, not surveyed.** Two lines of decisions are recorded: art. 1.790 (held

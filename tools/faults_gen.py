@@ -18,7 +18,11 @@ import generate as G  # noqa: E402  # tools/generate.py: places, string escaping
 ROOT = G.ROOT
 CUR = json.loads((ROOT / "data/faults-curated.json").read_text(encoding="utf-8"))
 READ_F = ROOT / "data/faults-reading.json"
+LOGIC_F = ROOT / "data/faults-logic.json"  # the logic sweep's findings two readings agree on (tools/logic_harvest.py)
 READING = json.loads(READ_F.read_text(encoding="utf-8")) if READ_F.exists() else []
+_have = {(tuple(f["site"]), f["kind"]) for f in READING}
+READING += [f for f in (json.loads(LOGIC_F.read_text(encoding="utf-8")) if LOGIC_F.exists() else [])
+            if (tuple(f["site"]), f["kind"]) not in _have]
 lstr, loc = G.lstr, G.loc
 
 NUMWORDS = set("""zero um uma dois duas três quatro cinco seis sete oito nove dez onze doze treze quatorze catorze quinze
@@ -44,6 +48,8 @@ def evidence_lean(e, site):
         return ".drafting %d %s %s" % (G.POS[e["label"]], lstr(e["label"]), lstr(e["rule"]))
     if t == "pastDate":
         return ".pastDate %s %s %s %s" % (site, lstr(e["quote"]), date_lean(e["date"]), date_lean(CUR["asOf"]))
+    if t == "model":
+        return ".model %s %s %s" % (site, lstr(e["quote"]), lstr(e["theorem"]))
     if t == "held":
         return ".held %s %s %s" % (site, lstr(e["case"]), lstr(e["holding"]))
     if t == "amendment":

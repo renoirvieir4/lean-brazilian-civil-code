@@ -99,6 +99,20 @@ def faults : List Fault := [
     note := "Art. 1.571, III, and the chapter on separação judicial (arts. 1.572 to 1.578) are printed in force with no note.",
     introducedBy := "Emenda Constitucional nº 66, de 2010 (broke later)",
     origin := .law, originReason := "the unit's words are in the text as enacted in 2002 (DOU, Câmara transcription)" },
+  { id := "CC-L-1790", kind := .contradiction,
+    site := { art := 1834, label := "1.790", idx := 0, path := "" },
+    words := "quanto aos bens adquiridos onerosamente na vigência da união estável",
+    evidence := .model { art := 1834, label := "1.790", idx := 0, path := "" } "quanto aos bens adquiridos onerosamente na vigência da união estável" "BrLaw.Logic.Succession.caput_reading_leaves_goods_to_no_one",
+    note := "Art. 1.790 confines the surviving companion's share to goods acquired for value during the union (caput), and gives the companion 'a totalidade da herança' when there are no relatives (IV). Read as the caput says, a companion who dies with no relatives leaves the other goods to no one, since art. 1.844 sends the estate to the Municipality only when no companion survives; read with IV over the caput, the companion takes all. Both rules are printed in force and the text does not say which wins. (The Supreme Federal Court held the article unconstitutional in RE 878.694, which the fault list records separately.)",
+    introducedBy := "Lei nº 10.406, de 2002 (original text)",
+    origin := .law, originReason := "the unit's words are in the text as enacted in 2002 (DOU, Câmara transcription)" },
+  { id := "CC-L-1520", kind := .gap,
+    site := { art := 1593, label := "1.551", idx := 0, path := "" },
+    words := "Não se anulará, por motivo de idade, o casamento de que resultou gravidez.",
+    evidence := .model { art := 1593, label := "1.551", idx := 0, path := "" } "Não se anulará, por motivo de idade, o casamento de que resultou gravidez." "BrLaw.Logic.Marriage.forbidden_yet_unannullable",
+    note := "Since Lei nº 13.811/2019, art. 1.520 forbids the marriage of anyone below the minimum age 'em qualquer caso'; the civil sanction for such a marriage is annulment (art. 1.550, I). Art. 1.551, left as it was, still bars that annulment when the marriage resulted in pregnancy, so in that case a marriage the Code forbids in any case has no sanction for the age: the pregnancy exception the 2019 law removed from art. 1.520 survives in art. 1.551.",
+    introducedBy := "Lei nº 13.811, de 2019 (rewrote art. 1.520 and left art. 1.551)",
+    origin := .law, originReason := "the unit's words are in the text as enacted in 2002 (DOU, Câmara transcription)" },
   { id := "CC-R-a89d7315", kind := .staleName,
     site := { art := 1077, label := "1.071", idx := 8, path := "VIII" },
     words := "o pedido de concordata.",
@@ -317,10 +331,10 @@ def faults : List Fault := [
     introducedBy := "Lei nº 10.406, de 2002 (original text)",
     origin := .law, originReason := "the unit's words are in the text as enacted in 2002 (DOU, Câmara transcription)" }]
 
-theorem faults_length : faults.length = 43 := by decide +kernel
+theorem faults_length : faults.length = 45 := by decide +kernel
 
 /-- How many faults are the law's own, and how many the compilation's. -/
-theorem faults_law : (faults.filter (·.origin == .law)).length = 42 := by decide +kernel
+theorem faults_law : (faults.filter (·.origin == .law)).length = 44 := by decide +kernel
 
 theorem faults_compilation : (faults.filter (·.origin == .compilation)).length = 1 := by decide +kernel
 

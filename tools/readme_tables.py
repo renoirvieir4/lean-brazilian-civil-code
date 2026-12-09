@@ -14,7 +14,8 @@ FAM = {"danglingRef": "reference", "refToInactive": "reference", "wrongReference
        "supersededByAmendment": "outdated"}
 EV = {"inactive": "proved", "missing": "proved", "drafting": "proved", "pastDate": "proved",
       "misaimed": "words proved, intent read", "held": "in force proved, holding recorded",
-      "amendment": "in force proved, holding recorded", "reading": "quote proved, two readings agree"}
+      "amendment": "in force proved, holding recorded", "reading": "quote proved, two readings agree",
+      "model": "proved over a model of the words"}
 ORDER = ["reference", "wording", "logic", "outdated"]
 
 
@@ -36,7 +37,8 @@ PT = "--pt" in sys.argv
 FAM_PT = {"reference": "remissão", "wording": "redação", "logic": "lógica", "outdated": "desatualização"}
 EV_PT = {"inactive": "provado", "missing": "provado", "drafting": "provado", "pastDate": "provado",
          "misaimed": "palavras provadas, intenção lida", "held": "vigência provada, decisão registrada",
-         "amendment": "vigência provada, decisão registrada", "reading": "citação provada, duas leituras concordam"}
+         "amendment": "vigência provada, decisão registrada", "reading": "citação provada, duas leituras concordam",
+         "model": "provado sobre um modelo das palavras"}
 
 
 def intro_pt(t):

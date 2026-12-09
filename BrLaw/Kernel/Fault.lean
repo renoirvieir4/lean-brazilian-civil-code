@@ -74,6 +74,10 @@ inductive Evidence where
   /-- a constitutional amendment overtook the provision at `l`, as the Court held (`source`, `holding`); the kernel
   checks it is still printed in force -/
   | amendment (l : Loc) (source holding : String)
+  /-- a fault proved over a model of the words (`BrPenal/Logic.lean`, `BrLaw/Logic/*.lean`): the theorem named `thm`
+  proves it, and checks every phrase the model reads in the official text; here the kernel checks the site is in force
+  and says `quote` -/
+  | model (l : Loc) (quote thm : String)
   /-- a reading of the quoted words of the unit at `l`, confirmed by a second reading; the kernel checks the quote
   occurs in the unit's words and every other unit named exists -/
   | reading (l : Loc) (quote : String) (others : List Loc) (why : String)
@@ -105,6 +109,7 @@ def Evidence.check (code : List Art) : Evidence → Bool
   | .held l c h => l.inForce code && c != "" && h != "" &&
       ((l.unit? code).map (fun u => u.notes.any (fun n => quoted c n))).getD false
   | .amendment l s h => l.inForce code && s != "" && h != ""
+  | .model l q t => l.inForce code && q != "" && quoted q (l.words code) && t != ""
   | .reading l q os w => l.valid code && q != "" && quoted q (l.words code) && os.all (Loc.valid code) && w != ""
 
 /-- Whether the evidence proves the fault, as opposed to recording a holding or a confirmed reading. -/
