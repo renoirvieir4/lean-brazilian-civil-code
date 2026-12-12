@@ -1,15 +1,10 @@
-import Lean.Data.Json
+import BrReview.Json
 import BrLaw.Cases.Tests
 
 /-! Run `lake exe cases` for samples or pass one JSON query. -/
 
 open Lean BrLaw BrLaw.Cases BrLaw.Reasoning
 
-deriving instance FromJson, ToJson for Judgment
-deriving instance FromJson, ToJson for Deontic.Force
-deriving instance ToJson for Result
-deriving instance FromJson, ToJson for Catalog.Application
-deriving instance ToJson for Catalog.Reason
 deriving instance FromJson, ToJson for Penalty.Facts
 deriving instance FromJson, ToJson for Notice.PayPeriod
 deriving instance FromJson, ToJson for Notice.Facts
@@ -32,6 +27,8 @@ inductive Query where
   | prescription : Prescription.Clock → Query
   | possession (facts : Possession.Facts) (route : Possession.Route)
   | catalog (label path : String)
+  | compatibility (constitution code : List Catalog.Application)
+  | review (label path : String)
   | audit : List Catalog.Application → Query
   | consistent : List Deontic.Force → Query
   deriving FromJson, ToJson
@@ -46,6 +43,8 @@ def answer : Query → Json
       Json.mkObj [("force", toJson e.force), ("who", toJson e.norm.who),
         ("what", toJson e.norm.what), ("conditions", toJson e.norm.cond),
         ("exceptions", toJson e.norm.exc), ("quote", toJson e.norm.quote)]).toArray
+  | .compatibility higher lower => toJson (Compatibility.check higher lower)
+  | .review label path => toJson (Compatibility.review label path)
   | .audit applications =>
     let ds := applications.map Catalog.evaluate
     Json.mkObj [("decisions", toJson ds), ("consistent", toJson (audit ds))]
@@ -57,6 +56,9 @@ def samples : List Query :=
    .prescription ⟨some .rent, 2⟩,
    .possession ⟨5, some false, .affirmed⟩ (.urban 250 (some false) (some true) (some false)),
    .catalog "413" "", .audit [⟨"413", "", 0, some .affirmed, some .denied⟩],
+   .compatibility [⟨"CF:183", "p3", 0, some .affirmed, some .denied⟩]
+     [⟨"102", "", 0, some .affirmed, some .denied⟩],
+   .review "1.790" "",
    .consistent [.duty, .prohibition]]
 
 /-- Require the full printed shape. Reject unrecognized fields and

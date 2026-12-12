@@ -49,6 +49,10 @@ curl -H "Accept: application/json" https://legis.senado.leg.br/dadosabertos/mate
 Python 3 (standard library only) and Lean 4.23.0 (pinned in `lean-toolchain`; install with
 [elan](https://github.com/leanprover/elan)).
 
+On the first build Lake fetches the Constitution revision in `lake-manifest.json`.
+Each build checks `BrLaw/Compatibility.lean` and the quotations under review.
+To upgrade the reference, change `rev` in `lakefile.toml`, run `lake update` and rebuild.
+
 ```sh
 sh tools/build-all.sh
 ```

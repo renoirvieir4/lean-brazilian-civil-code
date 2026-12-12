@@ -1,3 +1,4 @@
+import BrConst.Catalog
 import BrLaw.Reasoning
 import BrLaw.Rules
 
@@ -55,27 +56,8 @@ theorem assess_iff {ρ : Type} (applies : Entry → Check ρ) (e : Entry) (f : F
     assess applies e = .ok f ↔ e.force = f ∧ applies e = .ok () :=
   conclude_ok _ _ _
 
-/-- A reader groups rules on one actor and act. `trigger` includes scope,
-time and the entire condition as read. `exception` includes any defeating
-rule. `none` means evidence is missing, `some .pending` reserves judgment. -/
-structure Application where
-  label : String
-  path : String
-  index : Nat
-  trigger : Option Judgment
-  exception : Option Judgment
-  deriving Repr
-
-inductive Reason where
-  | reference | trigger | exception
-  deriving Repr, DecidableEq
-
-def premise (r : Reason) : Option Judgment → Check Reason
-  | none => .missing r
-  | some j => judgment r j
-
-def gate (a : Application) : Check Reason :=
-  both (premise .trigger a.trigger) (exceptWhen .exception (premise .exception a.exception))
+-- The constitutional and code evaluators use the same premises and reasons.
+export BrConst.Catalog (Application Reason premise gate gate_iff)
 
 /-- Index within the deontic entries of the unit, starting at zero.
 A missing citation never counts as an inapplicable rule. -/
@@ -83,17 +65,6 @@ def evaluate (a : Application) : Decision Reason :=
   match (atUnit a.label a.path)[a.index]? with
   | none => .missing .reference
   | some e => assess (fun _ => gate a) e
-
-theorem gate_iff (a : Application) :
-    gate a = .ok () ↔ a.trigger = some .affirmed ∧ a.exception = some .denied := by
-  have ht : premise .trigger a.trigger = .ok () ↔ a.trigger = some .affirmed := by
-    cases a.trigger <;> simp [premise]
-  have he : exceptWhen .exception (premise .exception a.exception) = .ok () ↔
-      a.exception = some .denied := by
-    cases a.exception with
-    | none => simp [premise]
-    | some j => cases j <;> decide
-  rw [gate, both_ok, ht, he]
 
 theorem evaluate_iff (a : Application) (f : Force) :
     evaluate a = .ok f ↔

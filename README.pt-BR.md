@@ -12,6 +12,13 @@ estão listados com sua evidência e, quando a compilação o registra, com a le
 
 *Read in English: [README.md](README.md).*
 
+**A [Constituição Federal](https://github.com/renoirvieir4/lean-brazilian-federal-constitution) rege o modelo.**
+O projeto importa uma revisão fixa da Constituição. O Lean verifica, em cada compilação,
+[provas de compatibilidade](BrLaw/Compatibility.lean) sobre as condições de usucapião urbana e rural e a proteção dos imóveis públicos.
+Use [`compatibility` e `review`](CASES.md) para comparar dispositivos e consultar as 12 ocorrências
+registradas. Em caso de conflito direto na mesma situação, prevalece a regra constitucional.
+A análise cobre as regras modeladas.
+
 ## Regras executáveis e raciocínio em Lean
 
 Calcule o prazo de uma pretensão, confira a cláusula penal ou o aviso prévio e teste uma modalidade
@@ -179,7 +186,7 @@ python3 -c "import json; [print(r['art'], r['path'], r['what']) for r in map(jso
   if r['kind'] == 'prohibition' and 1511 <= int(r['art'].split('-')[0].replace('.', '')) <= 1783]"
 ```
 
-**Use em Lean.** Compile uma vez (`lake build BrLaw`, menos de dois minutos) e importe:
+**Use em Lean.** Compile uma vez (`lake build BrLaw`) e importe:
 
 ```lean
 import BrLaw
@@ -579,15 +586,12 @@ lake build BrLaw          # cada teorema, verificado pelo núcleo
 sh tools/build-all.sh     # regera tudo (Código, projeto, índice) a partir das fontes, compila e audita
 ```
 
-A biblioteca inteira, o Código, suas normas, a revisão do projeto e o índice, compila a partir do zero em menos de dois
-minutos em 24 núcleos, com 8,6 GB de memória no pico (a verificação mais pesada são as 672 remissões do projeto, cerca
-de 40 segundos).
+A primeira compilação baixa a revisão da Constituição fixada no `lake-manifest.json`.
 
 Nenhum `sorry`, `native_decide` ou `admit` (`tools/no_sorry.py` verifica). Cada teorema sobre os dados é provado por
 `decide +kernel`, que o núcleo verifica por avaliação: a maioria não depende de axioma algum, os demais só de
 `propext`. Os teoremas dos modelos usam `omega` e `simp`, que usam os axiomas padrão do Lean (`propext`,
-`Quot.sound`, `Classical.choice`). `tools/axioms.lean` imprime os axiomas de cada teorema principal; a compilação
-limpa que vale, menos de dois minutos e 8,6 GB de memória no pico, está registrada em
+`Quot.sound`, `Classical.choice`). `tools/axioms.lean` imprime os axiomas de cada teorema principal. A compilação anterior à integração constitucional está registrada em
 [results/build-log.txt](results/build-log.txt).
 
 ## Reprodução a partir da fonte oficial
@@ -610,9 +614,8 @@ Ver [REPRODUCE.md](REPRODUCE.md).
 
 ## Limites, ditos com clareza
 
-- **Um código.** Só o Código Civil. A Constituição, a Lei de Introdução às normas do Direito Brasileiro, o Código
-  de Processo Civil e o restante do direito federal não foram formalizados. As 8 remissões a outras leis foram lidas
-  e listadas, não conferidas com essas leis.
+- **Alcance constitucional.** As provas de compatibilidade abrangem os modelos indicados em [CASES.md](CASES.md).
+  O índice registra oito remissões a outras leis. A conferência integral dessas leis continua fora do escopo.
 - **A compilação, depois o texto promulgado.** A estrutura é lida da compilação do Planalto, que diz não substituir o
   texto publicado no Diário Oficial da União. Cada defeito foi depois conferido com uma transcrição do texto
   promulgado, não com a imagem da página do DOU; onde as duas transcrições concordam (art. 1.337), o erro é tido como
@@ -653,4 +656,4 @@ Ver [REPRODUCE.md](REPRODUCE.md).
   projeto diga; os 321 dispositivos nessa situação estão listados em `data/bill/lint.json`. A revisão por leitura
   achou o que dois leitores confirmaram; não é uma revisão completa de um projeto de 269 páginas.
 - **Não feito, na fila:** uma terceira leitura completa da camada de normas; revisar o substitutivo da comissão; rastrear cada defeito por todo o histórico de leis
-  alteradoras além das notas da compilação; o mesmo trabalho para o Código de Processo Civil e a Constituição.
+  alteradoras além das notas da compilação; o mesmo trabalho para o Código de Processo Civil.

@@ -27,3 +27,11 @@ def parcel : Possession.Facts :=
 #eval Reasoning.audit (ρ := String) [.ok .permission, .review "exception"]
 #eval Reasoning.audit (ρ := String) [.ok .duty, .ok .prohibition]
 #check Deontic.consistent_iff
+
+-- Acquiring urban public real estate by possession.
+#eval (Compatibility.check [⟨"CF:183", "p3", 0, some .affirmed, some .denied⟩]
+  [⟨"102", "", 0, some .affirmed, some .denied⟩]).resolution
+#eval (Compatibility.review "1.790" "").map (fun f => (f.id, f.kind, f.ruling))
+#check Compatibility.urban_iff
+#check Compatibility.rural_iff
+#check Compatibility.nonpublic

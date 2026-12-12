@@ -16,6 +16,38 @@ or use `lake exe cases -` to read a single object from standard input. Include t
 in the example. Supply `null` for an unknown optional fact. A judgment is `"affirmed"`,
 `"denied"` or `"pending"`. Invalid requests exit with a nonzero status.
 
+## Constitutional priority
+
+The build pins the [Federal Constitution](https://github.com/renoirvieir4/lean-brazilian-federal-constitution/tree/8202a3672b2017774ac4038d6dd2b5041c910c38) and checks
+[compatibility proofs](BrLaw/Compatibility.lean). The local `audit` query checks consistency
+within the code. Use `compatibility` to compare actual citations across the two levels.
+
+```sh
+lake exe cases '{"compatibility":{"constitution":[{"label":"CF:183","path":"p3","index":0,"trigger":"affirmed","exception":"denied"}],"code":[{"label":"102","path":"","index":0,"trigger":"affirmed","exception":"denied"}]}}'
+lake exe cases '{"review":{"label":"1.790","path":""}}'
+```
+
+The example compares the prohibition on acquiring an urban public property by possession
+in CF 183 § 3 and CC 102. Both prohibitions apply. The second command retrieves a recorded
+court finding on succession.
+
+Select only rules on the same actor, act, time and context. Use each project's `catalog`
+to choose indices. The [constitutional procedure](https://github.com/renoirvieir4/lean-brazilian-federal-constitution/blob/8202a3672b2017774ac4038d6dd2b5041c910c38/BrConst/Compatibility.lean) checks
+the higher rules first. Only resolved, active rules on both sides can yield `compatible`.
+A direct conflict yields `displaced` and preserves only the constitutional forces.
+A missing or internally inconsistent layer gives no approval. The result concerns the
+supplied comparison. It cannot establish constitutionality of an entire provision.
+
+`review` looks up matching [findings](https://github.com/renoirvieir4/lean-brazilian-federal-constitution/blob/8202a3672b2017774ac4038d6dd2b5041c910c38/CROSSCHECK.md) even for units with no deontic
+entry. It includes findings on the caput and ancestor paths. `ruling` identifies a
+court case when present. The build checks all 12 recorded code quotations. A match
+prevents automatic approval while the scope of the finding remains for human review.
+
+The [possession proofs](BrLaw/Compatibility.lean) compare the actual case evaluator to
+CF 183 and 191. `urban_iff` and `rural_iff` hold for all inputs on their respective routes.
+`nonpublic` requires affirmative evidence that the property is nonpublic on all four routes.
+The other calculators address the cited civil provisions only.
+
 ## What runs
 
 | Query | Inputs and scope | Checked property |
@@ -85,14 +117,15 @@ This table describes the local code. The atlas maintains its own classifications
 |---|---|
 | A · Structural references | The existing [kernel](BrLaw/Kernel/) checks the source structure. The case models reuse the pinned texts and checked quantities. |
 | B · Executable rules | [Typed functions](BrLaw/Cases/) compute bounded outcomes. Their named theorems quantify over inputs. [Regression cases](BrLaw/Cases/Tests.lean) check examples and boundaries. |
-| C · Reasoning | [Reasoning.lean](BrLaw/Reasoning.lean) implements conditions, alternatives and exceptions. `blocked_dominates`, `Catalog.evaluate_iff`, `audit_ok` and `audit_conflict` specify the decision procedure. |
-| D · Logic metatheory | [Deontic.lean](BrLaw/Deontic.lean) proves distribution (K), characterizes seriality by axiom D and gives a two-world counterexample to permission implying duty. |
+| C · Reasoning | [Reasoning.lean](BrLaw/Reasoning.lean) re-exports the checks for conditions, alternatives and exceptions. `blocked_dominates`, `Catalog.evaluate_iff`, `audit_ok` and `audit_conflict` specify the decision procedure. |
+| D · Logic metatheory | [Deontic.lean](BrLaw/Deontic.lean) re-exports the proofs of distribution (K), seriality via axiom D and a two-world counterexample to permission implying duty. |
 
 In the semantics, duty requires an act in every ideal alternative, permission in at least
 one, and prohibition in none. Seriality means each world has at least one ideal alternative.
 `consistent_iff` proves that the Boolean test accepts exactly the finite lists on one act
 that have a model on a serial frame. This theorem is independent of the statute.
 
-The reasoning modules live under the project's own namespace so each repository builds
-with its existing dependencies. Run `lake env lean tools/axioms.lean` to inspect proof
+The project re-exports [reasoning](https://github.com/renoirvieir4/lean-brazilian-federal-constitution/blob/8202a3672b2017774ac4038d6dd2b5041c910c38/BrConst/Reasoning.lean) and
+[deontic logic](https://github.com/renoirvieir4/lean-brazilian-federal-constitution/blob/8202a3672b2017774ac4038d6dd2b5041c910c38/BrConst/Deontic.lean) from the same pinned revision.
+Run `lake env lean tools/axioms.lean` to inspect proof
 dependencies. The existing fault reports retain their original evidence labels.

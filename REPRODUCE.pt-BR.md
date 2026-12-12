@@ -50,6 +50,10 @@ O `pdftotext` (poppler) lê os PDFs; o modo `-layout` é obrigatório (o modo si
 Python 3 (só a biblioteca padrão) e Lean 4.23.0 (fixado em `lean-toolchain`; instale com
 [elan](https://github.com/leanprover/elan)).
 
+Na primeira compilação, o Lake baixa a Constituição na revisão de `lake-manifest.json`.
+As provas em `BrLaw/Compatibility.lean` e as citações em revisão são verificadas em cada compilação.
+Para atualizar a referência, altere `rev` em `lakefile.toml`, execute `lake update` e refaça a compilação.
+
 ```sh
 sh tools/build-all.sh
 ```

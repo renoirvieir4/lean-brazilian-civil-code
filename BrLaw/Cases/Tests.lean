@@ -50,4 +50,31 @@ example : audit [.missing "scope", .ok .permission, .ok .prohibition] = .ok fals
 example : audit [.review "scope", .ok .permission] = .review "scope" := by decide
 example : audit [.blocked "exception", .ok .prohibition] = .ok true := by decide
 
+-- Urban public real estate, CF 183 § 3 and CC 102.
+private def higher : Catalog.Application := ⟨"CF:183", "p3", 0, some .affirmed, some .denied⟩
+private def lower : Catalog.Application := ⟨"102", "", 0, some .affirmed, some .denied⟩
+
+set_option maxRecDepth 100000 in
+example : (Compatibility.check [higher] [lower]).resolution =
+    ⟨.compatible, [.prohibition, .prohibition]⟩ := by decide +kernel
+
+set_option maxRecDepth 100000 in
+example : (Compatibility.check [{ higher with index := 99 }] [lower]).resolution =
+    ⟨.unresolvedConstitution, []⟩ := by decide +kernel
+
+set_option maxRecDepth 100000 in
+example : (Compatibility.check [higher] [{ lower with trigger := none }]).resolution =
+    ⟨.unresolvedCode, [.prohibition]⟩ := by decide +kernel
+
+-- A known finding must be reviewed even if the rule has no projected tag.
+example : (Compatibility.review "1.790" "I").map (·.kind) =
+    [.heldUnconstitutional] := by decide +kernel
+example : (Compatibility.review "1.580" "p2").map (·.kind) =
+    [.contradiction] := by decide +kernel
+example : (Compatibility.review "1.580" "p1").isEmpty := by decide +kernel
+
+set_option maxRecDepth 100000 in
+example : (Compatibility.check [higher] [{ lower with label := "1.790" }]).resolution =
+    ⟨.review, [.prohibition]⟩ := by decide +kernel
+
 end BrLaw.Cases.Tests

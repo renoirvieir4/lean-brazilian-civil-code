@@ -70,3 +70,8 @@ import BrLaw
 #print axioms BrLaw.Cases.Possession.public_bar
 #print axioms BrLaw.Cases.Possession.extraordinary_iff
 #print axioms BrLaw.Cases.Possession.urban_iff
+#print axioms BrLaw.Compatibility.compatible_clear
+#print axioms BrLaw.Compatibility.review_sources
+#print axioms BrLaw.Compatibility.nonpublic
+#print axioms BrLaw.Compatibility.urban_iff
+#print axioms BrLaw.Compatibility.rural_iff

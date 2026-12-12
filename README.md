@@ -12,6 +12,12 @@ evidence, and with the law that introduced them where the compilation records it
 
 *Leia em português: [README.pt-BR.md](README.pt-BR.md).*
 
+**The [Federal Constitution](https://github.com/renoirvieir4/lean-brazilian-federal-constitution) governs this model.**
+The project imports a pinned revision. Each build checks [compatibility proofs](BrLaw/Compatibility.lean)
+for urban and rural acquisition by possession and the protection of public property.
+Use [`compatibility` and `review`](CASES.md) to compare citations and inspect the 12 recorded findings.
+The constitutional rule prevails in a direct conflict on the same issue. The proofs cover the modeled rules.
+
 ## Executable rules and reasoning in Lean
 
 Calculate the period for a claim, check a contractual penalty or notice period, or test a route to
@@ -175,7 +181,7 @@ python3 -c "import json; [print(r['art'], r['path'], r['what']) for r in map(jso
   if r['kind'] == 'prohibition' and 1511 <= int(r['art'].split('-')[0].replace('.', '')) <= 1783]"
 ```
 
-**Use it in Lean.** Build once (`lake build BrLaw`, under two minutes), then import it:
+**Use it in Lean.** Build once (`lake build BrLaw`), then import it:
 
 ```lean
 import BrLaw
@@ -557,14 +563,13 @@ lake build BrLaw          # every theorem, checked by the kernel
 sh tools/build-all.sh     # regenerate everything (Code, bill, index) from the sources, then build and audit
 ```
 
-The whole library, the Code, its rules, the bill's lint and the index, builds from a clean state in under two minutes
-on 24 cores, at 8.6 GB of memory at peak (the heaviest single check is the bill's 672 citations, about 40 seconds).
+The first build fetches the Constitution revision pinned in `lake-manifest.json`.
 
 No `sorry`, no `native_decide`, no `admit` (`tools/no_sorry.py` checks). Every data theorem is proved by
 `decide +kernel`, which the kernel checks by evaluation: most depend on no axiom at all, the rest only on `propext`.
 The model theorems use `omega` and `simp`, which use Lean's standard axioms (`propext`, `Quot.sound`,
-`Classical.choice`). `tools/axioms.lean` prints the axioms of every headline theorem; the clean build that counts,
-under two minutes and 8.6 GB of memory at peak, is recorded in [results/build-log.txt](results/build-log.txt).
+`Classical.choice`). `tools/axioms.lean` prints the axioms of every headline theorem. A build before
+constitutional integration is recorded in [results/build-log.txt](results/build-log.txt).
 
 ## Reproduce from the official source
 
@@ -586,9 +591,8 @@ See [REPRODUCE.md](REPRODUCE.md).
 
 ## Limits, stated plainly
 
-- **One code.** This is the Civil Code only. The Constitution, the Lei de Introdução às normas do Direito Brasileiro,
-  the Code of Civil Procedure and the rest of federal law are not formalized. The 8 citations of other laws are read
-  and listed, not checked against those laws.
+- **Constitutional scope.** The compatibility proofs cover the models listed in [CASES.md](CASES.md).
+  The index lists eight references to other laws. A full check of those laws remains outside this project.
 - **The compilation, then the enacted text.** The structure is read from the Planalto compilation, which says it does
   not replace the text published in the Diário Oficial da União. Each fault was then checked against a transcription
   of the enacted text, not against an image of the DOU page itself; where the two transcriptions agree (art. 1.337)
@@ -627,7 +631,7 @@ See [REPRODUCE.md](REPRODUCE.md).
   the 321 units concerned are listed in `data/bill/lint.json`. The reading lint found what two readers agreed on; it is
   not a complete review of a 269-page bill.
 - **Not done, queued:** a third full reading of the rules layer; linting the committee's substitute text; tracing each fault through the full history of amending
-  laws beyond the compilation's notes; the same work for the Code of Civil Procedure and the Constitution.
+  laws beyond the compilation's notes; the same work for the Code of Civil Procedure.
 
 ## Em português
 
