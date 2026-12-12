@@ -12,6 +12,25 @@ estão listados com sua evidência e, quando a compilação o registra, com a le
 
 *Read in English: [README.md](README.md).*
 
+## Regras executáveis e raciocínio em Lean
+
+Calcule o prazo de uma pretensão, confira a cláusula penal ou o aviso prévio e teste uma modalidade
+de usucapião. No exemplo de aluguéis, após dois anos computáveis, resta um ano no modelo.
+
+```sh
+lake exe cases '{"prescription":{"claim":"rent","creditedYears":2}}'
+lake exe cases
+lake test
+```
+
+O primeiro comando avalia um caso. O segundo mostra entradas e saídas para cada consulta. O terceiro
+verifica os [exemplos de teste](BrLaw/Cases/Tests.lean). O modelo distingue fato ausente (`missing`),
+juízo pendente (`review`) e condição não satisfeita (`blocked`). A interpretação e os fatos cabem ao leitor.
+
+O [guia de casos](CASES.md) relaciona o código às rotas do [Lean Law Map](https://lszoszk.github.io/lean-law-map/).
+Além da estrutura (A), há funções com provas para todas as entradas (B), regras com exceções (C)
+e provas de lógica deôntica sobre dever, permissão e proibição (D).
+
 ## Inconsistências encontradas na lei
 
 **44 inconsistências no próprio Código Civil**, cada uma conferida com o texto como promulgado (o Código como
@@ -611,8 +630,8 @@ Ver [REPRODUCE.md](REPRODUCE.md).
   remissão. Uma remissão que o localizador não viu não é verificada.
 - **A camada de normas é uma leitura.** O núcleo prova a forma da codificação (lugar, citação, remissões, cobertura),
   não seu conteúdo. O conteúdo foi lido por um modelo e conferido por um segundo, que julgou 90,5% dos dispositivos
-  certos em todos os campos e corrigiu o resto; não houve terceira leitura completa, então restam erros. As normas
-  são dados, não uma lógica: nenhum conflito entre normas é encontrado por cálculo sobre elas. Os defeitos lógicos
+  certos em todos os campos e corrigiu o resto; não houve terceira leitura completa, então restam erros. A auditoria do
+  catálogo exige que o leitor identifique as normas que tratam do mesmo ato. Os defeitos lógicos
   foram achados pelos leitores, e só entram os que duas leituras confirmam. A varredura dos cinco tipos da Lexifina
   leu toda definição, todo par de normas sobre um mesmo assunto com números diferentes ou força oposta, e toda
   condição com limite que as normas tipadas contêm; um conflito entre dispositivos que a camada de normas não

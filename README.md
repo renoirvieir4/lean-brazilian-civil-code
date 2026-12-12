@@ -12,6 +12,25 @@ evidence, and with the law that introduced them where the compilation records it
 
 *Leia em português: [README.pt-BR.md](README.pt-BR.md).*
 
+## Executable rules and reasoning in Lean
+
+Calculate the period for a claim, check a contractual penalty or notice period, or test a route to
+acquisition by possession. In the rent example, two credited years leave one year in the model.
+
+```sh
+lake exe cases '{"prescription":{"claim":"rent","creditedYears":2}}'
+lake exe cases
+lake test
+```
+
+The first command evaluates one case. The second prints sample inputs and outputs for every query.
+The third checks the [regression examples](BrLaw/Cases/Tests.lean). Results distinguish missing evidence,
+judgments reserved for a reader and a rule blocked by a fact or exception.
+
+The [case guide](CASES.md) maps the code to the [Lean Law Map](https://lszoszk.github.io/lean-law-map/).
+Alongside the structural checks (A) it covers executable rules with all-input proofs (B), defeasible
+reasoning (C) and proofs about the logic of duty, permission and prohibition (D).
+
 ## Inconsistencies found in the law
 
 **44 inconsistencies in the Civil Code itself**, each checked against the text as enacted (the Code as published in
@@ -586,9 +605,9 @@ See [REPRODUCE.md](REPRODUCE.md).
   citation the finder did not see is not checked.
 - **The rules layer is a reading.** The kernel proves the encoding's form (place, quote, references, coverage), not
   its content. The content was read by one model and checked by a second, which judged 90.5 percent of units right on
-  every field and fixed the rest; there was no third full reading, so some errors remain. The rules are data, not a
-  logic: no conflict between rules is found by computation over them. Logical faults were found by the readers, and
-  only those two readings agree on are listed. The logic sweep for Lexifina's five kinds read every definition, every
+  every field and fixed the rest; there was no third full reading, so some errors remain. The catalog audit
+  relies on the reader to identify rules about the same act. The reported logical faults come from the
+  readings and require agreement between two readers. The logic sweep for Lexifina's five kinds read every definition, every
   pair of rules on one subject setting different figures or with opposite force, and every bounded condition the
   typed rules hold; a conflict between provisions the rules layer did not encode as rules on the same subject could
   still be missed.

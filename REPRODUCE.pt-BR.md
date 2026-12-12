@@ -72,6 +72,7 @@ que roda, em ordem:
 | o projeto em Lean | `tools/bill_gen.py` | `BrLaw/Bill/Data*.lean`, `BrLaw/Bill/Amended.lean`, `BrLaw/Bill/Lint/*.lean` |
 | índice | `tools/index.py` | `index/`, `docs/search.json` |
 | prova | `lake build BrLaw` | cada teorema verificado pelo núcleo |
+| casos | `lake test`, `lake env lean examples/Cases.lean` | [regras executáveis](CASES.md), testes de limite e exemplos |
 | auditoria | `tools/no_sorry.py`, `tools/axioms.lean` | nenhuma tática proibida; os axiomas de cada teorema principal |
 
 Depois, `python3 -I tools/results.py` escreve `results/counts.json`, a fonte de todos os números dos READMEs.

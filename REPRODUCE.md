@@ -71,6 +71,7 @@ which runs, in order:
 | the bill in Lean | `tools/bill_gen.py` | `BrLaw/Bill/Data*.lean`, `BrLaw/Bill/Amended.lean`, `BrLaw/Bill/Lint/*.lean` |
 | index | `tools/index.py` | `index/`, `docs/search.json` |
 | proof | `lake build BrLaw` | every theorem checked by the kernel |
+| cases | `lake test`, `lake env lean examples/Cases.lean` | [executable rules](CASES.md), boundary tests and examples |
 | audit | `tools/no_sorry.py`, `tools/axioms.lean` | no forbidden tactic; the axioms each headline theorem uses |
 
 Then `python3 -I tools/results.py` writes `results/counts.json`, the source of every number in the README. The reading

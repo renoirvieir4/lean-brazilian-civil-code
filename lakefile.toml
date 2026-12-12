@@ -1,6 +1,11 @@
 name = "lean-brazilian-civil-code"
 version = "0.1.0"
+testDriver = "cases"
 defaultTargets = ["BrLaw"]
 
 [[lean_lib]]
 name = "BrLaw"
+
+[[lean_exe]]
+name = "cases"
+root = "BrLaw.Run"

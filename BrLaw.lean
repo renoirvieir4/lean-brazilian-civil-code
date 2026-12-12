@@ -15,3 +15,4 @@ import BrLaw.Logic.Prescription
 import BrLaw.Rules
 import BrLaw.Bill.Lint
 import BrLaw.Index
+import BrLaw.Cases

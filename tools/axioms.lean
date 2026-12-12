@@ -46,3 +46,27 @@ import BrLaw
 #print axioms BrLaw.Bill.lint_designations
 #print axioms BrLaw.Bill.lint_unnumbered
 #print axioms BrLaw.Bill.lint_refs
+-- Executable rules, reasoning and deontic logic.
+#print axioms BrLaw.Deontic.distribution
+#print axioms BrLaw.Deontic.serial_iff_D
+#print axioms BrLaw.Deontic.permission_without_duty
+#print axioms BrLaw.Deontic.consistent_iff
+#print axioms BrLaw.Reasoning.requireAll_ok
+#print axioms BrLaw.Reasoning.blocked_dominates
+#print axioms BrLaw.Reasoning.audit_ok
+#print axioms BrLaw.Reasoning.audit_conflict
+#print axioms BrLaw.Reasoning.conflict_persists
+#print axioms BrLaw.Catalog.entries_iff
+#print axioms BrLaw.Catalog.evaluate_iff
+#print axioms BrLaw.Catalog.counts
+#print axioms BrLaw.Cases.Prescription.covers_live_leaves
+#print axioms BrLaw.Cases.Prescription.shorter_iff
+#print axioms BrLaw.Cases.Prescription.exhausted_iff
+#print axioms BrLaw.Cases.Penalty.ceiling_iff
+#print axioms BrLaw.Cases.Penalty.capped_iff
+#print axioms BrLaw.Cases.Penalty.reduction_iff
+#print axioms BrLaw.Cases.Notice.gap_iff
+#print axioms BrLaw.Cases.Notice.overlap_iff
+#print axioms BrLaw.Cases.Possession.public_bar
+#print axioms BrLaw.Cases.Possession.extraordinary_iff
+#print axioms BrLaw.Cases.Possession.urban_iff
