@@ -1,5 +1,7 @@
 # O Código Civil brasileiro em Lean
 
+[![Verificação em Lean](https://github.com/renoirvieir4/lean-brazilian-civil-code/actions/workflows/lean.yml/badge.svg?branch=main&event=push)](https://github.com/renoirvieir4/lean-brazilian-civil-code/actions/workflows/lean.yml)
+
 **Lean Brazilian Civil Code.** O Código Civil, Lei nº 10.406, de 10 de janeiro de 2002, escrito em Lean 4, para que
 um verificador de provas confira o que o Código diz sobre si mesmo e encontre onde ele falha.
 

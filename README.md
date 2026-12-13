@@ -1,5 +1,7 @@
 # Lean Brazilian Civil Code
 
+[![Lean CI](https://github.com/renoirvieir4/lean-brazilian-civil-code/actions/workflows/lean.yml/badge.svg?branch=main&event=push)](https://github.com/renoirvieir4/lean-brazilian-civil-code/actions/workflows/lean.yml)
+
 **O Código Civil brasileiro em Lean.** The Brazilian Civil Code, Lei nº 10.406, de 10 de janeiro de 2002, written in
 Lean 4, so a proof checker can check what the Code says about itself and find where it fails.
 
